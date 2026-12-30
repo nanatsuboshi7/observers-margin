@@ -2423,6 +2423,1574 @@
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_ep": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_ep_c993111abc2fca04.mp3",
+      "audio_text": "夢の中の痛み",
+      "duration_ms": 2400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_000": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_000_74a00328853f611b.mp3",
+      "audio_text": "第1章、再生終了の前",
+      "duration_ms": 3600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_001": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_001_453fda3311801fe2.mp3",
+      "audio_text": "イヤホン越しに、少し落ち着いた朗読の声が流れていた。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_007": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_005_be0a03702d1efbd8.mp3",
+      "audio_text": "『でもさ、今はあの頃とは違うでしょう』",
+      "duration_ms": 3768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_008": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_006_4538214077c44e72.mp3",
+      "audio_text": "耳の奥で、朗読の声が真由の台詞を読み上げる。",
+      "duration_ms": 5016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_009": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_007_90ce68068d4514a5.mp3",
+      "audio_text": "……真由か。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_011": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_009_ddf411178bac6a71.mp3",
+      "audio_text": "もっとも、似ているのは名前と、同じ大学生だというくらいだ。私の通う大学には、量子計算の実験棟もないし、この街に世界の行方を決めるほどの選挙もない。",
+      "duration_ms": 14664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_013": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_010_09955ed1eb6dc88b.mp3",
+      "audio_text": "講義の疲れが残っていたのか、急にまぶたが重くなった。",
+      "duration_ms": 5184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_016": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_012_d4cf89dbe3f1f276.mp3",
+      "audio_text": "近所の小学校の体育館。少し湿った床の匂い。",
+      "duration_ms": 5976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_017": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_017_374aee3a60fe9d30.mp3",
+      "audio_text": "レンが短い鉛筆を握ったまま、白い投票用紙の上で指を止める――。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_003": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_003_63c7f4e0d1e9d4d7.mp3",
+      "audio_text": "エアコンの低い送風音に混ざって、私が聴いていたのは、小説『観察者の世界』のオーディオブックだった。",
+      "duration_ms": 9528,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_006": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_006_04b23209f547fc78.mp3",
+      "audio_text": "モラトリアム合意から十五年。維持派と再開派に割れた街で、大学生のレンと同級生の真由が、学食の窓際で選挙の話を交わしている。",
+      "duration_ms": 12648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_010": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_010_ab660a946a5d62f5.mp3",
+      "audio_text": "自分とまったく同じ名前が出てきたとき、暗闇の中で少しだけ笑ってしまった。読み飛ばすこともできない音声のせいで、名前が呼ばれるたびに、誰かに呼んで起こされたような妙なくすぐったさがある。",
+      "duration_ms": 15840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_014": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_014_bb1b72ab2bbbb7d4.mp3",
+      "audio_text": "スリープタイマーを十五分に設定したはずだけれど、スマートフォンの画面を伏せた記憶がもう遠い。朗読の声は駅前のポスターを通り過ぎ、食卓の世論調査を越えて、投票日の朝へと移っていった。",
+      "duration_ms": 16896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_002": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_002_a3a297d6b6500142.mp3",
+      "audio_text": "ワンルームの明かりはもう消してある。遮光カーテンの隙間から、向かいのマンションの階段灯が、薄い線になって壁に落ちていた。椅子の背には脱いだばかりの上着が掛かっていて、小さなテーブルの上には、飲み残したマグカップがそのままになっている。",
+      "duration_ms": 19944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_004": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_004_46f294e8fdb67cba.mp3",
+      "audio_text": "サークルの友人に勧められて、先週から寝る前に少しずつ聴き進めている。紙の本なら眠くなればしおりを挟んで閉じられるけれど、音声で流していると、目を閉じたままでも物語のほうから勝手に入り込んでくる。",
+      "duration_ms": 17976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_005": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_005_6c33acc73b3a6f48.mp3",
+      "audio_text": "その夜の章は「まだ開けていない朝」という題名だった。",
+      "duration_ms": 5664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_012": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_012_7bb86cd8cd168939.mp3",
+      "audio_text": "それでも、窓の外の並木道や、味噌汁の湯気、学食のトレイの軽さといった何気ない描写を聴いていると、なんだか知らないはずの友だちの昼休みを隣から眺めているような気がした。",
+      "duration_ms": 14664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_015": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_015_ef94e1c3f0ea0362.mp3",
+      "audio_text": "薄い雲の向こうから落ちる淡い光。",
+      "duration_ms": 3912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch01:sec_018": {
+      "audio_file": "ep01_pain_in_dream_ch01_sec_018_6c1c6392320bafc5.mp3",
+      "audio_text": "そのあたりまで聴いたところで、耳の奥の声と冷蔵庫の低い唸りがひとつに溶けていき、私の意識はすっと底へ落ちた。",
+      "duration_ms": 10224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_000": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_000_a8c655453534be8b.mp3",
+      "audio_text": "第2章、十月の駅と、痛い頬",
+      "duration_ms": 4296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_001": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_001_a2b2634442f4a4fe.mp3",
+      "audio_text": "風の音で目が覚めた。",
+      "duration_ms": 2664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_002": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_002_0ba79bc6037f21a5.mp3",
+      "audio_text": "十月の、少し湿った冷たい空気だった。",
+      "duration_ms": 4416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_003": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_003_872d8e0efc0fa9ad.mp3",
+      "audio_text": "気がつくと、私は見慣れない駅前の掲示板の前に立っていた。かすかに、紙の匂いがする。二種類のポスターが、風を受けてわずかに鳴っていた。",
+      "duration_ms": 13680,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_004": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_004_fa45fa95440a716d.mp3",
+      "audio_text": "紺色の文字が並んだ「守られた日常を、次の十年へ」。明るい灰色の見出しの「止めたままの問いに、続きを」。",
+      "duration_ms": 10464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_005": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_005_38c29972a08bf09c.mp3",
+      "audio_text": "――あ。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_006": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_006_188eee1a192c5223.mp3",
+      "audio_text": "声が出そうになって、口元を押さえた。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_007": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_007_336d0ae5b0d7a67f.mp3",
+      "audio_text": "知っている。これ、さっきまで聴いていた『まだ開けていない朝』の、投票日の朝だ。",
+      "duration_ms": 8328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_008": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_008_0e9234bc21f16a8f.mp3",
+      "audio_text": "「おはよう、真由。早いんだな」",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_009": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_009_08b97ac6e18461b8.mp3",
+      "audio_text": "横から声をかけられて、びくりと肩を跳ね上げた。コンビニの袋を提げた男子学生が、眠そうな顔でこちらを見ていた。顔を見たのは初めてのはずなのに、頭の中に勝手に「レンだ」という確信が落ちてくる。",
+      "duration_ms": 18792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_010": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_010_5c5105e52c06ba35.mp3",
+      "audio_text": "『あ、うん……おはよう』",
+      "duration_ms": 2352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_011": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_011_bdafa059714696be.mp3",
+      "audio_text": "自分の声なのに、少し他人事のように聞こえた。",
+      "duration_ms": 4896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_013": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_012_0a06faecb361821c.mp3",
+      "audio_text": "夢だ。絶対に夢に決まっている。私は泡世界の住人じゃない。さっきまで、ベッドの中で、この人たちの話を聴いていたのだから。",
+      "duration_ms": 13704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_014": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_013_426b986ffe1a1025.mp3",
+      "audio_text": "……この人たち？",
+      "duration_ms": 2040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_015": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_015_27ada740a5bb3a83.mp3",
+      "audio_text": "隣を歩くレンの横顔を、もう一度見た。",
+      "duration_ms": 4296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_020": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_020_4bf3742a56ff44f0.mp3",
+      "audio_text": "レンと並んで歩きながら、私はいつもの角を左に曲がった。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_021": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_016_17b8bad908b2902e.mp3",
+      "audio_text": "……いつもの？",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_022": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_017_6105a6b7230fd0d5.mp3",
+      "audio_text": "ここへ来るのは、初めてのはずだった。",
+      "duration_ms": 3768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_024": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_024_a1161ca3609fb717.mp3",
+      "audio_text": "受付の列にレンが並んだ隙に、私はこっそり自分の左頬へ指を伸ばした。",
+      "duration_ms": 7224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_025": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_020_c20e696ee35261c6.mp3",
+      "audio_text": "夢なら、痛くないはずだ。",
+      "duration_ms": 3120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_026": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_021_37c61fd2bf2bd1a1.mp3",
+      "audio_text": "ぐっと、思いきりつねってみた。",
+      "duration_ms": 3144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_027": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_022_43777110417621ee.mp3",
+      "audio_text": "――痛い。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_028": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_023_87346beca7063e66.mp3",
+      "audio_text": "指を離しても、ぴりぴりとした熱が頬に残った。",
+      "duration_ms": 4944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_029": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_024_cc8f30e343e6b4d3.mp3",
+      "audio_text": "思わず息をのんだ。そんなはずはない。もう一度、さっきより少しだけ強く指先に力を入れる。やはり、ちゃんと痛い。",
+      "duration_ms": 12648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_031": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_025_5bfcc1d913380d66.mp3",
+      "audio_text": "「真由？　どうかしたか」",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_032": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_032_633e1f845eefc854.mp3",
+      "audio_text": "振り返ったレンの声が、妙に遠くから聞こえた。",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_033": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_027_00ee9ddb475490ba.mp3",
+      "audio_text": "『……ううん、ちょっと』",
+      "duration_ms": 2088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_034": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_028_ff3362674f8a4f99.mp3",
+      "audio_text": "「昨日、あんなに遅くまで電話してたからな。寝不足なんじゃないか」",
+      "duration_ms": 5832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_035": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_029_bbae456f2b6fc1ba.mp3",
+      "audio_text": "……昨日？",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_036": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_030_1f11194fe9bd53dc.mp3",
+      "audio_text": "そんな場面は、聴いていた話にはなかった。",
+      "duration_ms": 4272,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_037": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_031_1803e14666c97e47.mp3",
+      "audio_text": "他に確かめる方法はないのか。どこからが夢で、どこまでが私が聴いていた物語の続きだったのか――頭が焦りでいっぱいになったところで、体育館の白い壁に差し込んでいた薄い光が、ふっと途切れた。",
+      "duration_ms": 17088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_012": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_012_673fe9ceacb49061.mp3",
+      "audio_text": "足元のアスファルトには、夜のうちに落ちた乾いた葉が数枚張りついている。駅を出た人たちが、みんな少しだけ足早に通り過ぎていく。その誰もが、この街の投票日の朝に当たり前のように生きていた。",
+      "duration_ms": 18336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_016": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_016_678a57f7b4334490.mp3",
+      "audio_text": "レンはコンビニの袋から温かい缶コーヒーを一本取り出して、こちらへ軽く差し出した。",
+      "duration_ms": 7416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_017": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_017_a64e2c6b86e76f6d.mp3",
+      "audio_text": "「寒いだろ。さっき多めに買ったから」",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_018": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_018_37ed4da3ee75c342.mp3",
+      "audio_text": "『あ……ありがとう』",
+      "duration_ms": 2016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_019": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_019_5a8c62cca21821df.mp3",
+      "audio_text": "受け取った缶は、驚くほどちゃんとした重さと熱さを持っていた。指先が、じんと温まる。",
+      "duration_ms": 8784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_023": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_023_7762292e5a6828fe.mp3",
+      "audio_text": "気づいたときには、小学校の体育館の入り口が見えていた。少し湿った床の匂いが、本当に鼻の奥まで入ってくる。長い机の向こうで、地域の役員が名簿を指でなぞり、細長い紙を一枚ずつ丁寧に渡している。",
+      "duration_ms": 20112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch02:sec_030": {
+      "audio_file": "ep01_pain_in_dream_ch02_sec_030_5335efab397f1eb5.mp3",
+      "audio_text": "慌てて缶コーヒーを握り直すと、アルミの縁が手のひらに冷たく当たった。風は冷たいのに、頬だけがじんじんしている。",
+      "duration_ms": 10704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_000": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_000_848c3d66fb39c881.mp3",
+      "audio_text": "第3章、痛くないベッド",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_001": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_001_b30130cb65d49927.mp3",
+      "audio_text": "大きく息を吸い込んで、目を開けた。",
+      "duration_ms": 3792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_002": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_002_552e9a202f58b22d.mp3",
+      "audio_text": "見慣れた、白い天井だった。",
+      "duration_ms": 3192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_004": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_004_231e063c20ac4485.mp3",
+      "audio_text": "……戻った。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_005": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_005_c38d17f558512254.mp3",
+      "audio_text": "本当に、目が覚めたんだ。",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_006": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_006_8448990604f55566.mp3",
+      "audio_text": "体の力が抜けて、ふっと笑いそうになった。やっぱり、たまたま名前が同じだったせいで、妙にリアルな夢を見ただけだった。",
+      "duration_ms": 10944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_007": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_007_7cb2d217d58b4e58.mp3",
+      "audio_text": "念のため、というくらいの軽い気持ちで、私は左頬に指を当ててみた。",
+      "duration_ms": 6912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_008": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_008_25ad6ef5cf4c5a22.mp3",
+      "audio_text": "軽くつまんで、少しだけ力を込める。",
+      "duration_ms": 3912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_009": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_009_5f8d2cfa47a5c545.mp3",
+      "audio_text": "――全く、痛くない。",
+      "duration_ms": 2640,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_010": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_010_df335dc38b5bec99.mp3",
+      "audio_text": "指先の感覚は、ある。自分の皮膚に触れているはずなのに、分厚いゴムか何かをつまんでいるみたいに、痛みだけがどこにも届かなかった。",
+      "duration_ms": 12048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_011": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_011_7634cdf7603f53ab.mp3",
+      "audio_text": "おかしい。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_019": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_014_1f657e8e8f47e907.mp3",
+      "audio_text": "私は天井を見つめたまま、指を離せなくなっていた。",
+      "duration_ms": 5184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_020": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_015_260993ebf60d029d.mp3",
+      "audio_text": "泡世界じゃない。ここは、寝る前と同じ私のベッドの中なのに。",
+      "duration_ms": 6624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_003": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_003_5d316549f0f7ce1f.mp3",
+      "audio_text": "ワンルームの部屋だ。遮光カーテンの隙間から、向かいのマンションの階段灯が、さっきと同じ細い線になって壁に落ちている。椅子の背の上着も、テーブルのマグカップも、そのままそこにあった。布団の重みも、使い慣れた洗剤の匂いも、変わらない。",
+      "duration_ms": 21600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_012": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_012_3ec4e64fd8244c85.mp3",
+      "audio_text": "寝ぼけているのかと思って、今度は少しだけ深く息を吐いてから、さっきよりずっと強くつねってみた。爪の跡がつきそうになるくらい、ぎゅっと力を込める。",
+      "duration_ms": 13008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_013": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_013_b4b37c9ca6cd572f.mp3",
+      "audio_text": "けれど、やっぱり何も返ってこない。",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_014": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_014_9d51111b2282a9a8.mp3",
+      "audio_text": "反対の右頬も試してみたが、同じだった。指先には柔らかい感触が返ってくるのに、その感触の向こうに、いつものぴりっとした痛みがない。",
+      "duration_ms": 12792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_015": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_015_127fe128030476c5.mp3",
+      "audio_text": "手のひらを、掛け布団の端で軽くこすってみた。布のざらついた感触はある。布団はちゃんと重い。エアコンの低い音も、耳の奥で変わらず鳴っている。",
+      "duration_ms": 14520,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_016": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_016_7dec73e339e502f0.mp3",
+      "audio_text": "なのに、頬のあたりだけが、どこか遠くにあった。",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_017": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_017_df22f6707cd3ffe0.mp3",
+      "audio_text": "ためしに自分の手の甲を、親指の腹で強く押し込んでみた。",
+      "duration_ms": 5664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_018": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_018_7ed0b13c5c12ac11.mp3",
+      "audio_text": "ぐっと押している感覚はある。それなのに、やっぱり痛くない。",
+      "duration_ms": 6120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_021": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_021_95d585238e38120b.mp3",
+      "audio_text": "さっきまでいた投票日の朝のほうが、ずっとちゃんと痛かった。",
+      "duration_ms": 5352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch03:sec_022": {
+      "audio_file": "ep01_pain_in_dream_ch03_sec_022_4de11fbb6f419cd2.mp3",
+      "audio_text": "胸の奥が静かに冷えていくのを感じながら、私はもう一度だけ、暗い部屋の天井を見つめ直した。",
+      "duration_ms": 8616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_000": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_000_3ad4691ec9d8ec6b.mp3",
+      "audio_text": "第4章、三度目の目覚め",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_001": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_001_66e9b15c0d420963.mp3",
+      "audio_text": "どれくらいそのままだったのか、分からない。",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_002": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_002_65d59a21cd9c372b.mp3",
+      "audio_text": "次に目を開けたとき、視界にあったのは、また同じワンルームの天井だった。",
+      "duration_ms": 6696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_004": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_004_2fb582d4e365919f.mp3",
+      "audio_text": "掲示板の紙の匂いも、体育館の床もない。",
+      "duration_ms": 4704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_005": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_005_63fb01cc7bcd57fc.mp3",
+      "audio_text": "しばらく動く気になれずにいたが、ゆっくりと右手を持ち上げ、左頬をつねってみた。",
+      "duration_ms": 7176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_006": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_006_b1b22f256a215471.mp3",
+      "audio_text": "『……いっ』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_007": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_007_01bf07fa0206971c.mp3",
+      "audio_text": "思わず小さく声が出た。",
+      "duration_ms": 3072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_008": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_008_c2619a5c36899bf9.mp3",
+      "audio_text": "じんわりとした痛みが広がり、皮膚にわずかな熱が残る。",
+      "duration_ms": 5112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_015": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_011_fc762583593a30f8.mp3",
+      "audio_text": "シーツの皺のあいだに転がっていた片方のワイヤレスイヤホンを拾い、充電ケースへ戻した。",
+      "duration_ms": 7632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_019": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_013_84ee03be73384b90.mp3",
+      "audio_text": "十月の湿った朝の光が、床の端まで静かに流れ込んできた。",
+      "duration_ms": 6216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_010": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_010_5c0d133c58a3d123.mp3",
+      "audio_text": "それでも、ほっとすることはできなかった。あの投票日の朝だって、缶コーヒーは熱かったし、頬もちゃんと痛かったのだから。",
+      "duration_ms": 10800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_003": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_003_f3be6c4ced8cbba4.mp3",
+      "audio_text": "今度は、遮光カーテンの隙間から漏れている光が、少しだけ白かった。朝だ。遠くで、始発を過ぎたあたりの電車が走る低い音が聞こえた。",
+      "duration_ms": 13488,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_009": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_009_ad526b89f4786d73.mp3",
+      "audio_text": "念のため、右頬にも軽く指を当てて、ほんの少しだけつねってみた。やはり、ちゃんと痛かった。",
+      "duration_ms": 9216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_011": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_011_187e13428ca9a211.mp3",
+      "audio_text": "枕元に手探りで触れ、スマートフォンを拾い上げて画面を点けた。朝の七時十二分。",
+      "duration_ms": 8280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_012": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_012_3934cd4ef86022ed.mp3",
+      "audio_text": "暗転した画面に映り込んだ自分の顔を見ると、左頬だけが、うっすらと赤くなっていた。さっきつねった跡だ――たぶん、今さっきの。それとも、あの体育館の受付の前でつねったときの跡だったろうか。",
+      "duration_ms": 17520,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_013": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_013_d668a79c20e6c9c9.mp3",
+      "audio_text": "オーディオブックのアプリには、再生終了の小さな印だけが残っている。",
+      "duration_ms": 6312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_014": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_014_26b19129a2ed1011.mp3",
+      "audio_text": "スリープタイマーを十五分に設定したはずだったのに、画面の端ではタイマーが解除され、最後まで再生されたまま止まっていた。私が眠っているあいだに、レンはあの白い投票用紙に、何かを書いたのだろうか。",
+      "duration_ms": 17400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_016": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_016_3317ef1262e6807b.mp3",
+      "audio_text": "ベッドから抜け出すと、フローリングの床が足裏に冷たかった。",
+      "duration_ms": 5664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_017": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_017_3e2a667e12e85619.mp3",
+      "audio_text": "椅子の背に掛けてあった上着のポケットに、ふと手を入れたけれど、もちろん温かい缶コーヒーは入っていない。代わりに、いつもの部屋の鍵が冷たく指に触れた。",
+      "duration_ms": 13296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep01_pain_in_dream_ch04:sec_018": {
+      "audio_file": "ep01_pain_in_dream_ch04_sec_018_0d8d775e23a7b796.mp3",
+      "audio_text": "私はカーテンを少しだけ開けた。",
+      "duration_ms": 3384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_ep": {
+      "audio_file": "ep03_observers_costume_ch01_sec_ep_f98d74b72263bfc4.mp3",
+      "audio_text": "観察者の衣装",
+      "duration_ms": 2352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_000": {
+      "audio_file": "ep03_observers_costume_ch01_sec_000_187ee3b2f693e505.mp3",
+      "audio_text": "第1章、黒衣と水色のバイザー",
+      "duration_ms": 3888,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_001": {
+      "audio_file": "ep03_observers_costume_ch01_sec_001_7e87bcffbe6f5176.mp3",
+      "audio_text": "エンドロールの最後の音が消えると、モニターが暗転した。",
+      "duration_ms": 5112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_002": {
+      "audio_file": "ep03_observers_costume_ch01_sec_002_eec60d206b43ff45.mp3",
+      "audio_text": "真っ黒になった画面の真ん中に、グレーのパーカーを着た僕の顔と、天井の丸いシーリングライトがくっきりと映り込んでいる。",
+      "duration_ms": 9912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_003": {
+      "audio_file": "ep03_observers_costume_ch01_sec_003_01a980d65911d3b5.mp3",
+      "audio_text": "アニメ版『観察者の世界』の最終話を見終えた夜は、拍子抜けするほど静かだった。",
+      "duration_ms": 8040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_004": {
+      "audio_file": "ep03_observers_costume_ch01_sec_004_da7b9a303791317a.mp3",
+      "audio_text": "小説で読んでいた頃は、本を閉じたあともしばらく、部屋の隅に物語の続きが漂っているような気がしていた。文字だけのページには隙間があって、目を閉じても頭の中で勝手に景色が動いていたからだ。",
+      "duration_ms": 16896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_005": {
+      "audio_file": "ep03_observers_costume_ch01_sec_005_09e700e9422d46fa.mp3",
+      "audio_text": "けれど、アニメは違った。",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_006": {
+      "audio_file": "ep03_observers_costume_ch01_sec_006_1436b2569894219e.mp3",
+      "audio_text": "暗い聖堂のような第零世界の高い柱も、無数に浮かぶ泡世界の光も、声優たちの抑えた息遣いも、すべてが画面の向こう側で完璧に出来上がっている。情報が増えて鮮やかになったぶん、こちらの想像が滑り込む余地はなくなり、画面が消えた瞬間に「はい、ここまで」と元の部屋へ押し戻されてしまう。",
+      "duration_ms": 25800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_007": {
+      "audio_file": "ep03_observers_costume_ch01_sec_007_114297c73e4171a7.mp3",
+      "audio_text": "勝手に入り込んでこないのなら、自分のほうから、あちらの形に合わせにいけばいい。",
+      "duration_ms": 6984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_008": {
+      "audio_file": "ep03_observers_costume_ch01_sec_008_0e3e9396a5df6836.mp3",
+      "audio_text": "そう思い立ってから二ヶ月かけて衣装を揃え、僕は十二月の展示場に立っていた。",
+      "duration_ms": 7416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_009": {
+      "audio_file": "ep03_observers_costume_ch01_sec_009_8ac49ff3f0e2b5a4.mp3",
+      "audio_text": "ガラス張りの高い吹き抜けから、冬の白い光が斜めに差し込んでいる。",
+      "duration_ms": 6048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_010": {
+      "audio_file": "ep03_observers_costume_ch01_sec_010_71b1e2a919bc676e.mp3",
+      "audio_text": "首元をぴたりと包む、硬い立ち襟。胸元から裾にかけて銀灰色の繊細なゴシック文様が走る、黒いロングコートの確かな重み。肩から背中へ落ちる白銀の長いウィッグが、館内の空調を受けてわずかに揺れる。淡い青灰色のカラーコンタクトを入れた視界は、いつもより少しだけ輪郭が硬く見えた。",
+      "duration_ms": 26400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_011": {
+      "audio_file": "ep03_observers_costume_ch01_sec_011_2a62845a2e7c36d5.mp3",
+      "audio_text": "アニメ版で圧倒的な存在感を放っていた超知能、観察者ゼロ。",
+      "duration_ms": 6264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_012": {
+      "audio_file": "ep03_observers_costume_ch01_sec_012_a71a49c8faa7cc32.mp3",
+      "audio_text": "映像を何度も一時停止して確かめた通りに背筋を伸ばし、指先から力を抜いて前を見つめる。",
+      "duration_ms": 8376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_013": {
+      "audio_file": "ep03_observers_costume_ch01_sec_013_bfa071ea9326c20f.mp3",
+      "audio_text": "「すみません、観察者ゼロを一枚お願いできますか」",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_014": {
+      "audio_file": "ep03_observers_costume_ch01_sec_014_53d353f67a096cd7.mp3",
+      "audio_text": "一眼レフを構えた男性に声をかけられ、僕は言葉少なに頷いて姿勢を整えた。シャッター音が何度か重なる。レンズの向こうを見つめ返しているあいだだけ、展示場の鉄骨とガラスの天井が、第零世界の静かな演算空間に重なって見えた。",
+      "duration_ms": 21480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_015": {
+      "audio_file": "ep03_observers_costume_ch01_sec_015_0feddb13b5db288a.mp3",
+      "audio_text": "撮影の波がひと通り引き、太いコンクリートの柱の脇で息をついたときだった。",
+      "duration_ms": 7152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_016": {
+      "audio_file": "ep03_observers_costume_ch01_sec_016_5e520595ecbac494.mp3",
+      "audio_text": "『観測お疲れさまです、ゼロ』",
+      "duration_ms": 3192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_017": {
+      "audio_file": "ep03_observers_costume_ch01_sec_017_963fd7a6c9a88f46.mp3",
+      "audio_text": "すぐ横から、澄んだ落ち着いた声がかかった。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_018": {
+      "audio_file": "ep03_observers_costume_ch01_sec_018_ed45133912ed797e.mp3",
+      "audio_text": "振り返ると、僕より頭ひとつ小柄な影が立っていた。",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_019": {
+      "audio_file": "ep03_observers_costume_ch01_sec_019_6177cea9f79242ba.mp3",
+      "audio_text": "淡い銀青色のショートボブ。群青色のフード付きケープの胸元で、水色の菱形の留め具が天井の光を拾っている。そして目元を覆う半透明の水色のバイザーの奥から、大きな青い瞳がまっすぐこちらを見上げていた。",
+      "duration_ms": 19320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_020": {
+      "audio_file": "ep03_observers_costume_ch01_sec_020_999020a90c226b58.mp3",
+      "audio_text": "もう一人の超知能、観察者ワン。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_021": {
+      "audio_file": "ep03_observers_costume_ch01_sec_021_7d0c85704c1e53a2.mp3",
+      "audio_text": "衣装の仕立てから立ち姿の重心まで、画面の中からそのまま抜け出してきたように迷いがなかった。",
+      "duration_ms": 8040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_022": {
+      "audio_file": "ep03_observers_costume_ch01_sec_022_05775adc5abab439.mp3",
+      "audio_text": "名刺も本名も出さないまま、僕は自然と声を低く落として応じた。",
+      "duration_ms": 6480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_023": {
+      "audio_file": "ep03_observers_costume_ch01_sec_023_5add1e466852c66e.mp3",
+      "audio_text": "「ああ。君も来ていたのか、ワン」",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_024": {
+      "audio_file": "ep03_observers_costume_ch01_sec_024_259e7ca73c263f5f.mp3",
+      "audio_text": "『はい。記録の照合に』",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch01:sec_025": {
+      "audio_file": "ep03_observers_costume_ch01_sec_025_77752a3fe7fca221.mp3",
+      "audio_text": "バイザーの奥の瞳が、ほんのわずかだけ細められた気がした。",
+      "duration_ms": 5376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_000": {
+      "audio_file": "ep03_observers_costume_ch02_sec_000_0d035aa79960f361.mp3",
+      "audio_text": "第2章、台本にない泡宇宙",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_001": {
+      "audio_file": "ep03_observers_costume_ch02_sec_001_46eeb6f972359ec9.mp3",
+      "audio_text": "二人で並んだ写真を何枚か撮られたあと、僕たちは吹き抜けを見下ろす二階の連絡通路へ移動した。",
+      "duration_ms": 8376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_002": {
+      "audio_file": "ep03_observers_costume_ch02_sec_002_6439bb1696a776fc.mp3",
+      "audio_text": "ガラスの手すりの向こうでは、何千人もの参加者が色とりどりの衣装や冬物のコートを着て、ゆっくりと渦を巻くようにホールを行き交っている。",
+      "duration_ms": 11232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_003": {
+      "audio_file": "ep03_observers_costume_ch02_sec_003_e23a66dd1a8e2067.mp3",
+      "audio_text": "『これほど多くの個体が一度に集まると、予測モデルの負荷が上がりますね』",
+      "duration_ms": 6168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_004": {
+      "audio_file": "ep03_observers_costume_ch02_sec_004_d0e10bfe96f7ec9c.mp3",
+      "audio_text": "「計算を急ぐ必要はないさ。ただ記録すればいい」",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_005": {
+      "audio_file": "ep03_observers_costume_ch02_sec_005_4e3503f4b30969e3.mp3",
+      "audio_text": "アニメの第4話にあった台詞を返すと、ワン役の彼女は小さく頷いた。声色を無理に作っている感じがないのに、言葉の切り方や間の取り方が、アニメのワンそのものだった。名前も知らない相手と、最初から決まっていた相棒のように会話が噛み合っていくのが心地よかった。",
+      "duration_ms": 23544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_006": {
+      "audio_file": "ep03_observers_costume_ch02_sec_006_c20b6930c4e7407b.mp3",
+      "audio_text": "眼下の人の流れを眺めているうちに、ふと、アニメのどの話にもなかった場面が頭に浮かんだ。",
+      "duration_ms": 8016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_007": {
+      "audio_file": "ep03_observers_costume_ch02_sec_007_e1a3b40bc675c99f.mp3",
+      "audio_text": "「……なあ、ワン。今、記録にない泡世界をひとつ思いついたんだ」",
+      "duration_ms": 6144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_008": {
+      "audio_file": "ep03_observers_costume_ch02_sec_008_7264084f88a90cb5.mp3",
+      "audio_text": "『どのような世界ですか』",
+      "duration_ms": 2496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_009": {
+      "audio_file": "ep03_observers_costume_ch02_sec_009_3e15f7cc541052d1.mp3",
+      "audio_text": "手すりの向こうを見つめたまま、僕は思いつくままに言葉を紡いだ。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_010": {
+      "audio_file": "ep03_observers_costume_ch02_sec_010_2631607211609d07.mp3",
+      "audio_text": "「夕方の私鉄の駅がある。そこに、毎日同じ時刻の電車に乗って帰る住人が一人いるんだ。ある日その住人は、自分の暮らす街が、誰かに計算された箱庭じゃないかと疑い始める」",
+      "duration_ms": 15240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_011": {
+      "audio_file": "ep03_observers_costume_ch02_sec_011_215599a6999c5f6e.mp3",
+      "audio_text": "『自分の世界を疑う個体ですね。珍しいことではありません』",
+      "duration_ms": 5976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_012": {
+      "audio_file": "ep03_observers_costume_ch02_sec_012_6740b484331bc239.mp3",
+      "audio_text": "「ああ。けれど、確かめる方法がない。だからその住人は、せめて観察者の予測を裏切ろうとする。いつもホームの自動販売機で買う温かいお茶をやめて、冷たい炭酸水を買う。それから、いつも降りる駅のひとつ手前で降りて、一度も通ったことのない細い路地へ曲がってみるんだ」",
+      "duration_ms": 22632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_013": {
+      "audio_file": "ep03_observers_costume_ch02_sec_013_b5aadc0494647515.mp3",
+      "audio_text": "黒いロングコートの袖口に指を添えて話していると、頭の中でその住人が本当に改札を抜け、知らない路地へ足を踏み入れていくのが見えるようだった。誰かが書いた台本ではない物語が、今ここで、自分の言葉から生まれていく。",
+      "duration_ms": 19152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_014": {
+      "audio_file": "ep03_observers_costume_ch02_sec_014_032fd3ef14a0d912.mp3",
+      "audio_text": "隣に立つワンは、水色のバイザーの奥でわずかに瞬きをした。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_015": {
+      "audio_file": "ep03_observers_costume_ch02_sec_015_fa49485e128afc46.mp3",
+      "audio_text": "『興味深い揺らぎですね、ゼロ。その個体は、普段と違う選択をすることで、自分が決められたプログラムではなく、意志を持った存在だと確かめようとしている』",
+      "duration_ms": 13008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_016": {
+      "audio_file": "ep03_observers_costume_ch02_sec_016_612e6fec65d1797f.mp3",
+      "audio_text": "一拍置いて、彼女は眼下の雑踏へ視線を移した。",
+      "duration_ms": 5160,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_017": {
+      "audio_file": "ep03_observers_costume_ch02_sec_017_3a087b7df1769cb7.mp3",
+      "audio_text": "『けれど、ひとつ手前の駅にもちゃんと夕日は差していて、曲がった先の路地にも、誰かの家の夕食の匂いがしている。世界は何事もなかったように、その個体の歩いた先を描き続けるのでしょうね』",
+      "duration_ms": 15768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_018": {
+      "audio_file": "ep03_observers_costume_ch02_sec_018_661b268483e9b6c8.mp3",
+      "audio_text": "背筋がぞくりとするほど、ワンらしい分析だった。",
+      "duration_ms": 4680,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_019": {
+      "audio_file": "ep03_observers_costume_ch02_sec_019_ab2fcd1c2f77741b.mp3",
+      "audio_text": "僕は小さく息を吐き、コートの立ち襟に顎を引きながら、胸の奥に浮かんだ実感をそのまま口にした。",
+      "duration_ms": 8976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_020": {
+      "audio_file": "ep03_observers_costume_ch02_sec_020_7b171adbf1e6ab1e.mp3",
+      "audio_text": "「不思議だな、ワン。部屋でアニメを見ているだけのときは、自分のいる世界まで、誰かの泡世界みたいに思えることがあった」",
+      "duration_ms": 9672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_021": {
+      "audio_file": "ep03_observers_costume_ch02_sec_021_7ad6766f19bd2979.mp3",
+      "audio_text": "『ええ』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_022": {
+      "audio_file": "ep03_observers_costume_ch02_sec_022_2882d5e96506dc03.mp3",
+      "audio_text": "「けれど今、こうして新しい泡世界を自分の頭で作り出してみると分かる。私は泡世界を創造する立場であって、泡世界の住人ではないんだな」",
+      "duration_ms": 11616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_023": {
+      "audio_file": "ep03_observers_costume_ch02_sec_023_80c4b8183549756d.mp3",
+      "audio_text": "口にした瞬間、妙な納得がすとんと胸の奥に落ちた。",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_024": {
+      "audio_file": "ep03_observers_costume_ch02_sec_024_e29a572d0732786c.mp3",
+      "audio_text": "そうだ。受け身で画面を眺めているだけじゃない。何もないところから一つの街と、一人分の迷いを生み出せるのなら、僕は作られる側ではなく、作る側にいるはずだ。",
+      "duration_ms": 14568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_000": {
+      "audio_file": "ep03_observers_costume_ch03_sec_000_c2d972df551c71e1.mp3",
+      "audio_text": "第3章、バイザーの奥の注釈",
+      "duration_ms": 4176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_001": {
+      "audio_file": "ep03_observers_costume_ch03_sec_001_86320c63bcfabea1.mp3",
+      "audio_text": "ワンは、すぐには答えなかった。",
+      "duration_ms": 3456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_002": {
+      "audio_file": "ep03_observers_costume_ch03_sec_002_05019e424542e324.mp3",
+      "audio_text": "群青色のケープの裾が、通路を通り抜けた空調の風にわずかに揺れる。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_003": {
+      "audio_file": "ep03_observers_costume_ch03_sec_003_c3d8304b7395c21f.mp3",
+      "audio_text": "『ええ。筋の通った推論です、ゼロ』",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_004": {
+      "audio_file": "ep03_observers_costume_ch03_sec_004_fa5064300129fc42.mp3",
+      "audio_text": "彼女は否定もせず、笑いもしなかった。ただ、半透明の水色のバイザーが天井の白い照明を薄く跳ね返し、その奥の青い瞳がまっすぐこちらを見上げた。",
+      "duration_ms": 14256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_005": {
+      "audio_file": "ep03_observers_costume_ch03_sec_005_ae9a404a9cf1712d.mp3",
+      "audio_text": "『……もっとも、さっきあなたが作った泡世界の住人が、帰りの電車の中で新しい物語を思いついたときも』",
+      "duration_ms": 9168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_006": {
+      "audio_file": "ep03_observers_costume_ch03_sec_006_a4358607725a65d1.mp3",
+      "audio_text": "静かな声が、吹き抜けのざわめきに紛れず耳に届く。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_007": {
+      "audio_file": "ep03_observers_costume_ch03_sec_007_1bb2c31141ba1ac6.mp3",
+      "audio_text": "『その住人はきっと、同じように納得するのでしょうね。自分は物語を創造する側だから、泡世界の住人ではない、と』",
+      "duration_ms": 10632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_008": {
+      "audio_file": "ep03_observers_costume_ch03_sec_008_ac839a9c44a9cd9e.mp3",
+      "audio_text": "言葉の意味が追いつくまでに、二秒ほどかかった。",
+      "duration_ms": 4440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_009": {
+      "audio_file": "ep03_observers_costume_ch03_sec_009_20f77c03dfc62e7a.mp3",
+      "audio_text": "喉の奥で、返しかけた息が止まる。",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_010": {
+      "audio_file": "ep03_observers_costume_ch03_sec_010_7f281ea844ec2a5c.mp3",
+      "audio_text": "箱庭の住人が、箱庭の中でさらに小さな箱庭を思い描くことはできる。物語をひとつ作れたからといって、自分が一番外側にいる証拠には、何ひとつなっていなかった。",
+      "duration_ms": 15528,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_011": {
+      "audio_file": "ep03_observers_costume_ch03_sec_011_db961c5ad0432f33.mp3",
+      "audio_text": "それだけではない。",
+      "duration_ms": 2208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_012": {
+      "audio_file": "ep03_observers_costume_ch03_sec_012_46d64adc00a46e67.mp3",
+      "audio_text": "さっき僕が「私は泡世界を創造する立場だ」と口にして安心した、あの納得そのものが――この銀の刺繍の入った黒いロングコートを着て、「観察者ゼロならそう言うだろう」という役に背中を押されて出てきた台詞だったとしたら。",
+      "duration_ms": 18048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_013": {
+      "audio_file": "ep03_observers_costume_ch03_sec_013_ca56762c0bb484c4.mp3",
+      "audio_text": "「……ワン、それは」",
+      "duration_ms": 2064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_014": {
+      "audio_file": "ep03_observers_costume_ch03_sec_014_7749d05aeabe62f0.mp3",
+      "audio_text": "言いかけたとき、頭上のスピーカーからチャイムが鳴り、コスプレエリアの終了時刻を告げるアナウンスが流れた。",
+      "duration_ms": 8544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_015": {
+      "audio_file": "ep03_observers_costume_ch03_sec_015_dfd726e84efbba6b.mp3",
+      "audio_text": "彼女は胸元の菱形の留め具にそっと指を添え、アニメのワンが第零世界の記録を閉じるときと同じ角度で、小さく一礼した。",
+      "duration_ms": 10896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_016": {
+      "audio_file": "ep03_observers_costume_ch03_sec_016_ef39650e9ae9b6a8.mp3",
+      "audio_text": "『そろそろ観測終了の時間ですね。……また次の宇宙で、ゼロ』",
+      "duration_ms": 6408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_017": {
+      "audio_file": "ep03_observers_costume_ch03_sec_017_1dee57b44963e7c6.mp3",
+      "audio_text": "「あ、待っ――」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_018": {
+      "audio_file": "ep03_observers_costume_ch03_sec_018_9e73c74f4ae51eb0.mp3",
+      "audio_text": "呼び止めるより早く、彼女は踵を返し、階段へ向かう参加者たちの波にすっと紛れ込んだ。",
+      "duration_ms": 8304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_019": {
+      "audio_file": "ep03_observers_costume_ch03_sec_019_8154fe572d0c560f.mp3",
+      "audio_text": "本名も、連絡先も聞いていない。銀青色の短い髪と水色のバイザーは、すぐに冬物のコートの群れの向こうへ見えなくなった。",
+      "duration_ms": 11688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_000": {
+      "audio_file": "ep03_observers_costume_ch04_sec_000_0c654f81236f1ff7.mp3",
+      "audio_text": "第4章、夕方の改札",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_001": {
+      "audio_file": "ep03_observers_costume_ch04_sec_001_bafe09dc16abbe9f.mp3",
+      "audio_text": "混雑する更衣室の鏡の前で、白銀の長いウィッグを外した。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_002": {
+      "audio_file": "ep03_observers_costume_ch04_sec_002_b55aaa87a2fd8bf4.mp3",
+      "audio_text": "指先で青灰色のカラーコンタクトを外した瞬間、蛍光灯の白い光が少しだけ眩しく滲む。",
+      "duration_ms": 8640,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_003": {
+      "audio_file": "ep03_observers_costume_ch04_sec_003_d80603fa88d4940e.mp3",
+      "audio_text": "硬い立ち襟のホックを外し、銀灰色の文様が走る黒いロングコートを裏返して丁寧に畳んだ。キャリーケースに収めてファスナーを閉めてしまうと、鏡の中に残ったのは、少し目の充血した、見慣れたグレーのパーカー姿の僕だけだった。",
+      "duration_ms": 19512,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_004": {
+      "audio_file": "ep03_observers_costume_ch04_sec_004_6ccf76173027f716.mp3",
+      "audio_text": "さっきまであんなに確かな輪郭をしていた観察者ゼロは、もうどこにもいない。",
+      "duration_ms": 6624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_005": {
+      "audio_file": "ep03_observers_costume_ch04_sec_005_bb96125a48243f78.mp3",
+      "audio_text": "キャリーケースの車輪を転がしながら、冬の夕暮れの展示場を出た。冷たい海風の中を、何千人もの人が駅へ向かって同じ歩調で歩いていく。",
+      "duration_ms": 13032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_006": {
+      "audio_file": "ep03_observers_costume_ch04_sec_006_4ace99776a92ac57.mp3",
+      "audio_text": "電車を二度乗り継ぎ、地元の私鉄の駅に着いた頃には、空は茜色から深い群青へと沈みかけていた。",
+      "duration_ms": 9384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_007": {
+      "audio_file": "ep03_observers_costume_ch04_sec_007_742801086c95b3d4.mp3",
+      "audio_text": "ホームに降りてキャリーケースの持ち手を引き上げたとき、脇にあった自動販売機の白い明かりが目に入った。",
+      "duration_ms": 8424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_008": {
+      "audio_file": "ep03_observers_costume_ch04_sec_008_1c4f41dad39ba8f2.mp3",
+      "audio_text": "温かいお茶の並んだ段と、その下の冷たい炭酸水のボタン。",
+      "duration_ms": 6048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_009": {
+      "audio_file": "ep03_observers_costume_ch04_sec_009_ce03b43b6e0a4f77.mp3",
+      "audio_text": "思わず歩みが緩んだ。",
+      "duration_ms": 2904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_010": {
+      "audio_file": "ep03_observers_costume_ch04_sec_010_13e082c71e0a3c22.mp3",
+      "audio_text": "そのまま階段を下り、夕方の改札を抜ける。家路を急ぐ人たちの肩がいくつもすれ違い、駅前の通りから、誰かの家の夕食に似た揚げ物の匂いが薄く流れてきた。",
+      "duration_ms": 14832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_011": {
+      "audio_file": "ep03_observers_costume_ch04_sec_011_4481170421286b7b.mp3",
+      "audio_text": "足が止まりそうになるのをこらえて、僕は改札横の暗いガラス窓を見た。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_012": {
+      "audio_file": "ep03_observers_costume_ch04_sec_012_dec14c6c8ba2108a.mp3",
+      "audio_text": "ガラスには、黒いキャリーケースを引いて立ち尽くす、普段着の僕が映っている。",
+      "duration_ms": 6672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_013": {
+      "audio_file": "ep03_observers_costume_ch04_sec_013_f45ae1cbfbdaf3e2.mp3",
+      "audio_text": "さっき展示場の吹き抜けで、僕が何もないところから創造したと思い込んでいた泡世界。夕方の私鉄の駅も、自動販売機の並びも、通りに漂う匂いも、何ひとつ世界の外側から持ってきたものなどなかった。すべて、僕が毎日通っているこの帰り道の記憶を、少しずつ切り貼りしただけだった。",
+      "duration_ms": 25800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_014": {
+      "audio_file": "ep03_observers_costume_ch04_sec_014_3e79c8d2054f2d03.mp3",
+      "audio_text": "暗いガラスの中の僕は、世界を見下ろす観察者ではなく、さっき自分が口頭で作ってワンに分析してもらっていた泡世界の住人と、見分けがつかないほど同じ顔をして立っていた。",
+      "duration_ms": 14328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_015": {
+      "audio_file": "ep03_observers_costume_ch04_sec_015_63a6110054757522.mp3",
+      "audio_text": "駅から続くいつもの道を歩きながら、ひとつ手前の角でふと足が止まる。",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_016": {
+      "audio_file": "ep03_observers_costume_ch04_sec_016_0da2f83989c092a2.mp3",
+      "audio_text": "住宅街へ抜ける、まだ一度も通ったことのない細い路地だった。ブロック塀の向こうに、残りわずかな夕日の色が落ちている。",
+      "duration_ms": 10824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_017": {
+      "audio_file": "ep03_observers_costume_ch04_sec_017_f3b646c2994bf72f.mp3",
+      "audio_text": "今ここでこの路地へ曲がれば、予測を裏切ろうとしたあの住人と同じになる。曲がらずに真っ直ぐ帰れば、昨日までと同じ設定通りの帰り道になる。",
+      "duration_ms": 12984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_018": {
+      "audio_file": "ep03_observers_costume_ch04_sec_018_cd0825a1e9fbbd14.mp3",
+      "audio_text": "どちらを選んでも、自分が泡世界の住人ではない証明にはならない。",
+      "duration_ms": 6096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_019": {
+      "audio_file": "ep03_observers_costume_ch04_sec_019_a353389e2c6d7395.mp3",
+      "audio_text": "白くなりかけた息を小さく吐いて苦笑し、僕は曲がらずに、いつもの真っ直ぐな道を歩き出した。アスファルトの上で、衣装の入ったキャリーケースの車輪が規則正しく乾いた音を立てる。",
+      "duration_ms": 15600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_020": {
+      "audio_file": "ep03_observers_costume_ch04_sec_020_f700c67a617d8891.mp3",
+      "audio_text": "アパートの部屋に戻り、玄関にキャリーケースを置いたあと、コートも脱がないままスマートフォンを取り出してメモ帳を開いた。",
+      "duration_ms": 9384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_021": {
+      "audio_file": "ep03_observers_costume_ch04_sec_021_76a2806feffd783b.mp3",
+      "audio_text": "真っ白な画面の一行目で、カーソルが静かに点滅している。",
+      "duration_ms": 5736,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_022": {
+      "audio_file": "ep03_observers_costume_ch04_sec_022_955e473ce952c358.mp3",
+      "audio_text": "僕は親指を動かし、今日ワンと途中で終わった、あの泡世界の住人の続きを一文だけ書き始めた。",
+      "duration_ms": 9192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
     }
   }
 }

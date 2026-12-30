@@ -1,7 +1,7 @@
 {
   "id": "ep05_save_point_ch03",
   "title": "セーブポイント - 第3章 どちらが待っているのか",
-  "illustration": null,
+  "illustration": "data/images/ep05_save_point.jpg",
   "audio_file": "data/ep05_save_point_ch03.mp3",
   "audio_js_file": "data/audio_js/ep05_save_point_ch03.js",
   "audio_version": "ff19970c16",

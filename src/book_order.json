@@ -1,6 +1,8 @@
 {
   "episodes": [
     "00_prologue.md",
+    "ep01_pain_in_dream.md",
+    "ep03_observers_costume.md",
     "ep05_save_point.md",
     "99_epilogue.md"
   ]

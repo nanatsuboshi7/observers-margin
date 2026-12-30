@@ -25,12 +25,92 @@
       "audio_version": "9ac93ea733"
     },
     {
+      "id": "ep01_pain_in_dream_ch01",
+      "title": "夢の中の痛み - 第1章 再生終了の前",
+      "audio_file": "data/ep01_pain_in_dream_ch01.mp3",
+      "data_file": "data/ep01_pain_in_dream_ch01.json",
+      "duration_ms": 187308,
+      "illustration": "data/images/ep01_pain_in_dream.jpg",
+      "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch01.js",
+      "audio_version": "045929baed"
+    },
+    {
+      "id": "ep01_pain_in_dream_ch02",
+      "title": "夢の中の痛み - 第2章 十月の駅と、痛い頬",
+      "audio_file": "data/ep01_pain_in_dream_ch02.mp3",
+      "data_file": "data/ep01_pain_in_dream_ch02.json",
+      "duration_ms": 264516,
+      "illustration": "data/images/ep01_pain_in_dream.jpg",
+      "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch02.js",
+      "audio_version": "179e14cf03"
+    },
+    {
+      "id": "ep01_pain_in_dream_ch03",
+      "title": "夢の中の痛み - 第3章 痛くないベッド",
+      "audio_file": "data/ep01_pain_in_dream_ch03.mp3",
+      "data_file": "data/ep01_pain_in_dream_ch03.json",
+      "duration_ms": 168072,
+      "illustration": "data/images/ep01_pain_in_dream.jpg",
+      "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch03.js",
+      "audio_version": "55e2332105"
+    },
+    {
+      "id": "ep01_pain_in_dream_ch04",
+      "title": "夢の中の痛み - 第4章 三度目の目覚め",
+      "audio_file": "data/ep01_pain_in_dream_ch04.mp3",
+      "data_file": "data/ep01_pain_in_dream_ch04.json",
+      "duration_ms": 160788,
+      "illustration": "data/images/ep01_pain_in_dream.jpg",
+      "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch04.js",
+      "audio_version": "2824fe1047"
+    },
+    {
+      "id": "ep03_observers_costume_ch01",
+      "title": "観察者の衣装 - 第1章 黒衣と水色のバイザー",
+      "audio_file": "data/ep03_observers_costume_ch01.mp3",
+      "data_file": "data/ep03_observers_costume_ch01.json",
+      "duration_ms": 240336,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep03_observers_costume_ch01.js",
+      "audio_version": "9cf7421a70"
+    },
+    {
+      "id": "ep03_observers_costume_ch02",
+      "title": "観察者の衣装 - 第2章 台本にない泡宇宙",
+      "audio_file": "data/ep03_observers_costume_ch02.mp3",
+      "data_file": "data/ep03_observers_costume_ch02.json",
+      "duration_ms": 247128,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep03_observers_costume_ch02.js",
+      "audio_version": "b830354ad8"
+    },
+    {
+      "id": "ep03_observers_costume_ch03",
+      "title": "観察者の衣装 - 第3章 バイザーの奥の注釈",
+      "audio_file": "data/ep03_observers_costume_ch03.mp3",
+      "data_file": "data/ep03_observers_costume_ch03.json",
+      "duration_ms": 157644,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep03_observers_costume_ch03.js",
+      "audio_version": "8578f82d3b"
+    },
+    {
+      "id": "ep03_observers_costume_ch04",
+      "title": "観察者の衣装 - 第4章 夕方の改札",
+      "audio_file": "data/ep03_observers_costume_ch04.mp3",
+      "data_file": "data/ep03_observers_costume_ch04.json",
+      "duration_ms": 235440,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep03_observers_costume_ch04.js",
+      "audio_version": "dea10db61d"
+    },
+    {
       "id": "ep05_save_point_ch01",
       "title": "セーブポイント - 第1章 泡世界の約束",
       "audio_file": "data/ep05_save_point_ch01.mp3",
       "data_file": "data/ep05_save_point_ch01.json",
       "duration_ms": 248748,
-      "illustration": null,
+      "illustration": "data/images/ep05_save_point.jpg",
       "audio_js_file": "data/audio_js/ep05_save_point_ch01.js",
       "audio_version": "65ab7a1087"
     },
@@ -40,7 +120,7 @@
       "audio_file": "data/ep05_save_point_ch02.mp3",
       "data_file": "data/ep05_save_point_ch02.json",
       "duration_ms": 201180,
-      "illustration": null,
+      "illustration": "data/images/ep05_save_point.jpg",
       "audio_js_file": "data/audio_js/ep05_save_point_ch02.js",
       "audio_version": "55a6546163"
     },
@@ -50,7 +130,7 @@
       "audio_file": "data/ep05_save_point_ch03.mp3",
       "data_file": "data/ep05_save_point_ch03.json",
       "duration_ms": 139344,
-      "illustration": null,
+      "illustration": "data/images/ep05_save_point.jpg",
       "audio_js_file": "data/audio_js/ep05_save_point_ch03.js",
       "audio_version": "ff19970c16"
     },
@@ -60,7 +140,7 @@
       "audio_file": "data/ep05_save_point_ch04.mp3",
       "data_file": "data/ep05_save_point_ch04.json",
       "duration_ms": 173328,
-      "illustration": null,
+      "illustration": "data/images/ep05_save_point.jpg",
       "audio_js_file": "data/audio_js/ep05_save_point_ch04.js",
       "audio_version": "e97c436bc9"
     },

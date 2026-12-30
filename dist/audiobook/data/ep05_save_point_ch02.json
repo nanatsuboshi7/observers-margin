@@ -1,7 +1,7 @@
 {
   "id": "ep05_save_point_ch02",
   "title": "セーブポイント - 第2章 さっき見たドラマ",
-  "illustration": null,
+  "illustration": "data/images/ep05_save_point.jpg",
   "audio_file": "data/ep05_save_point_ch02.mp3",
   "audio_js_file": "data/audio_js/ep05_save_point_ch02.js",
   "audio_version": "55a6546163",
