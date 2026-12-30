@@ -3441,17 +3441,9 @@
       "speed": 1.0
     },
     "ep03_observers_costume_ch01:sec_025": {
-      "audio_file": "ep03_observers_costume_ch01_sec_025_77752a3fe7fca221.mp3",
-      "audio_text": "バイザーの奥の瞳が、ほんのわずかだけ細められた気がした。",
-      "duration_ms": 5376,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch02:sec_000": {
-      "audio_file": "ep03_observers_costume_ch02_sec_000_0d035aa79960f361.mp3",
-      "audio_text": "第2章、台本にない泡宇宙",
-      "duration_ms": 3744,
+      "audio_file": "ep03_observers_costume_ch01_sec_025_ebbad2a852b3e1ba.mp3",
+      "audio_text": "バイザーの奥で、目元がほんのわずかだけ和らいだ気がした。",
+      "duration_ms": 5232,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -3488,15 +3480,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_005": {
-      "audio_file": "ep03_observers_costume_ch02_sec_005_4e3503f4b30969e3.mp3",
-      "audio_text": "アニメの第4話にあった台詞を返すと、ワン役の彼女は小さく頷いた。声色を無理に作っている感じがないのに、言葉の切り方や間の取り方が、アニメのワンそのものだった。名前も知らない相手と、最初から決まっていた相棒のように会話が噛み合っていくのが心地よかった。",
-      "duration_ms": 23544,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch02:sec_006": {
+    "ep03_observers_costume_ch02:sec_010": {
       "audio_file": "ep03_observers_costume_ch02_sec_006_c20b6930c4e7407b.mp3",
       "audio_text": "眼下の人の流れを眺めているうちに、ふと、アニメのどの話にもなかった場面が頭に浮かんだ。",
       "duration_ms": 8016,
@@ -3504,7 +3488,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_007": {
+    "ep03_observers_costume_ch02:sec_011": {
       "audio_file": "ep03_observers_costume_ch02_sec_007_e1a3b40bc675c99f.mp3",
       "audio_text": "「……なあ、ワン。今、記録にない泡世界をひとつ思いついたんだ」",
       "duration_ms": 6144,
@@ -3512,7 +3496,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_008": {
+    "ep03_observers_costume_ch02:sec_012": {
       "audio_file": "ep03_observers_costume_ch02_sec_008_7264084f88a90cb5.mp3",
       "audio_text": "『どのような世界ですか』",
       "duration_ms": 2496,
@@ -3520,7 +3504,7 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_009": {
+    "ep03_observers_costume_ch02:sec_013": {
       "audio_file": "ep03_observers_costume_ch02_sec_009_3e15f7cc541052d1.mp3",
       "audio_text": "手すりの向こうを見つめたまま、僕は思いつくままに言葉を紡いだ。",
       "duration_ms": 5856,
@@ -3528,7 +3512,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_010": {
+    "ep03_observers_costume_ch02:sec_014": {
       "audio_file": "ep03_observers_costume_ch02_sec_010_2631607211609d07.mp3",
       "audio_text": "「夕方の私鉄の駅がある。そこに、毎日同じ時刻の電車に乗って帰る住人が一人いるんだ。ある日その住人は、自分の暮らす街が、誰かに計算された箱庭じゃないかと疑い始める」",
       "duration_ms": 15240,
@@ -3536,7 +3520,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_011": {
+    "ep03_observers_costume_ch02:sec_015": {
       "audio_file": "ep03_observers_costume_ch02_sec_011_215599a6999c5f6e.mp3",
       "audio_text": "『自分の世界を疑う個体ですね。珍しいことではありません』",
       "duration_ms": 5976,
@@ -3544,7 +3528,7 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_012": {
+    "ep03_observers_costume_ch02:sec_016": {
       "audio_file": "ep03_observers_costume_ch02_sec_012_6740b484331bc239.mp3",
       "audio_text": "「ああ。けれど、確かめる方法がない。だからその住人は、せめて観察者の予測を裏切ろうとする。いつもホームの自動販売機で買う温かいお茶をやめて、冷たい炭酸水を買う。それから、いつも降りる駅のひとつ手前で降りて、一度も通ったことのない細い路地へ曲がってみるんだ」",
       "duration_ms": 22632,
@@ -3552,7 +3536,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_013": {
+    "ep03_observers_costume_ch02:sec_017": {
       "audio_file": "ep03_observers_costume_ch02_sec_013_b5aadc0494647515.mp3",
       "audio_text": "黒いロングコートの袖口に指を添えて話していると、頭の中でその住人が本当に改札を抜け、知らない路地へ足を踏み入れていくのが見えるようだった。誰かが書いた台本ではない物語が、今ここで、自分の言葉から生まれていく。",
       "duration_ms": 19152,
@@ -3560,15 +3544,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_014": {
-      "audio_file": "ep03_observers_costume_ch02_sec_014_032fd3ef14a0d912.mp3",
-      "audio_text": "隣に立つワンは、水色のバイザーの奥でわずかに瞬きをした。",
-      "duration_ms": 5904,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch02:sec_015": {
+    "ep03_observers_costume_ch02:sec_019": {
       "audio_file": "ep03_observers_costume_ch02_sec_015_fa49485e128afc46.mp3",
       "audio_text": "『興味深い揺らぎですね、ゼロ。その個体は、普段と違う選択をすることで、自分が決められたプログラムではなく、意志を持った存在だと確かめようとしている』",
       "duration_ms": 13008,
@@ -3576,7 +3552,7 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_016": {
+    "ep03_observers_costume_ch02:sec_020": {
       "audio_file": "ep03_observers_costume_ch02_sec_016_612e6fec65d1797f.mp3",
       "audio_text": "一拍置いて、彼女は眼下の雑踏へ視線を移した。",
       "duration_ms": 5160,
@@ -3584,7 +3560,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_017": {
+    "ep03_observers_costume_ch02:sec_021": {
       "audio_file": "ep03_observers_costume_ch02_sec_017_3a087b7df1769cb7.mp3",
       "audio_text": "『けれど、ひとつ手前の駅にもちゃんと夕日は差していて、曲がった先の路地にも、誰かの家の夕食の匂いがしている。世界は何事もなかったように、その個体の歩いた先を描き続けるのでしょうね』",
       "duration_ms": 15768,
@@ -3592,7 +3568,7 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_018": {
+    "ep03_observers_costume_ch02:sec_022": {
       "audio_file": "ep03_observers_costume_ch02_sec_018_661b268483e9b6c8.mp3",
       "audio_text": "背筋がぞくりとするほど、ワンらしい分析だった。",
       "duration_ms": 4680,
@@ -3600,52 +3576,148 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_019": {
-      "audio_file": "ep03_observers_costume_ch02_sec_019_ab2fcd1c2f77741b.mp3",
-      "audio_text": "僕は小さく息を吐き、コートの立ち襟に顎を引きながら、胸の奥に浮かんだ実感をそのまま口にした。",
-      "duration_ms": 8976,
+    "ep03_observers_costume_ch02:sec_000": {
+      "audio_file": "ep03_observers_costume_ch02_sec_000_3bccc02d5bb4e105.mp3",
+      "audio_text": "第2章、台本にない泡世界",
+      "duration_ms": 3696,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_020": {
-      "audio_file": "ep03_observers_costume_ch02_sec_020_7b171adbf1e6ab1e.mp3",
-      "audio_text": "「不思議だな、ワン。部屋でアニメを見ているだけのときは、自分のいる世界まで、誰かの泡世界みたいに思えることがあった」",
-      "duration_ms": 9672,
+    "ep03_observers_costume_ch02:sec_009": {
+      "audio_file": "ep03_observers_costume_ch02_sec_009_1e6b3bae86700e5a.mp3",
+      "audio_text": "声色を無理に作っている感じがないのに、言葉の切り方や間の取り方が、もうアニメのワンそのものに戻っていた。名前も知らない相手と、最初から決まっていた相棒のように会話が噛み合っていくのが心地よかった。",
+      "duration_ms": 17640,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_028": {
+      "audio_file": "ep03_observers_costume_ch02_sec_028_35f9fdc6bdcf0208.mp3",
+      "audio_text": "「部屋でアニメを見ているだけのときは、自分のいる世界まで、誰かの泡世界みたいに思えることがあった。……でも、なんだか安心したよ」",
+      "duration_ms": 10440,
       "engine": "azure-tts",
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_021": {
-      "audio_file": "ep03_observers_costume_ch02_sec_021_7ad6766f19bd2979.mp3",
-      "audio_text": "『ええ』",
-      "duration_ms": 1872,
+    "ep03_observers_costume_ch02:sec_033": {
+      "audio_file": "ep03_observers_costume_ch02_sec_033_b3424d110b425d93.mp3",
+      "audio_text": "口にした瞬間、ささやかな納得がすとんと胸の奥に落ちた。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_005": {
+      "audio_file": "ep03_observers_costume_ch02_sec_005_e455372f6a624b4b.mp3",
+      "audio_text": "アニメの第4話にあった台詞を返すと、彼女は『そうですね』と頷きかけて――ふいに小さく息をのみ、片手で水色のバイザーを押さえた。",
+      "duration_ms": 11784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_006": {
+      "audio_file": "ep03_observers_costume_ch02_sec_006_7c0fd7dba826820b.mp3",
+      "audio_text": "『……すみません。これ、すぐずれちゃって』",
+      "duration_ms": 4104,
       "engine": "azure-tts",
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch02:sec_022": {
-      "audio_file": "ep03_observers_costume_ch02_sec_022_2882d5e96506dc03.mp3",
-      "audio_text": "「けれど今、こうして新しい泡世界を自分の頭で作り出してみると分かる。私は泡世界を創造する立場であって、泡世界の住人ではないんだな」",
-      "duration_ms": 11616,
+    "ep03_observers_costume_ch02:sec_007": {
+      "audio_file": "ep03_observers_costume_ch02_sec_007_af19e60fa572f0bb.mp3",
+      "audio_text": "急に年相応の普通の声になって、僕たちはどちらからともなく小さく笑った。彼女は軽く咳払いをしてバイザーの位置を直すと、すぐにまた背筋を伸ばす。",
+      "duration_ms": 13680,
       "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_008": {
+      "audio_file": "ep03_observers_costume_ch02_sec_008_23c97e15e72f94d8.mp3",
+      "audio_text": "『……失礼しました。観測を続けましょう、ゼロ』",
+      "duration_ms": 5040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_018": {
+      "audio_file": "ep03_observers_costume_ch02_sec_018_28a97ed7791c327b.mp3",
+      "audio_text": "隣に立つワンは、顎をわずかに引いて考えるような仕草をした。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep03_observers_costume_ch02:sec_023": {
-      "audio_file": "ep03_observers_costume_ch02_sec_023_80c4b8183549756d.mp3",
-      "audio_text": "口にした瞬間、妙な納得がすとんと胸の奥に落ちた。",
-      "duration_ms": 5328,
+      "audio_file": "ep03_observers_costume_ch02_sec_023_8bd4de8b52c351a3.mp3",
+      "audio_text": "僕は眼下の人の流れを見下ろしながら、小さく息を吐いた。",
+      "duration_ms": 5616,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep03_observers_costume_ch02:sec_024": {
-      "audio_file": "ep03_observers_costume_ch02_sec_024_e29a572d0732786c.mp3",
-      "audio_text": "そうだ。受け身で画面を眺めているだけじゃない。何もないところから一つの街と、一人分の迷いを生み出せるのなら、僕は作られる側ではなく、作る側にいるはずだ。",
-      "duration_ms": 14568,
+      "audio_file": "ep03_observers_costume_ch02_sec_024_8fda8247f8b0ab8b.mp3",
+      "audio_text": "「……なんだ。案外、簡単なんだな」",
+      "duration_ms": 4032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_025": {
+      "audio_file": "ep03_observers_costume_ch02_sec_025_d8255928f67f64a6.mp3",
+      "audio_text": "『何がですか』",
+      "duration_ms": 1896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_026": {
+      "audio_file": "ep03_observers_costume_ch02_sec_026_4820d757fe34765d.mp3",
+      "audio_text": "「世界をひとつ作るのがさ」",
+      "duration_ms": 2568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_027": {
+      "audio_file": "ep03_observers_costume_ch02_sec_027_3a350c360ddff27c.mp3",
+      "audio_text": "黒いロングコートの胸元を、指先で軽く押さえた。",
+      "duration_ms": 4920,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_029": {
+      "audio_file": "ep03_observers_costume_ch02_sec_029_0574c028cab24e77.mp3",
+      "audio_text": "『安心、ですか』",
+      "duration_ms": 2064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_030": {
+      "audio_file": "ep03_observers_costume_ch02_sec_030_80ea86d08aa0fb23.mp3",
+      "audio_text": "「ああ。こうして新しい世界を作れるなら、どうやら私は、こっち側らしい」",
+      "duration_ms": 7008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_031": {
+      "audio_file": "ep03_observers_costume_ch02_sec_031_c3e0da0c0e4c8e8d.mp3",
+      "audio_text": "コートの立ち襟にわずかに顎を引く。",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch02:sec_032": {
+      "audio_file": "ep03_observers_costume_ch02_sec_032_1f8e03c54465d837.mp3",
+      "audio_text": "「世界を作る側だよ」",
+      "duration_ms": 2352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
     "ep03_observers_costume_ch03:sec_000": {
@@ -3680,34 +3752,10 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_004": {
-      "audio_file": "ep03_observers_costume_ch03_sec_004_fa5064300129fc42.mp3",
-      "audio_text": "彼女は否定もせず、笑いもしなかった。ただ、半透明の水色のバイザーが天井の白い照明を薄く跳ね返し、その奥の青い瞳がまっすぐこちらを見上げた。",
-      "duration_ms": 14256,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
     "ep03_observers_costume_ch03:sec_005": {
       "audio_file": "ep03_observers_costume_ch03_sec_005_ae9a404a9cf1712d.mp3",
       "audio_text": "『……もっとも、さっきあなたが作った泡世界の住人が、帰りの電車の中で新しい物語を思いついたときも』",
       "duration_ms": 9168,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch03:sec_006": {
-      "audio_file": "ep03_observers_costume_ch03_sec_006_a4358607725a65d1.mp3",
-      "audio_text": "静かな声が、吹き抜けのざわめきに紛れず耳に届く。",
-      "duration_ms": 5232,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch03:sec_007": {
-      "audio_file": "ep03_observers_costume_ch03_sec_007_1bb2c31141ba1ac6.mp3",
-      "audio_text": "『その住人はきっと、同じように納得するのでしょうね。自分は物語を創造する側だから、泡世界の住人ではない、と』",
-      "duration_ms": 10632,
       "engine": "azure-tts",
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
@@ -3728,31 +3776,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_010": {
-      "audio_file": "ep03_observers_costume_ch03_sec_010_7f281ea844ec2a5c.mp3",
-      "audio_text": "箱庭の住人が、箱庭の中でさらに小さな箱庭を思い描くことはできる。物語をひとつ作れたからといって、自分が一番外側にいる証拠には、何ひとつなっていなかった。",
-      "duration_ms": 15528,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch03:sec_011": {
-      "audio_file": "ep03_observers_costume_ch03_sec_011_db961c5ad0432f33.mp3",
-      "audio_text": "それだけではない。",
-      "duration_ms": 2208,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch03:sec_012": {
-      "audio_file": "ep03_observers_costume_ch03_sec_012_46d64adc00a46e67.mp3",
-      "audio_text": "さっき僕が「私は泡世界を創造する立場だ」と口にして安心した、あの納得そのものが――この銀の刺繍の入った黒いロングコートを着て、「観察者ゼロならそう言うだろう」という役に背中を押されて出てきた台詞だったとしたら。",
-      "duration_ms": 18048,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch03:sec_013": {
+    "ep03_observers_costume_ch03:sec_014": {
       "audio_file": "ep03_observers_costume_ch03_sec_013_ca56762c0bb484c4.mp3",
       "audio_text": "「……ワン、それは」",
       "duration_ms": 2064,
@@ -3760,7 +3784,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_014": {
+    "ep03_observers_costume_ch03:sec_015": {
       "audio_file": "ep03_observers_costume_ch03_sec_014_7749d05aeabe62f0.mp3",
       "audio_text": "言いかけたとき、頭上のスピーカーからチャイムが鳴り、コスプレエリアの終了時刻を告げるアナウンスが流れた。",
       "duration_ms": 8544,
@@ -3768,7 +3792,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_015": {
+    "ep03_observers_costume_ch03:sec_016": {
       "audio_file": "ep03_observers_costume_ch03_sec_015_dfd726e84efbba6b.mp3",
       "audio_text": "彼女は胸元の菱形の留め具にそっと指を添え、アニメのワンが第零世界の記録を閉じるときと同じ角度で、小さく一礼した。",
       "duration_ms": 10896,
@@ -3776,7 +3800,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_016": {
+    "ep03_observers_costume_ch03:sec_017": {
       "audio_file": "ep03_observers_costume_ch03_sec_016_ef39650e9ae9b6a8.mp3",
       "audio_text": "『そろそろ観測終了の時間ですね。……また次の宇宙で、ゼロ』",
       "duration_ms": 6408,
@@ -3784,7 +3808,7 @@
       "voice": "ja-JP-ShioriNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_017": {
+    "ep03_observers_costume_ch03:sec_018": {
       "audio_file": "ep03_observers_costume_ch03_sec_017_1dee57b44963e7c6.mp3",
       "audio_text": "「あ、待っ――」",
       "duration_ms": 1872,
@@ -3792,7 +3816,7 @@
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_018": {
+    "ep03_observers_costume_ch03:sec_019": {
       "audio_file": "ep03_observers_costume_ch03_sec_018_9e73c74f4ae51eb0.mp3",
       "audio_text": "呼び止めるより早く、彼女は踵を返し、階段へ向かう参加者たちの波にすっと紛れ込んだ。",
       "duration_ms": 8304,
@@ -3800,10 +3824,66 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch03:sec_019": {
+    "ep03_observers_costume_ch03:sec_020": {
       "audio_file": "ep03_observers_costume_ch03_sec_019_8154fe572d0c560f.mp3",
       "audio_text": "本名も、連絡先も聞いていない。銀青色の短い髪と水色のバイザーは、すぐに冬物のコートの群れの向こうへ見えなくなった。",
       "duration_ms": 11688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_004": {
+      "audio_file": "ep03_observers_costume_ch03_sec_004_93e49802c7db3d68.mp3",
+      "audio_text": "彼女は否定もせず、笑いもしなかった。ただ、半透明の水色のバイザーが天井の白い照明を薄く跳ね返し、その奥から静かな声が返ってきた。",
+      "duration_ms": 13440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_006": {
+      "audio_file": "ep03_observers_costume_ch03_sec_006_d2344cffce8fdd4d.mp3",
+      "audio_text": "落ち着いた声が、吹き抜けのざわめきに紛れず耳に届く。",
+      "duration_ms": 5256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_007": {
+      "audio_file": "ep03_observers_costume_ch03_sec_007_a24e93d2ee1da89e.mp3",
+      "audio_text": "『その住人はきっと、同じように安心するのでしょうね。自分は世界を作る側だから、泡世界の住人ではない、と』",
+      "duration_ms": 10152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_013": {
+      "audio_file": "ep03_observers_costume_ch03_sec_013_eb59b57d1fd74c37.mp3",
+      "audio_text": "さっき僕が「どうやら私は、こっち側らしい」と口にして安心した、あの気持ちそのものが――この銀の刺繍の入った黒いロングコートを着て、「観察者ゼロならそう言うだろう」という役に背中を押されて出てきた台詞だったとしたら。",
+      "duration_ms": 17856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_010": {
+      "audio_file": "ep03_observers_costume_ch03_sec_010_be5bc40ac6904fca.mp3",
+      "audio_text": "僕はもう一度、手すりの向こうを見下ろした。",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_011": {
+      "audio_file": "ep03_observers_costume_ch03_sec_011_3039c55e7e52c6c2.mp3",
+      "audio_text": "眼下を行き交う人の流れの中で、カメラを提げた誰かがひとり、立ち止まってこちらを見上げていた。",
+      "duration_ms": 8088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch03:sec_012": {
+      "audio_file": "ep03_observers_costume_ch03_sec_012_0032d5b3617dc3d3.mp3",
+      "audio_text": "思わず、手すりから半歩下がる。",
+      "duration_ms": 3552,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -3848,14 +3928,6 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch04:sec_005": {
-      "audio_file": "ep03_observers_costume_ch04_sec_005_bb96125a48243f78.mp3",
-      "audio_text": "キャリーケースの車輪を転がしながら、冬の夕暮れの展示場を出た。冷たい海風の中を、何千人もの人が駅へ向かって同じ歩調で歩いていく。",
-      "duration_ms": 13032,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
     "ep03_observers_costume_ch04:sec_006": {
       "audio_file": "ep03_observers_costume_ch04_sec_006_4ace99776a92ac57.mp3",
       "audio_text": "電車を二度乗り継ぎ、地元の私鉄の駅に着いた頃には、空は茜色から深い群青へと沈みかけていた。",
@@ -3888,23 +3960,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch04:sec_010": {
-      "audio_file": "ep03_observers_costume_ch04_sec_010_13e082c71e0a3c22.mp3",
-      "audio_text": "そのまま階段を下り、夕方の改札を抜ける。家路を急ぐ人たちの肩がいくつもすれ違い、駅前の通りから、誰かの家の夕食に似た揚げ物の匂いが薄く流れてきた。",
-      "duration_ms": 14832,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
     "ep03_observers_costume_ch04:sec_011": {
-      "audio_file": "ep03_observers_costume_ch04_sec_011_4481170421286b7b.mp3",
-      "audio_text": "足が止まりそうになるのをこらえて、僕は改札横の暗いガラス窓を見た。",
-      "duration_ms": 6600,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_012": {
       "audio_file": "ep03_observers_costume_ch04_sec_012_dec14c6c8ba2108a.mp3",
       "audio_text": "ガラスには、黒いキャリーケースを引いて立ち尽くす、普段着の僕が映っている。",
       "duration_ms": 6672,
@@ -3912,23 +3968,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch04:sec_013": {
-      "audio_file": "ep03_observers_costume_ch04_sec_013_f45ae1cbfbdaf3e2.mp3",
-      "audio_text": "さっき展示場の吹き抜けで、僕が何もないところから創造したと思い込んでいた泡世界。夕方の私鉄の駅も、自動販売機の並びも、通りに漂う匂いも、何ひとつ世界の外側から持ってきたものなどなかった。すべて、僕が毎日通っているこの帰り道の記憶を、少しずつ切り貼りしただけだった。",
-      "duration_ms": 25800,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
     "ep03_observers_costume_ch04:sec_014": {
-      "audio_file": "ep03_observers_costume_ch04_sec_014_3e79c8d2054f2d03.mp3",
-      "audio_text": "暗いガラスの中の僕は、世界を見下ろす観察者ではなく、さっき自分が口頭で作ってワンに分析してもらっていた泡世界の住人と、見分けがつかないほど同じ顔をして立っていた。",
-      "duration_ms": 14328,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_015": {
       "audio_file": "ep03_observers_costume_ch04_sec_015_63a6110054757522.mp3",
       "audio_text": "駅から続くいつもの道を歩きながら、ひとつ手前の角でふと足が止まる。",
       "duration_ms": 6816,
@@ -3936,7 +3976,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch04:sec_016": {
+    "ep03_observers_costume_ch04:sec_015": {
       "audio_file": "ep03_observers_costume_ch04_sec_016_0da2f83989c092a2.mp3",
       "audio_text": "住宅街へ抜ける、まだ一度も通ったことのない細い路地だった。ブロック塀の向こうに、残りわずかな夕日の色が落ちている。",
       "duration_ms": 10824,
@@ -3944,39 +3984,7 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "ep03_observers_costume_ch04:sec_017": {
-      "audio_file": "ep03_observers_costume_ch04_sec_017_f3b646c2994bf72f.mp3",
-      "audio_text": "今ここでこの路地へ曲がれば、予測を裏切ろうとしたあの住人と同じになる。曲がらずに真っ直ぐ帰れば、昨日までと同じ設定通りの帰り道になる。",
-      "duration_ms": 12984,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_018": {
-      "audio_file": "ep03_observers_costume_ch04_sec_018_cd0825a1e9fbbd14.mp3",
-      "audio_text": "どちらを選んでも、自分が泡世界の住人ではない証明にはならない。",
-      "duration_ms": 6096,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_019": {
-      "audio_file": "ep03_observers_costume_ch04_sec_019_a353389e2c6d7395.mp3",
-      "audio_text": "白くなりかけた息を小さく吐いて苦笑し、僕は曲がらずに、いつもの真っ直ぐな道を歩き出した。アスファルトの上で、衣装の入ったキャリーケースの車輪が規則正しく乾いた音を立てる。",
-      "duration_ms": 15600,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_020": {
-      "audio_file": "ep03_observers_costume_ch04_sec_020_f700c67a617d8891.mp3",
-      "audio_text": "アパートの部屋に戻り、玄関にキャリーケースを置いたあと、コートも脱がないままスマートフォンを取り出してメモ帳を開いた。",
-      "duration_ms": 9384,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "ep03_observers_costume_ch04:sec_021": {
+    "ep03_observers_costume_ch04:sec_023": {
       "audio_file": "ep03_observers_costume_ch04_sec_021_76a2806feffd783b.mp3",
       "audio_text": "真っ白な画面の一行目で、カーソルが静かに点滅している。",
       "duration_ms": 5736,
@@ -3984,10 +3992,106 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
+    "ep03_observers_costume_ch04:sec_005": {
+      "audio_file": "ep03_observers_costume_ch04_sec_005_63dd40d864461ef6.mp3",
+      "audio_text": "パーカーの上から普段の冬物のコートを羽織り、キャリーケースの車輪を転がしながら、夕暮れの展示場を出た。冷たい海風の中を、何千人もの人が駅へ向かって同じ歩調で歩いていく。",
+      "duration_ms": 16008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_012": {
+      "audio_file": "ep03_observers_costume_ch04_sec_012_4ec408a4da71d2ac.mp3",
+      "audio_text": "さっき展示場の吹き抜けで、僕が何もないところから作ったつもりになっていた泡世界。夕方の私鉄の駅も、自動販売機の並びも、何ひとつ世界の外側から持ってきたものなどなかった。すべて、僕が毎日通っているこの帰り道の記憶を、少しずつ切り貼りしただけだったのだ。",
+      "duration_ms": 23496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_013": {
+      "audio_file": "ep03_observers_costume_ch04_sec_013_b63639aefb718f34.mp3",
+      "audio_text": "世界を作る側だなどと安心していた自分が、少しおかしかった。暗いガラスの中の僕は、世界を見下ろす観察者ではなく、さっき自分が口頭で作った泡世界の住人と、見分けがつかないほど同じ顔をして立っていた。",
+      "duration_ms": 18408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_021": {
+      "audio_file": "ep03_observers_costume_ch04_sec_021_9448afe0b5ae3f38.mp3",
+      "audio_text": "やがて白くなりかけた息を小さく吐き、僕は曲がらずに、いつもの真っ直ぐな道を歩き出した。アスファルトの上で、衣装の入ったキャリーケースの車輪が規則正しく乾いた音を立てる。",
+      "duration_ms": 15312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
     "ep03_observers_costume_ch04:sec_022": {
-      "audio_file": "ep03_observers_costume_ch04_sec_022_955e473ce952c358.mp3",
-      "audio_text": "僕は親指を動かし、今日ワンと途中で終わった、あの泡世界の住人の続きを一文だけ書き始めた。",
-      "duration_ms": 9192,
+      "audio_file": "ep03_observers_costume_ch04_sec_022_f4093316e284bb62.mp3",
+      "audio_text": "アパートの部屋に戻り、玄関にキャリーケースを置いたまま、コートも脱がずにスマートフォンを取り出してメモ帳を開いた。",
+      "duration_ms": 9312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_010": {
+      "audio_file": "ep03_observers_costume_ch04_sec_010_42179fb940ba3414.mp3",
+      "audio_text": "そのまま階段を下り、夕方の改札を抜ける。家路を急ぐ人たちの肩がいくつもすれ違った。足が止まりそうになるのをこらえて、僕は改札横の暗いガラス窓を見た。",
+      "duration_ms": 15504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_016": {
+      "audio_file": "ep03_observers_costume_ch04_sec_016_66f720245ca77257.mp3",
+      "audio_text": "その路地の奥から、揚げ物をしているらしい、誰かの家の夕食の匂いが流れてきた。",
+      "duration_ms": 7416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_017": {
+      "audio_file": "ep03_observers_costume_ch04_sec_017_46fd3824788805e7.mp3",
+      "audio_text": "……あれ。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_018": {
+      "audio_file": "ep03_observers_costume_ch04_sec_018_cbd3f0df47f6d1ac.mp3",
+      "audio_text": "僕はキャリーケースを引く手を止めた。",
+      "duration_ms": 3456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_019": {
+      "audio_file": "ep03_observers_costume_ch04_sec_019_1b53bebd29ec1627.mp3",
+      "audio_text": "夕食の匂いの話をしたのは、僕だっただろうか。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_020": {
+      "audio_file": "ep03_observers_costume_ch04_sec_020_41ac2c54c3e3d42e.mp3",
+      "audio_text": "路地の入口で、しばらく立ち止まった。",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_024": {
+      "audio_file": "ep03_observers_costume_ch04_sec_024_d6d04fef23882830.mp3",
+      "audio_text": "しばらく考えてから、僕は親指を動かし、一行だけ書き込んだ。",
+      "duration_ms": 6480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep03_observers_costume_ch04:sec_025": {
+      "audio_file": "ep03_observers_costume_ch04_sec_025_ac6e2824d4be801f.mp3",
+      "audio_text": "彼は、その日初めて、その路地を曲がった。",
+      "duration_ms": 4368,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0

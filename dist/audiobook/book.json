@@ -69,40 +69,40 @@
       "title": "観察者の衣装 - 第1章 黒衣と水色のバイザー",
       "audio_file": "data/ep03_observers_costume_ch01.mp3",
       "data_file": "data/ep03_observers_costume_ch01.json",
-      "duration_ms": 240336,
-      "illustration": null,
+      "duration_ms": 240192,
+      "illustration": "data/images/ep03_observers_costume.jpg",
       "audio_js_file": "data/audio_js/ep03_observers_costume_ch01.js",
-      "audio_version": "9cf7421a70"
+      "audio_version": "9f6b116a69"
     },
     {
       "id": "ep03_observers_costume_ch02",
-      "title": "観察者の衣装 - 第2章 台本にない泡宇宙",
+      "title": "観察者の衣装 - 第2章 台本にない泡世界",
       "audio_file": "data/ep03_observers_costume_ch02.mp3",
       "data_file": "data/ep03_observers_costume_ch02.json",
-      "duration_ms": 247128,
-      "illustration": null,
+      "duration_ms": 276468,
+      "illustration": "data/images/ep03_observers_costume.jpg",
       "audio_js_file": "data/audio_js/ep03_observers_costume_ch02.js",
-      "audio_version": "b830354ad8"
+      "audio_version": "11fa4981b6"
     },
     {
       "id": "ep03_observers_costume_ch03",
       "title": "観察者の衣装 - 第3章 バイザーの奥の注釈",
       "audio_file": "data/ep03_observers_costume_ch03.mp3",
       "data_file": "data/ep03_observers_costume_ch03.json",
-      "duration_ms": 157644,
-      "illustration": null,
+      "duration_ms": 154584,
+      "illustration": "data/images/ep03_observers_costume.jpg",
       "audio_js_file": "data/audio_js/ep03_observers_costume_ch03.js",
-      "audio_version": "8578f82d3b"
+      "audio_version": "d80e831b06"
     },
     {
       "id": "ep03_observers_costume_ch04",
       "title": "観察者の衣装 - 第4章 夕方の改札",
       "audio_file": "data/ep03_observers_costume_ch04.mp3",
       "data_file": "data/ep03_observers_costume_ch04.json",
-      "duration_ms": 235440,
-      "illustration": null,
+      "duration_ms": 238764,
+      "illustration": "data/images/ep03_observers_costume.jpg",
       "audio_js_file": "data/audio_js/ep03_observers_costume_ch04.js",
-      "audio_version": "dea10db61d"
+      "audio_version": "f76f8ce26c"
     },
     {
       "id": "ep05_save_point_ch01",

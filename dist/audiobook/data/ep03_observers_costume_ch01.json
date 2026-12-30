@@ -1,11 +1,11 @@
 {
   "id": "ep03_observers_costume_ch01",
   "title": "観察者の衣装 - 第1章 黒衣と水色のバイザー",
-  "illustration": null,
+  "illustration": "data/images/ep03_observers_costume.jpg",
   "audio_file": "data/ep03_observers_costume_ch01.mp3",
   "audio_js_file": "data/audio_js/ep03_observers_costume_ch01.js",
-  "audio_version": "9cf7421a70",
-  "duration_ms": 240336,
+  "audio_version": "9f6b116a69",
+  "duration_ms": 240192,
   "sections": [
     {
       "id": "sec_ep",
@@ -219,9 +219,9 @@
       "id": "sec_025",
       "index": 25,
       "type": "p",
-      "text": "バイザーの奥の瞳が、ほんのわずかだけ細められた気がした。",
+      "text": "バイザーの奥で、目元がほんのわずかだけ和らいだ気がした。",
       "start_ms": 234960,
-      "end_ms": 240336
+      "end_ms": 240192
     }
   ]
 }
