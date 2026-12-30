@@ -1,3 +1,3 @@
 # オムニバス短編集 〜 観察者の余白
 
-（仮表紙・表紙画像が決まり次第 `src/images/cover.jpg` を配置してください）
+![表紙](images/cover.jpg)

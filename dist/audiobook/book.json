@@ -1,0 +1,81 @@
+{
+  "title": "オムニバス短編集 〜 観察者の余白",
+  "short_title": "観察者の余白",
+  "description": "物語を体験し現実に帰った人々の「その後」から、存在とは何かを問うオムニバス小説オーディオブック",
+  "artist": "観察者の余白",
+  "chapters": [
+    {
+      "id": "00_cover",
+      "title": "表紙：オムニバス短編集 〜 観察者の余白",
+      "audio_file": "data/00_cover.mp3",
+      "data_file": "data/00_cover.json",
+      "duration_ms": 4104,
+      "illustration": "data/images/cover.jpg",
+      "audio_js_file": "data/audio_js/00_cover.js",
+      "audio_version": "73fde70717"
+    },
+    {
+      "id": "00_prologue",
+      "title": "プロローグ 〜 帰還",
+      "audio_file": "data/00_prologue.mp3",
+      "data_file": "data/00_prologue.json",
+      "duration_ms": 267648,
+      "illustration": "data/images/prologue.jpg",
+      "audio_js_file": "data/audio_js/00_prologue.js",
+      "audio_version": "9ac93ea733"
+    },
+    {
+      "id": "ep05_save_point_ch01",
+      "title": "セーブポイント - 第1章 泡世界の約束",
+      "audio_file": "data/ep05_save_point_ch01.mp3",
+      "data_file": "data/ep05_save_point_ch01.json",
+      "duration_ms": 248748,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep05_save_point_ch01.js",
+      "audio_version": "65ab7a1087"
+    },
+    {
+      "id": "ep05_save_point_ch02",
+      "title": "セーブポイント - 第2章 さっき見たドラマ",
+      "audio_file": "data/ep05_save_point_ch02.mp3",
+      "data_file": "data/ep05_save_point_ch02.json",
+      "duration_ms": 201180,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep05_save_point_ch02.js",
+      "audio_version": "55a6546163"
+    },
+    {
+      "id": "ep05_save_point_ch03",
+      "title": "セーブポイント - 第3章 どちらが待っているのか",
+      "audio_file": "data/ep05_save_point_ch03.mp3",
+      "data_file": "data/ep05_save_point_ch03.json",
+      "duration_ms": 139344,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep05_save_point_ch03.js",
+      "audio_version": "ff19970c16"
+    },
+    {
+      "id": "ep05_save_point_ch04",
+      "title": "セーブポイント - 第4章 初期化の画面",
+      "audio_file": "data/ep05_save_point_ch04.mp3",
+      "data_file": "data/ep05_save_point_ch04.json",
+      "duration_ms": 173328,
+      "illustration": null,
+      "audio_js_file": "data/audio_js/ep05_save_point_ch04.js",
+      "audio_version": "e97c436bc9"
+    },
+    {
+      "id": "99_epilogue",
+      "title": "エピローグ 〜 余白の向こう側",
+      "audio_file": "data/99_epilogue.mp3",
+      "data_file": "data/99_epilogue.json",
+      "duration_ms": 263112,
+      "illustration": "data/images/epilogue.jpg",
+      "audio_js_file": "data/audio_js/99_epilogue.js",
+      "audio_version": "aea6924ee2"
+    }
+  ],
+  "reader_config": {
+    "default_playback_rate": 1.2
+  }
+}

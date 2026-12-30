@@ -1,0 +1,18 @@
+{
+  "name": "オムニバス短編集 〜 観察者の余白",
+  "short_name": "観察者の余白",
+  "description": "物語を体験し現実に帰った人々の「その後」から、存在とは何かを問うオムニバス小説オーディオブック",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121214",
+  "theme_color": "#18181b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data/images/cover.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

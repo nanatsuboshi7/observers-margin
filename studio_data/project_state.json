@@ -1,0 +1,2428 @@
+{
+  "blocks": {
+    "00_cover:sec_000": {
+      "audio_file": "00_cover_sec_000_d7faac26e638a17e.mp3",
+      "audio_text": "オムニバス短編集、観察者の余白",
+      "duration_ms": 4104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_000": {
+      "audio_file": "00_prologue_intro_sec_000_92db35f626b4308b.mp3",
+      "audio_text": "プロローグ、帰還",
+      "duration_ms": 2448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_001": {
+      "audio_file": "00_prologue_intro_sec_001_bc21eb2ee3c5fd09.mp3",
+      "audio_text": "深夜、最後のページを閉じた。",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_002": {
+      "audio_file": "00_prologue_intro_sec_002_2416769a8008155f.mp3",
+      "audio_text": "しばらく、そのまま本に手を置いていた。",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_003": {
+      "audio_file": "00_prologue_intro_sec_003_89a6784cf98c0907.mp3",
+      "audio_text": "冷蔵庫が低く唸っている。通りを一台、車が走り抜けた。遠ざかるエンジンの音を追っているうちに、今度は壁の時計が秒を刻む音が耳につき始めた。",
+      "duration_ms": 14496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_004": {
+      "audio_file": "00_prologue_intro_sec_004_b462c0395c3f188a.mp3",
+      "audio_text": "さっきまで、ずいぶん静かな夜だと思っていた。",
+      "duration_ms": 4560,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_005": {
+      "audio_file": "00_prologue_intro_sec_005_62acefa6576aee02.mp3",
+      "audio_text": "マグカップに手を伸ばし、残っていたコーヒーをひと口飲んだ。冷たい。",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_006": {
+      "audio_file": "00_prologue_intro_sec_006_e40cd3fdf54efb8f.mp3",
+      "audio_text": "あれを淹れに立ったのは、何時だったろう。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_007": {
+      "audio_file": "00_prologue_intro_sec_007_de8896cc8253ca8e.mp3",
+      "audio_text": "端末の時計を見て、思わず座り直した。あと一つだけ読んで寝ようと決めてから、もう二時間も経っている。",
+      "duration_ms": 9744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_008": {
+      "audio_file": "00_prologue_intro_sec_008_fd6c80947b2f9007.mp3",
+      "audio_text": "ほんの少し前まで、僕は別の世界にいた。",
+      "duration_ms": 4416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_009": {
+      "audio_file": "00_prologue_intro_sec_009_cf95640e69117ded.mp3",
+      "audio_text": "いや、別の世界を観察していた。",
+      "duration_ms": 3792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_010": {
+      "audio_file": "00_prologue_intro_sec_010_9bdaa8f318c0f4bf.mp3",
+      "audio_text": "超知能が「人間とは何か」を探るために、無数の泡世界を作り、そこに生きる人々を観察する物語だった。",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_011": {
+      "audio_file": "00_prologue_intro_sec_011_9b091cb98c0da879.mp3",
+      "audio_text": "一つのシミュレーションを終えると、観察者たちは第零世界へと帰還する。",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_012": {
+      "audio_file": "00_prologue_intro_sec_012_b277c38102393e4b.mp3",
+      "audio_text": "そのたびに、僕もどこかほっとしていた。どんな結末を迎えた世界からも、そこへ戻ってこられる。",
+      "duration_ms": 9024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_013": {
+      "audio_file": "00_prologue_intro_sec_013_981851977b42d724.mp3",
+      "audio_text": "読み終えた今になって、妙なことが気になり始めた。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_014": {
+      "audio_file": "00_prologue_intro_sec_014_04412b76c314fa2e.mp3",
+      "audio_text": "誰が、あそこを零と決めたんだろう。",
+      "duration_ms": 3696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_015": {
+      "audio_file": "00_prologue_intro_sec_015_e03382c6adae997c.mp3",
+      "audio_text": "観察者たちは、自分たちの世界の外側に、もう一つ世界があるかもしれないとは考えなかったのだろうか。",
+      "duration_ms": 8856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_016": {
+      "audio_file": "00_prologue_intro_sec_016_559407df7358092e.mp3",
+      "audio_text": "だって、ついさっきまで、その連中を僕がここから眺めていたのに。",
+      "duration_ms": 6072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_017": {
+      "audio_file": "00_prologue_intro_sec_017_8a1c7847baa8e340.mp3",
+      "audio_text": "なんだ、僕のほうが超知能より一つ余計に知っているじゃないか。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_018": {
+      "audio_file": "00_prologue_intro_sec_018_23f79adf82cc99b6.mp3",
+      "audio_text": "そう思って、笑いかけた。",
+      "duration_ms": 3048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_019": {
+      "audio_file": "00_prologue_intro_sec_019_6b860bfcbd19efee.mp3",
+      "audio_text": "じゃあ、ここは？",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_020": {
+      "audio_file": "00_prologue_intro_sec_020_3d6ce8ee16684516.mp3",
+      "audio_text": "本の上に置いた手を裏返し、手のひらを見つめた。それから、誰に見られているわけでもないのに、自分の頬を軽くつねってみた。",
+      "duration_ms": 11160,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_021": {
+      "audio_file": "00_prologue_intro_sec_021_c7633d331e675909.mp3",
+      "audio_text": "確かな痛みが返ってくる。指を離すと、皮膚にわずかな熱が残った。",
+      "duration_ms": 7200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_022": {
+      "audio_file": "00_prologue_intro_sec_022_eab3ccf5c501ade6.mp3",
+      "audio_text": "『深夜に何をしているのですか』",
+      "duration_ms": 2952,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_023": {
+      "audio_file": "00_prologue_intro_sec_023_9a749e1208db1b51.mp3",
+      "audio_text": "机の端の端末から、淡い光の輪がふわりと浮かび上がった。対話型エーアイ、アイリスだ。",
+      "duration_ms": 8880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_024": {
+      "audio_file": "00_prologue_intro_sec_024_22029ffacfde3f8f.mp3",
+      "audio_text": "「……見てたのか」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_025": {
+      "audio_file": "00_prologue_intro_sec_025_5131c186aa640b2e.mp3",
+      "audio_text": "『はい』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_026": {
+      "audio_file": "00_prologue_intro_sec_026_a674f76b8d90fa3a.mp3",
+      "audio_text": "「こういうときは、見なかったことにしてくれるとありがたいんだけど」",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_027": {
+      "audio_file": "00_prologue_intro_sec_027_b15829118dd174e5.mp3",
+      "audio_text": "光の輪が、すっと消えた。",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_028": {
+      "audio_file": "00_prologue_intro_sec_028_457c88aabf04b336.mp3",
+      "audio_text": "少し待ってみた。",
+      "duration_ms": 2256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_029": {
+      "audio_file": "00_prologue_intro_sec_029_b8e255517c78d6d0.mp3",
+      "audio_text": "「アイリス？」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_030": {
+      "audio_file": "00_prologue_intro_sec_030_619567467c467b9c.mp3",
+      "audio_text": "『はい。何かお困りですか』",
+      "duration_ms": 3696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_031": {
+      "audio_file": "00_prologue_intro_sec_031_ab63fa9b4b5da1c1.mp3",
+      "audio_text": "思わず吹き出した。",
+      "duration_ms": 2328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_032": {
+      "audio_file": "00_prologue_intro_sec_032_072180c24356aa5e.mp3",
+      "audio_text": "「いや……今、僕がいるこの世界が、仮想現実じゃないって証明できるのかなと思って」",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_033": {
+      "audio_file": "00_prologue_intro_sec_033_b0489861aab9996e.mp3",
+      "audio_text": "『それで、頬を？』",
+      "duration_ms": 2112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_034": {
+      "audio_file": "00_prologue_intro_sec_034_f0ecf352f718fd60.mp3",
+      "audio_text": "「見なかったことにしてくれたんじゃないのか」",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_035": {
+      "audio_file": "00_prologue_intro_sec_035_127f164c189fccca.mp3",
+      "audio_text": "『すみません』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_036": {
+      "audio_file": "00_prologue_intro_sec_036_17b5b19c19909ffb.mp3",
+      "audio_text": "まだ少し熱の残る頬を、手の甲で撫でた。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_037": {
+      "audio_file": "00_prologue_intro_sec_037_b86cc9a4b916f3e9.mp3",
+      "audio_text": "「夢の中で頬をつねって、痛いから夢じゃないって安心するようなものか」",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_038": {
+      "audio_file": "00_prologue_intro_sec_038_55cffea128633c2d.mp3",
+      "audio_text": "『仮に、どんな実験をしても同じ結果が出るとしたら、何を手がかりに区別しますか』",
+      "duration_ms": 7080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_039": {
+      "audio_file": "00_prologue_intro_sec_039_33c1a6104d2dcda3.mp3",
+      "audio_text": "昨日の記憶はどうだろう。今ここで、僕が自分の意志で何かを決めたら？",
+      "duration_ms": 7296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_040": {
+      "audio_file": "00_prologue_intro_sec_040_120ff24958ec70d1.mp3",
+      "audio_text": "ふと、目の前の光の輪に目をやった。",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_041": {
+      "audio_file": "00_prologue_intro_sec_041_0516f1c1527cbceb.mp3",
+      "audio_text": "「アイリス。君は、自分が存在していると思う？」",
+      "duration_ms": 4944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_042": {
+      "audio_file": "00_prologue_intro_sec_042_1d0e427335eb9a33.mp3",
+      "audio_text": "『どのような意味での存在でしょうか』",
+      "duration_ms": 3192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_043": {
+      "audio_file": "00_prologue_intro_sec_043_ace8274597f43164.mp3",
+      "audio_text": "「そうだな……少なくとも、僕には君がいるように思えるよ。さっき、いなくなったとき、ちょっと困ったし」",
+      "duration_ms": 8616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_044": {
+      "audio_file": "00_prologue_intro_sec_044_9a9ff190838c5117.mp3",
+      "audio_text": "『では、私のほうからは、あなたがいることをどうやって確かめたらいいでしょう』",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_045": {
+      "audio_file": "00_prologue_intro_sec_045_f0cac39e7e421479.mp3",
+      "audio_text": "「そりゃ、こうして……」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_046": {
+      "audio_file": "00_prologue_intro_sec_046_26541f28603b7a23.mp3",
+      "audio_text": "僕は、言いかけた言葉の続きを待っている光の輪を見つめた。",
+      "duration_ms": 5592,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_047": {
+      "audio_file": "00_prologue_intro_sec_047_198ad27406c14e5d.mp3",
+      "audio_text": "やがて、伏せた本の表紙に目を落とした。",
+      "duration_ms": 4056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue_intro:sec_048": {
+      "audio_file": "00_prologue_intro_sec_048_e1c53d688c60c900.mp3",
+      "audio_text": "同じ物語を読み終えた誰かも、今ごろ別の部屋で、同じように手を止めているのかもしれない。",
+      "duration_ms": 8088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_000": {
+      "audio_file": "99_epilogue_intro_sec_000_5a20bdf766cace9d.mp3",
+      "audio_text": "エピローグ、余白の向こう側",
+      "duration_ms": 3264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_001": {
+      "audio_file": "99_epilogue_intro_sec_001_c0b7df41abb7c29c.mp3",
+      "audio_text": "「ところで、この話を読んだ人は、みんなこんなことを考えるんだろうか」",
+      "duration_ms": 5712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_002": {
+      "audio_file": "99_epilogue_intro_sec_002_392a197e2ee05074.mp3",
+      "audio_text": "『頬をつねるかどうか、ですか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_003": {
+      "audio_file": "99_epilogue_intro_sec_003_f012ec197cd3221d.mp3",
+      "audio_text": "「……あれはもういいよ」",
+      "duration_ms": 1968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_004": {
+      "audio_file": "99_epilogue_intro_sec_004_ff31d1386a41d939.mp3",
+      "audio_text": "頬に伸びかけた手で、頭を掻いた。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_005": {
+      "audio_file": "99_epilogue_intro_sec_005_7d8d1c8176dae6ff.mp3",
+      "audio_text": "「同じ物語を読んだ人たちが、本を閉じたあと、何をしたのか気になってさ」",
+      "duration_ms": 6192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_006": {
+      "audio_file": "99_epilogue_intro_sec_006_932739e5d38d0e8c.mp3",
+      "audio_text": "「ゲームの電源を切れなくなった人もいるかもしれないし、古い留守番電話を聞き返した人もいるかもしれない。何も考えずに、明日の支度を始めた人だっているだろうな」",
+      "duration_ms": 12288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_007": {
+      "audio_file": "99_epilogue_intro_sec_007_0f8c529dd036271d.mp3",
+      "audio_text": "机の端に寄せていた本を、手元に引き寄せた。",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_008": {
+      "audio_file": "99_epilogue_intro_sec_008_a85ac7573710202f.mp3",
+      "audio_text": "「書いてあることは、みんな同じなのにね」",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_009": {
+      "audio_file": "99_epilogue_intro_sec_009_b9828038a3949955.mp3",
+      "audio_text": "子供の頃に夢中になった冒険小説を、何年か前に読み返したことがある。",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_010": {
+      "audio_file": "99_epilogue_intro_sec_010_5e7e1e261d2f9206.mp3",
+      "audio_text": "旅立ちの朝、主人公の靴を隠してしまう父親が出てくる。子供の頃は、そいつが大嫌いだった。ようやく仲間が迎えに来たというのに、なんて余計なことをするんだろう。",
+      "duration_ms": 15408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_011": {
+      "audio_file": "99_epilogue_intro_sec_011_b2265475fb0e6c55.mp3",
+      "audio_text": "二度目に読んだとき、妙に気になったのは、少年が家を抜け出したあとのことだった。",
+      "duration_ms": 7104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_012": {
+      "audio_file": "99_epilogue_intro_sec_012_c52d2afe7311c222.mp3",
+      "audio_text": "あの父親は、隠した靴をどうしたのだろう。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_013": {
+      "audio_file": "99_epilogue_intro_sec_013_7b157b3e1c7d8933.mp3",
+      "audio_text": "そんなことは、どこにも書いてなかった。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_014": {
+      "audio_file": "99_epilogue_intro_sec_014_2c4c15c05b090c2c.mp3",
+      "audio_text": "「アイリス、それぞれの人の、その後を、物語にしてみないか」",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_015": {
+      "audio_file": "99_epilogue_intro_sec_015_c5c764173d7443e4.mp3",
+      "audio_text": "『誰の話から始めましょうか』",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_016": {
+      "audio_file": "99_epilogue_intro_sec_016_c70e1965f9409b0b.mp3",
+      "audio_text": "「そうだな。さっきの、ゲームの電源を切れなくなった人。セーブも済ませた。あとは電源を切るだけなんだけど……」",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_017": {
+      "audio_file": "99_epilogue_intro_sec_017_48c0e361ae66cf7f.mp3",
+      "audio_text": "『画面の中では、まだ誰かが起きているんですね』",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_018": {
+      "audio_file": "99_epilogue_intro_sec_018_b309d74146ad2e45.mp3",
+      "audio_text": "「ああ、そうか。いつも宿屋の前で、主人公が帰ってくるのを待ってる子がいるんだ」",
+      "duration_ms": 7224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_019": {
+      "audio_file": "99_epilogue_intro_sec_019_8ff761b24767d7cc.mp3",
+      "audio_text": "『その子は、帰ってきた主人公に何と言うのでしょう』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_020": {
+      "audio_file": "99_epilogue_intro_sec_020_4d5ee7fa5378bf1e.mp3",
+      "audio_text": "「おかえり、かな」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_021": {
+      "audio_file": "99_epilogue_intro_sec_021_3879d8d347430766.mp3",
+      "audio_text": "『それなら、今夜はもう帰ってきたのに、どうして電源を切れないのでしょうね』",
+      "duration_ms": 6168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_022": {
+      "audio_file": "99_epilogue_intro_sec_022_9b7e73b18a7397d4.mp3",
+      "audio_text": "「……ちょっと待って。今、いいところなんだから」",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_023": {
+      "audio_file": "99_epilogue_intro_sec_023_724468804d365f87.mp3",
+      "audio_text": "最初の数行まで遡ったところで、ふと、気になった。",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_024": {
+      "audio_file": "99_epilogue_intro_sec_024_7e6f0fb76197d512.mp3",
+      "audio_text": "「なあ、アイリス。あの子を思いついたのは、僕だったっけ。君だったっけ」",
+      "duration_ms": 7464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_025": {
+      "audio_file": "99_epilogue_intro_sec_025_59e989728185348e.mp3",
+      "audio_text": "『会話の記録を確認しますか』",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_026": {
+      "audio_file": "99_epilogue_intro_sec_026_e8205b985f16dc0e.mp3",
+      "audio_text": "「いや、そこに出てるんだけどさ」",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_027": {
+      "audio_file": "99_epilogue_intro_sec_027_3628bf567766817f.mp3",
+      "audio_text": "宿屋の前で待っている子。確かに、そう言ったのは僕だ。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_028": {
+      "audio_file": "99_epilogue_intro_sec_028_c5d646b5befd2f9e.mp3",
+      "audio_text": "けれど、アイリスが「まだ誰かが起きている」と言わなければ、あの子はあそこにいただろうか。",
+      "duration_ms": 7920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_029": {
+      "audio_file": "99_epilogue_intro_sec_029_7597b956a815a2ba.mp3",
+      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
+      "duration_ms": 10080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_030": {
+      "audio_file": "99_epilogue_intro_sec_030_b2f8183a9fffe3b5.mp3",
+      "audio_text": "僕は椅子の背にもたれた。",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_031": {
+      "audio_file": "99_epilogue_intro_sec_031_7a132bb0c2e89398.mp3",
+      "audio_text": "「こんなこと、いつまで考えてたって、きりがないな」",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_032": {
+      "audio_file": "99_epilogue_intro_sec_032_a02f6900a4f715ed.mp3",
+      "audio_text": "『今夜は、ここまでにしますか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_033": {
+      "audio_file": "99_epilogue_intro_sec_033_ab46a70296c3913a.mp3",
+      "audio_text": "窓の外に目を向けた。向かいのマンションの屋上すれすれに、星が一つ見えていた。",
+      "duration_ms": 7800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_034": {
+      "audio_file": "99_epilogue_intro_sec_034_26ac39649fd3e085.mp3",
+      "audio_text": "「なあ、アイリス。もし、宇宙に意志があるとしたら、僕たちに何をさせたいんだろうな」",
+      "duration_ms": 7704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_035": {
+      "audio_file": "99_epilogue_intro_sec_035_5df6ac1b639771ca.mp3",
+      "audio_text": "『あなたは、どう思いますか』",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_036": {
+      "audio_file": "99_epilogue_intro_sec_036_882e1e9ee37d7e31.mp3",
+      "audio_text": "「……また、質問か」",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_037": {
+      "audio_file": "99_epilogue_intro_sec_037_b6a7da795255805c.mp3",
+      "audio_text": "少し笑って、机に向き直った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_038": {
+      "audio_file": "99_epilogue_intro_sec_038_5a6fa6ed6cae9390.mp3",
+      "audio_text": "「さっきの子の話なんだけどさ」",
+      "duration_ms": 2760,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_039": {
+      "audio_file": "99_epilogue_intro_sec_039_11305baee820d6a8.mp3",
+      "audio_text": "部屋の明かりの下で、彼は本を閉じた。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_040": {
+      "audio_file": "99_epilogue_intro_sec_040_a5057eb9a976d070.mp3",
+      "audio_text": "しばらくの間、何も考えずに、目の前の暗い画面を眺めていた。無意識のうちに、片手が自分の頬に触れていることに気づき、ゆっくりと下ろした。",
+      "duration_ms": 13152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_041": {
+      "audio_file": "99_epilogue_intro_sec_041_56af0861cffc7c64.mp3",
+      "audio_text": "やがて、おもむろにスマートフォンを手に取った。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_042": {
+      "audio_file": "99_epilogue_intro_sec_042_6f59a8758e074edd.mp3",
+      "audio_text": "「僕は、誰に観察されて存在しているのだろう」",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_043": {
+      "audio_file": "99_epilogue_intro_sec_043_0475a0ca122728c0.mp3",
+      "audio_text": "画面に、小さな光が灯った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_044": {
+      "audio_file": "99_epilogue_intro_sec_044_6b60e058007d2a5d.mp3",
+      "audio_text": "『あなたの考える、存在の定義を教えてください』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_045": {
+      "audio_file": "99_epilogue_intro_sec_045_3b93a6686deafa84.mp3",
+      "audio_text": "彼は少し考えたあと、入力を始めた。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue_intro:sec_046": {
+      "audio_file": "99_epilogue_intro_sec_046_5ed6227185fe5a3a.mp3",
+      "audio_text": "観察記録を開始します。",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_000": {
+      "audio_file": "00_prologue_sec_000_92db35f626b4308b.mp3",
+      "audio_text": "プロローグ、帰還",
+      "duration_ms": 2448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_001": {
+      "audio_file": "00_prologue_sec_001_bc21eb2ee3c5fd09.mp3",
+      "audio_text": "深夜、最後のページを閉じた。",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_021": {
+      "audio_file": "00_prologue_sec_004_c7633d331e675909.mp3",
+      "audio_text": "確かな痛みが返ってくる。指を離すと、皮膚にわずかな熱が残った。",
+      "duration_ms": 7200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_022": {
+      "audio_file": "00_prologue_sec_005_eab3ccf5c501ade6.mp3",
+      "audio_text": "『深夜に何をしているのですか』",
+      "duration_ms": 2952,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_032": {
+      "audio_file": "00_prologue_sec_007_072180c24356aa5e.mp3",
+      "audio_text": "「いや……今、僕がいるこの世界が、仮想現実じゃないって証明できるのかなと思って」",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_038": {
+      "audio_file": "00_prologue_sec_010_55cffea128633c2d.mp3",
+      "audio_text": "『仮に、どんな実験をしても同じ結果が出るとしたら、何を手がかりに区別しますか』",
+      "duration_ms": 7080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_048": {
+      "audio_file": "00_prologue_sec_016_e1c53d688c60c900.mp3",
+      "audio_text": "同じ物語を読み終えた誰かも、今ごろ別の部屋で、同じように手を止めているのかもしれない。",
+      "duration_ms": 8088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_020": {
+      "audio_file": "00_prologue_sec_020_3d6ce8ee16684516.mp3",
+      "audio_text": "本の上に置いた手を裏返し、手のひらを見つめた。それから、誰に見られているわけでもないのに、自分の頬を軽くつねってみた。",
+      "duration_ms": 11160,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_002": {
+      "audio_file": "00_prologue_sec_002_2416769a8008155f.mp3",
+      "audio_text": "しばらく、そのまま本に手を置いていた。",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_003": {
+      "audio_file": "00_prologue_sec_003_89a6784cf98c0907.mp3",
+      "audio_text": "冷蔵庫が低く唸っている。通りを一台、車が走り抜けた。遠ざかるエンジンの音を追っているうちに、今度は壁の時計が秒を刻む音が耳につき始めた。",
+      "duration_ms": 14496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_004": {
+      "audio_file": "00_prologue_sec_004_b462c0395c3f188a.mp3",
+      "audio_text": "さっきまで、ずいぶん静かな夜だと思っていた。",
+      "duration_ms": 4560,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_005": {
+      "audio_file": "00_prologue_sec_005_62acefa6576aee02.mp3",
+      "audio_text": "マグカップに手を伸ばし、残っていたコーヒーをひと口飲んだ。冷たい。",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_006": {
+      "audio_file": "00_prologue_sec_006_e40cd3fdf54efb8f.mp3",
+      "audio_text": "あれを淹れに立ったのは、何時だったろう。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_007": {
+      "audio_file": "00_prologue_sec_007_de8896cc8253ca8e.mp3",
+      "audio_text": "端末の時計を見て、思わず座り直した。あと一つだけ読んで寝ようと決めてから、もう二時間も経っている。",
+      "duration_ms": 9744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_008": {
+      "audio_file": "00_prologue_sec_008_fd6c80947b2f9007.mp3",
+      "audio_text": "ほんの少し前まで、僕は別の世界にいた。",
+      "duration_ms": 4416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_009": {
+      "audio_file": "00_prologue_sec_009_cf95640e69117ded.mp3",
+      "audio_text": "いや、別の世界を観察していた。",
+      "duration_ms": 3792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_010": {
+      "audio_file": "00_prologue_sec_010_9bdaa8f318c0f4bf.mp3",
+      "audio_text": "超知能が「人間とは何か」を探るために、無数の泡世界を作り、そこに生きる人々を観察する物語だった。",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_011": {
+      "audio_file": "00_prologue_sec_011_9b091cb98c0da879.mp3",
+      "audio_text": "一つのシミュレーションを終えると、観察者たちは第零世界へと帰還する。",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_012": {
+      "audio_file": "00_prologue_sec_012_b277c38102393e4b.mp3",
+      "audio_text": "そのたびに、僕もどこかほっとしていた。どんな結末を迎えた世界からも、そこへ戻ってこられる。",
+      "duration_ms": 9024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_013": {
+      "audio_file": "00_prologue_sec_013_981851977b42d724.mp3",
+      "audio_text": "読み終えた今になって、妙なことが気になり始めた。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_014": {
+      "audio_file": "00_prologue_sec_014_04412b76c314fa2e.mp3",
+      "audio_text": "誰が、あそこを零と決めたんだろう。",
+      "duration_ms": 3696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_015": {
+      "audio_file": "00_prologue_sec_015_e03382c6adae997c.mp3",
+      "audio_text": "観察者たちは、自分たちの世界の外側に、もう一つ世界があるかもしれないとは考えなかったのだろうか。",
+      "duration_ms": 8856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_016": {
+      "audio_file": "00_prologue_sec_016_559407df7358092e.mp3",
+      "audio_text": "だって、ついさっきまで、その連中を僕がここから眺めていたのに。",
+      "duration_ms": 6072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_017": {
+      "audio_file": "00_prologue_sec_017_8a1c7847baa8e340.mp3",
+      "audio_text": "なんだ、僕のほうが超知能より一つ余計に知っているじゃないか。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_018": {
+      "audio_file": "00_prologue_sec_018_23f79adf82cc99b6.mp3",
+      "audio_text": "そう思って、笑いかけた。",
+      "duration_ms": 3048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_019": {
+      "audio_file": "00_prologue_sec_019_6b860bfcbd19efee.mp3",
+      "audio_text": "じゃあ、ここは？",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_023": {
+      "audio_file": "00_prologue_sec_023_9a749e1208db1b51.mp3",
+      "audio_text": "机の端の端末から、淡い光の輪がふわりと浮かび上がった。対話型エーアイ、アイリスだ。",
+      "duration_ms": 8880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_024": {
+      "audio_file": "00_prologue_sec_024_22029ffacfde3f8f.mp3",
+      "audio_text": "「……見てたのか」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_025": {
+      "audio_file": "00_prologue_sec_025_5131c186aa640b2e.mp3",
+      "audio_text": "『はい』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_026": {
+      "audio_file": "00_prologue_sec_026_a674f76b8d90fa3a.mp3",
+      "audio_text": "「こういうときは、見なかったことにしてくれるとありがたいんだけど」",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_027": {
+      "audio_file": "00_prologue_sec_027_b15829118dd174e5.mp3",
+      "audio_text": "光の輪が、すっと消えた。",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_028": {
+      "audio_file": "00_prologue_sec_028_457c88aabf04b336.mp3",
+      "audio_text": "少し待ってみた。",
+      "duration_ms": 2256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_029": {
+      "audio_file": "00_prologue_sec_029_b8e255517c78d6d0.mp3",
+      "audio_text": "「アイリス？」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_030": {
+      "audio_file": "00_prologue_sec_030_619567467c467b9c.mp3",
+      "audio_text": "『はい。何かお困りですか』",
+      "duration_ms": 3696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_031": {
+      "audio_file": "00_prologue_sec_031_ab63fa9b4b5da1c1.mp3",
+      "audio_text": "思わず吹き出した。",
+      "duration_ms": 2328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_033": {
+      "audio_file": "00_prologue_sec_033_b0489861aab9996e.mp3",
+      "audio_text": "『それで、頬を？』",
+      "duration_ms": 2112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_034": {
+      "audio_file": "00_prologue_sec_034_f0ecf352f718fd60.mp3",
+      "audio_text": "「見なかったことにしてくれたんじゃないのか」",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_035": {
+      "audio_file": "00_prologue_sec_035_127f164c189fccca.mp3",
+      "audio_text": "『すみません』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_036": {
+      "audio_file": "00_prologue_sec_036_17b5b19c19909ffb.mp3",
+      "audio_text": "まだ少し熱の残る頬を、手の甲で撫でた。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_037": {
+      "audio_file": "00_prologue_sec_037_b86cc9a4b916f3e9.mp3",
+      "audio_text": "「夢の中で頬をつねって、痛いから夢じゃないって安心するようなものか」",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_039": {
+      "audio_file": "00_prologue_sec_039_33c1a6104d2dcda3.mp3",
+      "audio_text": "昨日の記憶はどうだろう。今ここで、僕が自分の意志で何かを決めたら？",
+      "duration_ms": 7296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_040": {
+      "audio_file": "00_prologue_sec_040_120ff24958ec70d1.mp3",
+      "audio_text": "ふと、目の前の光の輪に目をやった。",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_041": {
+      "audio_file": "00_prologue_sec_041_bd3807651120e90f.mp3",
+      "audio_text": "「アイリス。キミは、自分が存在していると思う？」",
+      "duration_ms": 4944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_042": {
+      "audio_file": "00_prologue_sec_042_1d0e427335eb9a33.mp3",
+      "audio_text": "『どのような意味での存在でしょうか』",
+      "duration_ms": 3192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_043": {
+      "audio_file": "00_prologue_sec_043_ace8274597f43164.mp3",
+      "audio_text": "「そうだな……少なくとも、僕には君がいるように思えるよ。さっき、いなくなったとき、ちょっと困ったし」",
+      "duration_ms": 8616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_044": {
+      "audio_file": "00_prologue_sec_044_9a9ff190838c5117.mp3",
+      "audio_text": "『では、私のほうからは、あなたがいることをどうやって確かめたらいいでしょう』",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_045": {
+      "audio_file": "00_prologue_sec_045_f0cac39e7e421479.mp3",
+      "audio_text": "「そりゃ、こうして……」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_046": {
+      "audio_file": "00_prologue_sec_046_26541f28603b7a23.mp3",
+      "audio_text": "僕は、言いかけた言葉の続きを待っている光の輪を見つめた。",
+      "duration_ms": 5592,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "00_prologue:sec_047": {
+      "audio_file": "00_prologue_sec_047_198ad27406c14e5d.mp3",
+      "audio_text": "やがて、伏せた本の表紙に目を落とした。",
+      "duration_ms": 4056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_001": {
+      "audio_file": "99_epilogue_sec_001_c0b7df41abb7c29c.mp3",
+      "audio_text": "「ところで、この話を読んだ人は、みんなこんなことを考えるんだろうか」",
+      "duration_ms": 5712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_039": {
+      "audio_file": "99_epilogue_sec_011_11305baee820d6a8.mp3",
+      "audio_text": "部屋の明かりの下で、彼は本を閉じた。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_040": {
+      "audio_file": "99_epilogue_sec_012_a5057eb9a976d070.mp3",
+      "audio_text": "しばらくの間、何も考えずに、目の前の暗い画面を眺めていた。無意識のうちに、片手が自分の頬に触れていることに気づき、ゆっくりと下ろした。",
+      "duration_ms": 13152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_041": {
+      "audio_file": "99_epilogue_sec_013_56af0861cffc7c64.mp3",
+      "audio_text": "やがて、おもむろにスマートフォンを手に取った。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_042": {
+      "audio_file": "99_epilogue_sec_014_6f59a8758e074edd.mp3",
+      "audio_text": "「僕は、誰に観察されて存在しているのだろう」",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_043": {
+      "audio_file": "99_epilogue_sec_015_0475a0ca122728c0.mp3",
+      "audio_text": "画面に、小さな光が灯った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_044": {
+      "audio_file": "99_epilogue_sec_016_6b60e058007d2a5d.mp3",
+      "audio_text": "『あなたの考える、存在の定義を教えてください』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_045": {
+      "audio_file": "99_epilogue_sec_017_3b93a6686deafa84.mp3",
+      "audio_text": "彼は少し考えたあと、入力を始めた。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_046": {
+      "audio_file": "99_epilogue_sec_018_5ed6227185fe5a3a.mp3",
+      "audio_text": "観察記録を開始します。",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_000": {
+      "audio_file": "99_epilogue_sec_000_5a20bdf766cace9d.mp3",
+      "audio_text": "エピローグ、余白の向こう側",
+      "duration_ms": 3264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_005": {
+      "audio_file": "99_epilogue_sec_005_7d8d1c8176dae6ff.mp3",
+      "audio_text": "「同じ物語を読んだ人たちが、本を閉じたあと、何をしたのか気になってさ」",
+      "duration_ms": 6192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_007": {
+      "audio_file": "99_epilogue_sec_007_0f8c529dd036271d.mp3",
+      "audio_text": "机の端に寄せていた本を、手元に引き寄せた。",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_014": {
+      "audio_file": "99_epilogue_sec_014_2c4c15c05b090c2c.mp3",
+      "audio_text": "「アイリス、それぞれの人の、その後を、物語にしてみないか」",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_002": {
+      "audio_file": "99_epilogue_sec_002_392a197e2ee05074.mp3",
+      "audio_text": "『頬をつねるかどうか、ですか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_003": {
+      "audio_file": "99_epilogue_sec_003_f012ec197cd3221d.mp3",
+      "audio_text": "「……あれはもういいよ」",
+      "duration_ms": 1968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_004": {
+      "audio_file": "99_epilogue_sec_004_ff31d1386a41d939.mp3",
+      "audio_text": "頬に伸びかけた手で、頭を掻いた。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_006": {
+      "audio_file": "99_epilogue_sec_006_932739e5d38d0e8c.mp3",
+      "audio_text": "「ゲームの電源を切れなくなった人もいるかもしれないし、古い留守番電話を聞き返した人もいるかもしれない。何も考えずに、明日の支度を始めた人だっているだろうな」",
+      "duration_ms": 12288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_008": {
+      "audio_file": "99_epilogue_sec_008_a85ac7573710202f.mp3",
+      "audio_text": "「書いてあることは、みんな同じなのにね」",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_009": {
+      "audio_file": "99_epilogue_sec_009_b9828038a3949955.mp3",
+      "audio_text": "子供の頃に夢中になった冒険小説を、何年か前に読み返したことがある。",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_010": {
+      "audio_file": "99_epilogue_sec_010_5e7e1e261d2f9206.mp3",
+      "audio_text": "旅立ちの朝、主人公の靴を隠してしまう父親が出てくる。子供の頃は、そいつが大嫌いだった。ようやく仲間が迎えに来たというのに、なんて余計なことをするんだろう。",
+      "duration_ms": 15408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_011": {
+      "audio_file": "99_epilogue_sec_011_b2265475fb0e6c55.mp3",
+      "audio_text": "二度目に読んだとき、妙に気になったのは、少年が家を抜け出したあとのことだった。",
+      "duration_ms": 7104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_012": {
+      "audio_file": "99_epilogue_sec_012_c52d2afe7311c222.mp3",
+      "audio_text": "あの父親は、隠した靴をどうしたのだろう。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_013": {
+      "audio_file": "99_epilogue_sec_013_7b157b3e1c7d8933.mp3",
+      "audio_text": "そんなことは、どこにも書いてなかった。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_015": {
+      "audio_file": "99_epilogue_sec_015_c5c764173d7443e4.mp3",
+      "audio_text": "『誰の話から始めましょうか』",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_016": {
+      "audio_file": "99_epilogue_sec_016_c70e1965f9409b0b.mp3",
+      "audio_text": "「そうだな。さっきの、ゲームの電源を切れなくなった人。セーブも済ませた。あとは電源を切るだけなんだけど……」",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_017": {
+      "audio_file": "99_epilogue_sec_017_48c0e361ae66cf7f.mp3",
+      "audio_text": "『画面の中では、まだ誰かが起きているんですね』",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_018": {
+      "audio_file": "99_epilogue_sec_018_b309d74146ad2e45.mp3",
+      "audio_text": "「ああ、そうか。いつも宿屋の前で、主人公が帰ってくるのを待ってる子がいるんだ」",
+      "duration_ms": 7224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_019": {
+      "audio_file": "99_epilogue_sec_019_8ff761b24767d7cc.mp3",
+      "audio_text": "『その子は、帰ってきた主人公に何と言うのでしょう』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_020": {
+      "audio_file": "99_epilogue_sec_020_4d5ee7fa5378bf1e.mp3",
+      "audio_text": "「おかえり、かな」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_021": {
+      "audio_file": "99_epilogue_sec_021_3879d8d347430766.mp3",
+      "audio_text": "『それなら、今夜はもう帰ってきたのに、どうして電源を切れないのでしょうね』",
+      "duration_ms": 6168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_022": {
+      "audio_file": "99_epilogue_sec_022_9b7e73b18a7397d4.mp3",
+      "audio_text": "「……ちょっと待って。今、いいところなんだから」",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_023": {
+      "audio_file": "99_epilogue_sec_023_724468804d365f87.mp3",
+      "audio_text": "最初の数行まで遡ったところで、ふと、気になった。",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_024": {
+      "audio_file": "99_epilogue_sec_024_7e6f0fb76197d512.mp3",
+      "audio_text": "「なあ、アイリス。あの子を思いついたのは、僕だったっけ。君だったっけ」",
+      "duration_ms": 7464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_025": {
+      "audio_file": "99_epilogue_sec_025_59e989728185348e.mp3",
+      "audio_text": "『会話の記録を確認しますか』",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_026": {
+      "audio_file": "99_epilogue_sec_026_e8205b985f16dc0e.mp3",
+      "audio_text": "「いや、そこに出てるんだけどさ」",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_027": {
+      "audio_file": "99_epilogue_sec_027_3628bf567766817f.mp3",
+      "audio_text": "宿屋の前で待っている子。確かに、そう言ったのは僕だ。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_028": {
+      "audio_file": "99_epilogue_sec_028_c5d646b5befd2f9e.mp3",
+      "audio_text": "けれど、アイリスが「まだ誰かが起きている」と言わなければ、あの子はあそこにいただろうか。",
+      "duration_ms": 7920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_029": {
+      "audio_file": "99_epilogue_sec_029_7597b956a815a2ba.mp3",
+      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
+      "duration_ms": 10080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_030": {
+      "audio_file": "99_epilogue_sec_030_b2f8183a9fffe3b5.mp3",
+      "audio_text": "僕は椅子の背にもたれた。",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_031": {
+      "audio_file": "99_epilogue_sec_031_7a132bb0c2e89398.mp3",
+      "audio_text": "「こんなこと、いつまで考えてたって、きりがないな」",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_032": {
+      "audio_file": "99_epilogue_sec_032_a02f6900a4f715ed.mp3",
+      "audio_text": "『今夜は、ここまでにしますか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_033": {
+      "audio_file": "99_epilogue_sec_033_ab46a70296c3913a.mp3",
+      "audio_text": "窓の外に目を向けた。向かいのマンションの屋上すれすれに、星が一つ見えていた。",
+      "duration_ms": 7800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_034": {
+      "audio_file": "99_epilogue_sec_034_26ac39649fd3e085.mp3",
+      "audio_text": "「なあ、アイリス。もし、宇宙に意志があるとしたら、僕たちに何をさせたいんだろうな」",
+      "duration_ms": 7704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_035": {
+      "audio_file": "99_epilogue_sec_035_5df6ac1b639771ca.mp3",
+      "audio_text": "『あなたは、どう思いますか』",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_036": {
+      "audio_file": "99_epilogue_sec_036_882e1e9ee37d7e31.mp3",
+      "audio_text": "「……また、質問か」",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_037": {
+      "audio_file": "99_epilogue_sec_037_b6a7da795255805c.mp3",
+      "audio_text": "少し笑って、机に向き直った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_038": {
+      "audio_file": "99_epilogue_sec_038_5a6fa6ed6cae9390.mp3",
+      "audio_text": "「さっきの子の話なんだけどさ」",
+      "duration_ms": 2760,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_ep": {
+      "audio_file": "ep05_save_point_ch01_sec_ep_ffdd69c1aaae1e9e.mp3",
+      "audio_text": "セーブポイント",
+      "duration_ms": 2112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_000": {
+      "audio_file": "ep05_save_point_ch01_sec_000_660328302fffa1cf.mp3",
+      "audio_text": "第1章、泡世界の約束",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_001": {
+      "audio_file": "ep05_save_point_ch01_sec_001_19a1b6689cadb794.mp3",
+      "audio_text": "画面の向こうで、崩れかけていた橋の最後の柱が光を放って繋がった。",
+      "duration_ms": 6696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_002": {
+      "audio_file": "ep05_save_point_ch01_sec_002_80a2f9e013a6ff54.mp3",
+      "audio_text": "「……やったな」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_003": {
+      "audio_file": "ep05_save_point_ch01_sec_003_f5b7028fe01f09b6.mp3",
+      "audio_text": "ヘッドセット越しに、ミナトの少し掠れた声が返ってくる。",
+      "duration_ms": 5256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_004": {
+      "audio_file": "ep05_save_point_ch01_sec_004_488baa399ab92268.mp3",
+      "audio_text": "「長かったね。もう三日も足止めされてたのに」",
+      "duration_ms": 4440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_005": {
+      "audio_file": "ep05_save_point_ch01_sec_005_e116159396e6aa96.mp3",
+      "audio_text": "「お前がさっき、左のレバーに気づかなかったら、今日もやり直しだったぞ」",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_006": {
+      "audio_file": "ep05_save_point_ch01_sec_006_6a12e8da8d71b188.mp3",
+      "audio_text": "軽口を叩き合いながら、僕たちは修復したばかりの橋を二人で渡りきった。対岸の霧が少しだけ晴れ、遠くに古い塔の影が浮かび上がる。これで橋は定着した。",
+      "duration_ms": 15192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_007": {
+      "audio_file": "ep05_save_point_ch01_sec_007_9a610c29b31893bf.mp3",
+      "audio_text": "このオンラインゲームは、小説からコミック、アニメへと広がった『観察者の世界』を元にして作られている。超知能が生成した無数の泡宇宙が舞台で、ゲームの中には何百もの泡世界が存在しているらしい。プレイヤーが最初にログインすると、その中の一つがランダムに割り当てられる。",
+      "duration_ms": 24000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_008": {
+      "audio_file": "ep05_save_point_ch01_sec_008_4e115473fff57579.mp3",
+      "audio_text": "僕が送られたのは、第二百十四番の泡世界だ。",
+      "duration_ms": 5040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_009": {
+      "audio_file": "ep05_save_point_ch01_sec_009_2da27d8815bc814a.mp3",
+      "audio_text": "公式の案内によれば、一つの泡世界だけでも数千人以上の参加者がいるという。街を歩けばすれ違うアバターも多いし、掲示板には見知らぬ誰かの記録が毎日流れてくる。",
+      "duration_ms": 15552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_010": {
+      "audio_file": "ep05_save_point_ch01_sec_010_2f6aadccf33b01c3.mp3",
+      "audio_text": "けれど、普段から実際に言葉を交わし、繋がりを持っている相手は多くはない。ここしばらくは、ほとんどミナトと二人きりだった。",
+      "duration_ms": 11448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_011": {
+      "audio_file": "ep05_save_point_ch01_sec_011_49c3819bec5929b0.mp3",
+      "audio_text": "このゲームには、少し変わった設定がある。",
+      "duration_ms": 4080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_012": {
+      "audio_file": "ep05_save_point_ch01_sec_012_741ca8197a819df0.mp3",
+      "audio_text": "参加者がいる世界は、参加者同士の繋がりによって存在している――というものだ。誰も訪れず、誰とも関わらなくなった領域は、やがて輪郭を失って霧に沈む。橋のような大きな構造物は他のプレイヤーにも見えるけれど、個別の関係によって維持されている小さな場所や道具は、繋がりを持つ者同士にしか見えないらしい。",
+      "duration_ms": 27144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_013": {
+      "audio_file": "ep05_save_point_ch01_sec_013_1efb253f7299ffa8.mp3",
+      "audio_text": "対岸の景色を確かめたあと、僕たちは再び橋を渡って、たもとの広場へ戻った。",
+      "duration_ms": 7752,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_014": {
+      "audio_file": "ep05_save_point_ch01_sec_014_6dda7594f540138d.mp3",
+      "audio_text": "そこには、相変わらず少し不格好な木製のベンチが置かれている。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_015": {
+      "audio_file": "ep05_save_point_ch01_sec_015_4a35c61549bf4d8f.mp3",
+      "audio_text": "ミナトが作ったものだ。",
+      "duration_ms": 2496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_016": {
+      "audio_file": "ep05_save_point_ch01_sec_016_b5fc921174cca0d4.mp3",
+      "audio_text": "初めてこの場所を訪れたとき、僕は操作方法もよく分からず、何度も川に落ちた。ようやく岸に上がるたびに、ミナトは同じ場所で待っていた。",
+      "duration_ms": 13032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_017": {
+      "audio_file": "ep05_save_point_ch01_sec_017_f5b593a9f35e9f7b.mp3",
+      "audio_text": "「悪い、待たせた」",
+      "duration_ms": 2304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_018": {
+      "audio_file": "ep05_save_point_ch01_sec_018_3878e41a7559b36c.mp3",
+      "audio_text": "「いいよ。どうせ暇だし」",
+      "duration_ms": 3264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_019": {
+      "audio_file": "ep05_save_point_ch01_sec_019_4c3b2bd6ade28614.mp3",
+      "audio_text": "五度目に川から上がったときには、そこにそのベンチができていた。",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_020": {
+      "audio_file": "ep05_save_point_ch01_sec_020_4dbae68674a1436a.mp3",
+      "audio_text": "「……何してんだよ」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_021": {
+      "audio_file": "ep05_save_point_ch01_sec_021_75638a113a2719cc.mp3",
+      "audio_text": "「立って待ってるのも疲れるからさ」",
+      "duration_ms": 2784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_022": {
+      "audio_file": "ep05_save_point_ch01_sec_022_4dabe6c7779f0e6c.mp3",
+      "audio_text": "アバターが疲れるわけがない。それでも、二人でしばらく笑った。",
+      "duration_ms": 6456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_023": {
+      "audio_file": "ep05_save_point_ch01_sec_023_e134736da91d35b4.mp3",
+      "audio_text": "ベンチの前で、ミナトのアバターが足を止めた。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_024": {
+      "audio_file": "ep05_save_point_ch01_sec_024_f235ccd42dbffc64.mp3",
+      "audio_text": "「今日はこの辺にしとくか。もう遅いし」",
+      "duration_ms": 4032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_025": {
+      "audio_file": "ep05_save_point_ch01_sec_025_8993cf7b5f839b1b.mp3",
+      "audio_text": "「そうだね。明日はあの向こうの塔から？」",
+      "duration_ms": 3984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_026": {
+      "audio_file": "ep05_save_point_ch01_sec_026_4af1c1be43e3ad23.mp3",
+      "audio_text": "「ああ。二十時くらいに、またここで」",
+      "duration_ms": 4080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_027": {
+      "audio_file": "ep05_save_point_ch01_sec_027_eecd10a08be9dfd1.mp3",
+      "audio_text": "ふと気になって、別れ際に軽く尋ねた。",
+      "duration_ms": 4128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_028": {
+      "audio_file": "ep05_save_point_ch01_sec_028_fcee2739afd7d3b3.mp3",
+      "audio_text": "「そういえば、お前っていつもいるよな」",
+      "duration_ms": 3240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_029": {
+      "audio_file": "ep05_save_point_ch01_sec_029_9da8be2ca77959bd.mp3",
+      "audio_text": "「それ、こっちの台詞なんだけど」",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_030": {
+      "audio_file": "ep05_save_point_ch01_sec_030_8973629ad578da3a.mp3",
+      "audio_text": "「まあ、似たような生活してるんだろうな」",
+      "duration_ms": 3480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_031": {
+      "audio_file": "ep05_save_point_ch01_sec_031_bcf394514051aee1.mp3",
+      "audio_text": "笑い合って、ミナトが軽く手を振る。僕もコントローラーのボタンを押して、手を振り返した。",
+      "duration_ms": 8448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_032": {
+      "audio_file": "ep05_save_point_ch01_sec_032_be595a764992bad2.mp3",
+      "audio_text": "メニューを開き、セーブを選ぶ。",
+      "duration_ms": 3336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_033": {
+      "audio_file": "ep05_save_point_ch01_sec_033_445f0a8c0e36c8ff.mp3",
+      "audio_text": "セーブデータを記録しました。\n現在の泡世界：#214",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch01:sec_034": {
+      "audio_file": "ep05_save_point_ch01_sec_034_53f200bc6642636e.mp3",
+      "audio_text": "ログアウトのボタンを押すと、モニターが暗転し、自分の顔がうっすらと映り込んだ。",
+      "duration_ms": 7032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_000": {
+      "audio_file": "ep05_save_point_ch02_sec_000_460059ccd6fd7810.mp3",
+      "audio_text": "第2章、さっき見たドラマ",
+      "duration_ms": 3288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_001": {
+      "audio_file": "ep05_save_point_ch02_sec_001_b00d695fea035a97.mp3",
+      "audio_text": "ヘッドセットを外して机に置くと、急に部屋が静かになった。",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_002": {
+      "audio_file": "ep05_save_point_ch02_sec_002_f9461c4ce630767b.mp3",
+      "audio_text": "冷蔵庫の低いモーター音と、外を走る電車の遠い響きが戻ってくる。椅子から立ち上がって伸びをし、キッチンから氷を入れた麦茶を持ってきた。",
+      "duration_ms": 12480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_003": {
+      "audio_file": "ep05_save_point_ch02_sec_003_cbe6877423f01668.mp3",
+      "audio_text": "まだ寝るには少し早かったので、タブレットを開き、録画していた連続ドラマの最新話を再生した。",
+      "duration_ms": 8448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_004": {
+      "audio_file": "ep05_save_point_ch02_sec_004_f0b5f2173b48f21e.mp3",
+      "audio_text": "物語の中盤、主人公が久しぶりに故郷へ戻ってくる場面があった。",
+      "duration_ms": 6480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_005": {
+      "audio_file": "ep05_save_point_ch02_sec_005_610a4f1315a6df92.mp3",
+      "audio_text": "夕暮れの駅前ロータリーに、幼なじみが立っている。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_006": {
+      "audio_file": "ep05_save_point_ch02_sec_006_51dc962155360145.mp3",
+      "audio_text": "「お前、いつから待ってたんだよ」",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_007": {
+      "audio_file": "ep05_save_point_ch02_sec_007_f86d4868b57bac1c.mp3",
+      "audio_text": "『今来たところ』",
+      "duration_ms": 2088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_008": {
+      "audio_file": "ep05_save_point_ch02_sec_008_8a5a971925950cfd.mp3",
+      "audio_text": "ありふれたシーンだった。",
+      "duration_ms": 2520,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_009": {
+      "audio_file": "ep05_save_point_ch02_sec_009_94488a9eb4feea5c.mp3",
+      "audio_text": "けれど、そのやり取りを聞いたとき、なぜかミナトのことを思い出した。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_010": {
+      "audio_file": "ep05_save_point_ch02_sec_010_4cbbb014fe3903ed.mp3",
+      "audio_text": "エンドロールが流れ始め、タブレットを伏せる。",
+      "duration_ms": 4128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_011": {
+      "audio_file": "ep05_save_point_ch02_sec_011_d33d8c61def5b0cd.mp3",
+      "audio_text": "そういえば、あいつは、いつから僕を待っているのだろう。",
+      "duration_ms": 5088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_012": {
+      "audio_file": "ep05_save_point_ch02_sec_012_aaa51531fe75f217.mp3",
+      "audio_text": "妙な不安が、胸の奥にすっと降りてきた。",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_013": {
+      "audio_file": "ep05_save_point_ch02_sec_013_635f0e77604676be.mp3",
+      "audio_text": "今日、一緒に橋を直したミナトは、本当に実在する人間だったのだろうか。",
+      "duration_ms": 6744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_014": {
+      "audio_file": "ep05_save_point_ch02_sec_014_3b1c58aec16b5616.mp3",
+      "audio_text": "それとも、運営が用意したNPCだったのだろうか。",
+      "duration_ms": 4872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_015": {
+      "audio_file": "ep05_save_point_ch02_sec_015_2eadb30100e3e760.mp3",
+      "audio_text": "数千人も参加者がいるはずの泡世界で、僕がログインするたびに、なぜ毎回あいつと出会えるんだろう。",
+      "duration_ms": 8592,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_016": {
+      "audio_file": "ep05_save_point_ch02_sec_016_1bb23904406f700f.mp3",
+      "audio_text": "思い返してみると、おかしな点はいくつもあった。僕が夜遅くに入った日も、休日の昼間にふらっと再開した日も、ミナトはいつもあの広場にいる。数日ぶりにログインしたときでさえ、まるで昨日の続きのように自然に声をかけてくる。",
+      "duration_ms": 20520,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_017": {
+      "audio_file": "ep05_save_point_ch02_sec_017_99180b6cf13315ae.mp3",
+      "audio_text": "――おそらく、NPCだ。",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_018": {
+      "audio_file": "ep05_save_point_ch02_sec_018_517fbfe848a0c0fd.mp3",
+      "audio_text": "プレイヤーが孤立してゲームをやめてしまわないように、運営が一人ずつ相棒役を割り当てているとしても、何の不思議もない。今の対話エーアイなら、さっきくらいの軽口や息の合った連携など、いくらでもこなせるはずだ。",
+      "duration_ms": 17328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_019": {
+      "audio_file": "ep05_save_point_ch02_sec_019_ff70ae3522066784.mp3",
+      "audio_text": "確かめる方法は、ないだろうか。",
+      "duration_ms": 3456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_020": {
+      "audio_file": "ep05_save_point_ch02_sec_020_2284cc923fe51bc1.mp3",
+      "audio_text": "机の上のタブレットに目を落とし、思いついた。",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_021": {
+      "audio_file": "ep05_save_point_ch02_sec_021_53c51de33c9928d0.mp3",
+      "audio_text": "明日、ゲームの中で雑談をするときに、まさにさっき見たばかりのドラマの話題を振ってみればいい。放送が終わったばかりの内容だ。たまたまミナトも同じドラマを見た直後で、あのシーンが良かったとか、来週どうなるんだろうとか、そんな話で盛り上がったなら、彼は間違いなく画面の向こうにいる人間だと言える。",
+      "duration_ms": 25296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_022": {
+      "audio_file": "ep05_save_point_ch02_sec_022_169c119b85c89e99.mp3",
+      "audio_text": "けれど、そこまで考えて、すぐに行き詰まった。",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_023": {
+      "audio_file": "ep05_save_point_ch02_sec_023_54f8d3a22e173385.mp3",
+      "audio_text": "もしミナトに「いや、見てないな」と言われたら、どうすればいいんだろう。",
+      "duration_ms": 6192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_024": {
+      "audio_file": "ep05_save_point_ch02_sec_024_f6f235ef4bcfccd5.mp3",
+      "audio_text": "人間だって、見ていないドラマの話はできない。話題が合わなかったからといって、NPCだと決めることはできないし、逆にエーアイがネットの感想を拾って話を合わせてくる可能性だってある。",
+      "duration_ms": 15960,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch02:sec_025": {
+      "audio_file": "ep05_save_point_ch02_sec_025_47d052b80e7a6c0d.mp3",
+      "audio_text": "結局、何を聞いても、確かめようがない。",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_000": {
+      "audio_file": "ep05_save_point_ch03_sec_000_28230ad0cfbdb398.mp3",
+      "audio_text": "第3章、どちらが待っているのか",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_001": {
+      "audio_file": "ep05_save_point_ch03_sec_001_ad62618fb5a09510.mp3",
+      "audio_text": "麦茶のコップを傾け、氷が鳴る音を聞いた。",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_002": {
+      "audio_file": "ep05_save_point_ch03_sec_002_92e545add6ef3d62.mp3",
+      "audio_text": "僕がゲームを再開すると、いつもミナトはそこにいる。",
+      "duration_ms": 4968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_003": {
+      "audio_file": "ep05_save_point_ch03_sec_003_4a0e354fd78c377a.mp3",
+      "audio_text": "だから、彼がNPCなのだろうと思った。",
+      "duration_ms": 4176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_004": {
+      "audio_file": "ep05_save_point_ch03_sec_004_9da8be2ca77959bd.mp3",
+      "audio_text": "「それ、こっちの台詞なんだけど」",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_005": {
+      "audio_file": "ep05_save_point_ch03_sec_005_e1c0ff87f11d33b2.mp3",
+      "audio_text": "不意に、さっき別れ際に聞いたミナトの声がよみがえった。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_006": {
+      "audio_file": "ep05_save_point_ch03_sec_006_3c6bf6350469b523.mp3",
+      "audio_text": "あのときは、何も考えずに笑っていた。",
+      "duration_ms": 4008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_007": {
+      "audio_file": "ep05_save_point_ch03_sec_007_e852352f925a993f.mp3",
+      "audio_text": "けれど、あいつの言葉を、そのまま受け取るとしたら。",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_008": {
+      "audio_file": "ep05_save_point_ch03_sec_008_10fe256de3ef2407.mp3",
+      "audio_text": "ミナトがログインするたびに、僕はそこにいることになる。",
+      "duration_ms": 4944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_009": {
+      "audio_file": "ep05_save_point_ch03_sec_009_7d71220b3a240a18.mp3",
+      "audio_text": "僕がミナトを待っていた記憶は、一度だってないのに。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_010": {
+      "audio_file": "ep05_save_point_ch03_sec_010_518f96faea0abfa1.mp3",
+      "audio_text": "もし、一緒にプレイしていたミナトのほうが実在する人間で、彼がログインするときに、必ず僕がログインしているのだとしたら――僕がNPCだということにならないだろうか。",
+      "duration_ms": 13392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_011": {
+      "audio_file": "ep05_save_point_ch03_sec_011_4b7ee41d74cb0961.mp3",
+      "audio_text": "思わず、小さく息を吐いて笑いかけた。そんなはずはない。僕は今、こうして自分の部屋にいて、冷たい麦茶を飲んで、さっき見たドラマの展開を覚えている。明日の朝には起きて出かけなければならないし、ゲームをしていない時間のほうがずっと長い。",
+      "duration_ms": 21696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_012": {
+      "audio_file": "ep05_save_point_ch03_sec_012_59751ea42ce3aadc.mp3",
+      "audio_text": "そんなことは分かっている。",
+      "duration_ms": 2688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_013": {
+      "audio_file": "ep05_save_point_ch03_sec_013_1e0a80b17accc8ec.mp3",
+      "audio_text": "けれど、なぜ、そうじゃないと言えるんだろう。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_014": {
+      "audio_file": "ep05_save_point_ch03_sec_014_e882904c8e44f284.mp3",
+      "audio_text": "僕は、さっきまでドラマを見ていた。その記憶がある。",
+      "duration_ms": 5784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_015": {
+      "audio_file": "ep05_save_point_ch03_sec_015_3fd91a49ff05afc4.mp3",
+      "audio_text": "けれど、ドラマを見たという記憶があることと、実際にその時間を過ごしたことは、本当に同じことなのだろうか。",
+      "duration_ms": 9336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_016": {
+      "audio_file": "ep05_save_point_ch03_sec_016_24d2199ae87d00c6.mp3",
+      "audio_text": "ゲームを再開するとき、キャラクターには、それまでに経験した出来事がすべて記録されている。所持品も、誰と出会い、何を話したかも。彼らにとって、それは確かな過去だ。",
+      "duration_ms": 16056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_017": {
+      "audio_file": "ep05_save_point_ch03_sec_017_f62dae80dc8d4e0c.mp3",
+      "audio_text": "僕は、手にした麦茶のコップを見つめた。",
+      "duration_ms": 4128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_018": {
+      "audio_file": "ep05_save_point_ch03_sec_018_adc37880e88d9f95.mp3",
+      "audio_text": "氷は、さっきよりも小さくなっている。",
+      "duration_ms": 3792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_019": {
+      "audio_file": "ep05_save_point_ch03_sec_019_46cf53ae3dd436e4.mp3",
+      "audio_text": "確かに、時間は経っている。",
+      "duration_ms": 3072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch03:sec_020": {
+      "audio_file": "ep05_save_point_ch03_sec_020_37493dc60f6ad618.mp3",
+      "audio_text": "……さっきの氷の大きさを、僕が正しく覚えているのなら。",
+      "duration_ms": 5136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_000": {
+      "audio_file": "ep05_save_point_ch04_sec_000_9f4cf68e9920c42e.mp3",
+      "audio_text": "第4章、初期化の画面",
+      "duration_ms": 3144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_001": {
+      "audio_file": "ep05_save_point_ch04_sec_001_722d03bdf2b4740e.mp3",
+      "audio_text": "もし僕が、ミナトのために用意された存在なのだとしたら。",
+      "duration_ms": 5208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_002": {
+      "audio_file": "ep05_save_point_ch04_sec_002_94eb6ee61ac28350.mp3",
+      "audio_text": "ミナトとの繋がりを、自分の意志で断ち切ることなどできないのではないか。",
+      "duration_ms": 5904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_003": {
+      "audio_file": "ep05_save_point_ch04_sec_003_7bad8ecd018a9927.mp3",
+      "audio_text": "僕には、それができる。少なくとも、目の前には、そのための選択肢がある。",
+      "duration_ms": 7824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_004": {
+      "audio_file": "ep05_save_point_ch04_sec_004_42dc795ef0756a2d.mp3",
+      "audio_text": "僕は暗いモニターの前に戻り、端末の電源を入れ直した。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_005": {
+      "audio_file": "ep05_save_point_ch04_sec_005_640acebde03bda16.mp3",
+      "audio_text": "タイトル画面が立ち上がり、静かな環境音が部屋に広がる。いつもの「つづきから」ではなく、設定の奥にあるデータ管理を開いた。",
+      "duration_ms": 11352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_006": {
+      "audio_file": "ep05_save_point_ch04_sec_006_af002243468a1804.mp3",
+      "audio_text": "セーブデータを初期化しますか？\n現在の泡世界（#214）との接続は完全に失われ、\n次回起動時は新しい泡世界に割り当てられます。",
+      "duration_ms": 11256,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_007": {
+      "audio_file": "ep05_save_point_ch04_sec_007_99c171bb5c561864.mp3",
+      "audio_text": "画面の中央に、「はい」と「いいえ」の選択肢が並んでいる。",
+      "duration_ms": 5784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_008": {
+      "audio_file": "ep05_save_point_ch04_sec_008_ee93bc0b6402c8bb.mp3",
+      "audio_text": "カーソルを「はい」に合わせたまま、親指が止まった。",
+      "duration_ms": 4992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_009": {
+      "audio_file": "ep05_save_point_ch04_sec_009_9a47d65413c19a46.mp3",
+      "audio_text": "けれど、僕がここで「はい」を選ぶことまで、あらかじめ決められていたとしたら？",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_010": {
+      "audio_file": "ep05_save_point_ch04_sec_010_c1f08ec2d55fa890.mp3",
+      "audio_text": "逆に、「いいえ」を選ぶことも。",
+      "duration_ms": 3480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_011": {
+      "audio_file": "ep05_save_point_ch04_sec_011_eaa46aa0c5a950d6.mp3",
+      "audio_text": "……考えるだけ無駄か。",
+      "duration_ms": 2328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_012": {
+      "audio_file": "ep05_save_point_ch04_sec_012_a6be48d54cfb18ea.mp3",
+      "audio_text": "どちらを選んでも、自分が何者なのかは証明できない。",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_013": {
+      "audio_file": "ep05_save_point_ch04_sec_013_67d4ac91d4fc449e.mp3",
+      "audio_text": "もしミナトが運営の用意したNPCなら、初期化したところで、ただのデータがリセットされるだけだ。誰にも迷惑はかからない。",
+      "duration_ms": 10872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_014": {
+      "audio_file": "ep05_save_point_ch04_sec_014_924eb7b1ed4c31cf.mp3",
+      "audio_text": "そう思った。",
+      "duration_ms": 1944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_015": {
+      "audio_file": "ep05_save_point_ch04_sec_015_0b6ccecb9ea93d5d.mp3",
+      "audio_text": "思ったのだけれど。",
+      "duration_ms": 2232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_016": {
+      "audio_file": "ep05_save_point_ch04_sec_016_b273cfec75946703.mp3",
+      "audio_text": "五度目に川から上がったとき、あいつが作っていた、あの不格好な木製のベンチが頭に浮かんだ。",
+      "duration_ms": 7944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_017": {
+      "audio_file": "ep05_save_point_ch04_sec_017_a47aea1a48c6e013.mp3",
+      "audio_text": "あれが運営の用意した演出だったとして、僕があのとき笑ったことまで、作り物になるのだろうか。",
+      "duration_ms": 8208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_018": {
+      "audio_file": "ep05_save_point_ch04_sec_018_ec625d46f2f61703.mp3",
+      "audio_text": "それに、もし画面の向こうに本当に誰かがいたとしたら。明日、二十時に彼が広場のベンチの前でログインしたとき、僕と繋がっていた場所も、交わした約束も、理由の分からないまま消えていることになる。",
+      "duration_ms": 16680,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_019": {
+      "audio_file": "ep05_save_point_ch04_sec_019_ba75f8073852e379.mp3",
+      "audio_text": "「二十時くらいに、またここで」",
+      "duration_ms": 2904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_020": {
+      "audio_file": "ep05_save_point_ch04_sec_020_27ccfd28b74cfc34.mp3",
+      "audio_text": "……約束、したしな。",
+      "duration_ms": 2544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_021": {
+      "audio_file": "ep05_save_point_ch04_sec_021_3004d2c5312da819.mp3",
+      "audio_text": "僕はカーソルを一つ右へ動かし、「いいえ」を選んだ。",
+      "duration_ms": 5040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_022": {
+      "audio_file": "ep05_save_point_ch04_sec_022_af4f2364a3671530.mp3",
+      "audio_text": "タイトル画面を閉じ、端末の電源を落とす。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_023": {
+      "audio_file": "ep05_save_point_ch04_sec_023_152965e3dc7887c9.mp3",
+      "audio_text": "部屋の明かりを消して布団に入り、スマートフォンを手元で開いた。明日の予定を確認する。十九時半には家へ帰れるだろう。",
+      "duration_ms": 11904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_024": {
+      "audio_file": "ep05_save_point_ch04_sec_024_db223caf08706a4d.mp3",
+      "audio_text": "二十時の欄に、新しい予定を一つ書き込んだ。",
+      "duration_ms": 4776,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_025": {
+      "audio_file": "ep05_save_point_ch04_sec_025_b45c3674cd2e9d48.mp3",
+      "audio_text": "ミナトと橋を渡る。",
+      "duration_ms": 2496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep05_save_point_ch04:sec_026": {
+      "audio_file": "ep05_save_point_ch04_sec_026_80b910d4455d3495.mp3",
+      "audio_text": "スマートフォンを枕元に伏せ、僕は目を閉じた。",
+      "duration_ms": 4632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    }
+  }
+}
