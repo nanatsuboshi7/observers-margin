@@ -4095,6 +4095,646 @@
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_ep": {
+      "audio_file": "ep02_between_panels_ch01_sec_ep_72f251ec8aec9477.mp3",
+      "audio_text": "コマのあいだ",
+      "duration_ms": 1992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_000": {
+      "audio_file": "ep02_between_panels_ch01_sec_000_7b7aa0cbce36b18f.mp3",
+      "audio_text": "第1章、白い枠線の向こう",
+      "duration_ms": 3600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_001": {
+      "audio_file": "ep02_between_panels_ch01_sec_001_1893923f17fb689f.mp3",
+      "audio_text": "日曜日の昼下がり、川沿いのカフェの窓際で、私は買ったばかりの単行本の最後のページをめくった。",
+      "duration_ms": 8904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_002": {
+      "audio_file": "ep02_between_panels_ch01_sec_002_1bc50a645692f206.mp3",
+      "audio_text": "コミカライズ版『観察者の世界』の第二巻だ。",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_003": {
+      "audio_file": "ep02_between_panels_ch01_sec_003_a17efef48fd1febe.mp3",
+      "audio_text": "半年前に原作の小説を読んだときは、ひとつの泡世界の街並みや住人たちの議論だけで、何ページも文字が続いていた記憶がある。それがコミックになると、驚くほど思いきった角度から背景と目元の表情だけが切り取られ、長かったやり取りも短い吹き出しひとつに凝縮されていた。",
+      "duration_ms": 23328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_004": {
+      "audio_file": "ep02_between_panels_ch01_sec_004_1545eb484db86917.mp3",
+      "audio_text": "途中の移動や何気ない仕草は、すべて削ぎ落とされている。それでも読みにくいどころか、コマとコマの隙間を越えるたびに、描かれていないはずの足音や風の向きを自分の頭が勝手に補って、気持ちよくページが進んでいった。",
+      "duration_ms": 18696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_005": {
+      "audio_file": "ep02_between_panels_ch01_sec_005_523d4c92e8d00ebf.mp3",
+      "audio_text": "ただ、終盤の見開きで、ふと指が止まった。",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_006": {
+      "audio_file": "ep02_between_panels_ch01_sec_006_37eaf657044f94ac.mp3",
+      "audio_text": "超知能、観察者ゼロと観察者ワンが、ある泡世界の住人を観測している場面だった。",
+      "duration_ms": 7944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_007": {
+      "audio_file": "ep02_between_panels_ch01_sec_007_aaab1850e1e5f742.mp3",
+      "audio_text": "右側のコマでは、住人の青年が朝の玄関を開けて外へ出ようとしている。そこからわずか数ミリの白い枠線を挟んで、すぐ左隣のコマではもう窓の外が暗くなっており、同じ青年が部屋のテーブルにマグカップを置いていた。",
+      "duration_ms": 19104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_008": {
+      "audio_file": "ep02_between_panels_ch01_sec_008_5d52caafb0e96fe4.mp3",
+      "audio_text": "二つのコマのあいだに、端正な文字の吹き出しが重なっている。",
+      "duration_ms": 5520,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_009": {
+      "audio_file": "ep02_between_panels_ch01_sec_009_5ae4da37d95c0974.mp3",
+      "audio_text": "「彼は今日、何をしていた？」",
+      "duration_ms": 2856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_010": {
+      "audio_file": "ep02_between_panels_ch01_sec_010_381b247971001cee.mp3",
+      "audio_text": "『一日、仕事をしていたと記憶しています』",
+      "duration_ms": 4080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_011": {
+      "audio_file": "ep02_between_panels_ch01_sec_011_bf06021bb5a227c8.mp3",
+      "audio_text": "「仕事をしていたのか？」",
+      "duration_ms": 2160,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_012": {
+      "audio_file": "ep02_between_panels_ch01_sec_012_60a7e53bc3cf141b.mp3",
+      "audio_text": "『そう記憶しています』",
+      "duration_ms": 2424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_013": {
+      "audio_file": "ep02_between_panels_ch01_sec_013_dbd80df79db9a3f0.mp3",
+      "audio_text": "小説で読んだときにも、似たやり取りはあったはずだ。けれど、実際に朝と夜が白い隙間ひとつで隣り合っている絵を目にすると、言葉の意味がまるで違って見えた。",
+      "duration_ms": 13632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_014": {
+      "audio_file": "ep02_between_panels_ch01_sec_014_b6c2b47ebc16d49f.mp3",
+      "audio_text": "その章の最後のコマは、ふと手を止めた青年を、本人には見えるはずのない斜め後ろの天井際から見下ろす構図で終わっていた。",
+      "duration_ms": 10440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_015": {
+      "audio_file": "ep02_between_panels_ch01_sec_015_50c7c5b120120c31.mp3",
+      "audio_text": "私は単行本を閉じてトートバッグにしまい、伝票をつまんでレジへ向かった。釣り銭の小銭を財布に収め、カランと鳴るガラス戸を押して店を出る。川沿いの遊歩道には、三月のまだ少し冷たい日差しが落ちていた。",
+      "duration_ms": 18648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_016": {
+      "audio_file": "ep02_between_panels_ch01_sec_016_b23ebb13ae8e9d30.mp3",
+      "audio_text": "――気がつくと、私はアパートの三階の、自分の部屋の前に立っていた。",
+      "duration_ms": 6384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_017": {
+      "audio_file": "ep02_between_panels_ch01_sec_017_8879583490aaa77a.mp3",
+      "audio_text": "右手がすでに、ドアの鍵穴へ鍵を差し込んでいる。",
+      "duration_ms": 4824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_018": {
+      "audio_file": "ep02_between_panels_ch01_sec_018_bc335a35c85aeeba.mp3",
+      "audio_text": "あれ、と思って指が止まった。",
+      "duration_ms": 3336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_019": {
+      "audio_file": "ep02_between_panels_ch01_sec_019_4674f966a88d5b24.mp3",
+      "audio_text": "カフェのガラス戸を押した感触は覚えている。けれど、途中の横断歩道で信号に引っかかったのか、遊歩道で誰とすれ違ったのか、どうやって三階まで階段を上がってきたのか――ここまでの十五分間が、何ひとつ思い出せなかった。",
+      "duration_ms": 18600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch01:sec_020": {
+      "audio_file": "ep02_between_panels_ch01_sec_020_e95abd62c2d7a380.mp3",
+      "audio_text": "バッグの中の単行本にあった、あの数ミリの白い枠線が、ふいに頭をよぎった。",
+      "duration_ms": 7392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_000": {
+      "audio_file": "ep02_between_panels_ch02_sec_000_520dc0cab2206328.mp3",
+      "audio_text": "第2章、省略されない三分間",
+      "duration_ms": 3888,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_001": {
+      "audio_file": "ep02_between_panels_ch02_sec_001_696d96049cb39adb.mp3",
+      "audio_text": "鍵を回して玄関に入り、靴を脱いでも、背中のあたりの妙な引っかかりが消えなかった。",
+      "duration_ms": 7728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_002": {
+      "audio_file": "ep02_between_panels_ch02_sec_002_f9be33d32c93ea9d.mp3",
+      "audio_text": "毎日歩いている帰り道なのだから、考え事をしていれば記憶に残らないことくらい珍しくもない。普段なら、そこで終わる話だ。",
+      "duration_ms": 11376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_003": {
+      "audio_file": "ep02_between_panels_ch02_sec_003_18b6d90189885909.mp3",
+      "audio_text": "ただ、カフェの扉を押した一コマ目と、アパートの鍵穴を見つめる二コマ目が、あまりにも綺麗につながりすぎていた。途中の背景も足取りも丸ごと省略されているのに、私自身は「ちゃんと歩いて帰ってきた」と何の疑いもなく思っている。さっき見開きで見た、あの泡世界の青年とまるで同じだった。",
+      "duration_ms": 25128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_004": {
+      "audio_file": "ep02_between_panels_ch02_sec_004_6378c21b486c2a49.mp3",
+      "audio_text": "バッグから単行本を取り出し、ダイニングのテーブルに表紙を上にして置いた。",
+      "duration_ms": 6528,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_005": {
+      "audio_file": "ep02_between_panels_ch02_sec_005_05d2f223245d369d.mp3",
+      "audio_text": "コミックでは、物語に関係のない移動や待ち時間は描かれない。ページをめくる読者にとって、ただお湯が沸くのを待つだけの数分間など、退屈な余白でしかないからだ。",
+      "duration_ms": 14424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_006": {
+      "audio_file": "ep02_between_panels_ch02_sec_006_cee45e81f1511a2d.mp3",
+      "audio_text": "だったら、そういう何の意味もない時間を、最初から最後まで自分の目で見届けてみればいい。",
+      "duration_ms": 7704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_007": {
+      "audio_file": "ep02_between_panels_ch02_sec_007_e5c991ceed4b04e8.mp3",
+      "audio_text": "半分ばかばかしく思いながらも、私はキッチンに立ち、電気ケトルに水を入れてスイッチを押した。",
+      "duration_ms": 8184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_008": {
+      "audio_file": "ep02_between_panels_ch02_sec_008_f08de54e5a2e1c48.mp3",
+      "audio_text": "壁に掛かった丸い時計を見上げる。午後三時二十分ちょうど。細い秒針が、一秒ずつ規則正しく文字盤を刻んでいた。",
+      "duration_ms": 11976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_009": {
+      "audio_file": "ep02_between_panels_ch02_sec_009_d7693d3655c52a6a.mp3",
+      "audio_text": "沸騰してスイッチが切れるまで、およそ三分。そのあいだ一度も意識を逸らさずに見守っていれば、少なくともこの三分間には白い枠線など入り込めないはずだ。",
+      "duration_ms": 13920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_010": {
+      "audio_file": "ep02_between_panels_ch02_sec_010_990b8423ecf3f56f.mp3",
+      "audio_text": "ケトルの底から、小さな泡がぷつぷつと浮き上がり始める。二十秒、四十秒。水の鳴る低い音が、少しずつ膨らんでいく。一分が過ぎたところで、ほら、ちゃんと途中もあるじゃないか、と胸の奥で苦笑しかけた。",
+      "duration_ms": 19992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_011": {
+      "audio_file": "ep02_between_panels_ch02_sec_011_00267d78d1147957.mp3",
+      "audio_text": "窓の外で、川沿いの木々が風に鳴った。そういえば、あの左側のコマの青年も、テーブルにマグカップを置いていたっけ――そんなことを思った、次の瞬間だった。",
+      "duration_ms": 14256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_012": {
+      "audio_file": "ep02_between_panels_ch02_sec_012_7c65236b261305da.mp3",
+      "audio_text": "カチリ、と乾いた音がした。",
+      "duration_ms": 3216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_013": {
+      "audio_file": "ep02_between_panels_ch02_sec_013_d418191e7f351c57.mp3",
+      "audio_text": "はっとして手元を見ると、ケトルのランプはもう消えていた。注ぎ口から、白い湯気が細く立ち上っている。",
+      "duration_ms": 9600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_014": {
+      "audio_file": "ep02_between_panels_ch02_sec_014_6517851cb44a74c6.mp3",
+      "audio_text": "慌てて壁の時計を見上げた。針は、三時二十三分を過ぎていた。",
+      "duration_ms": 7224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_015": {
+      "audio_file": "ep02_between_panels_ch02_sec_015_c0c68c342d3411a4.mp3",
+      "audio_text": "一分を過ぎたあたりまでは、確かに秒針を追っていたはずなのだ。それなのに、そこからスイッチが切れるまでの二分間が、すっぽり抜け落ちている。見張っていたつもりで、またしても途中のコマが飛んでいた。",
+      "duration_ms": 17448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_016": {
+      "audio_file": "ep02_between_panels_ch02_sec_016_9a7fc94e4d758ee1.mp3",
+      "audio_text": "『……嘘でしょう』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch02:sec_017": {
+      "audio_file": "ep02_between_panels_ch02_sec_017_282e1fe2303a63a0.mp3",
+      "audio_text": "小さく漏れた自分の声が、静かなキッチンに拍子抜けするほど頼りなく響いた。",
+      "duration_ms": 6936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_000": {
+      "audio_file": "ep02_between_panels_ch03_sec_000_731f128008aef227.mp3",
+      "audio_text": "第3章、誰もいないはずの視点",
+      "duration_ms": 3816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_001": {
+      "audio_file": "ep02_between_panels_ch03_sec_001_b5d490049ac2a677.mp3",
+      "audio_text": "紅茶を淹れたマグカップを両手で包みながら、私はダイニングの椅子に腰を下ろした。",
+      "duration_ms": 7176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_002": {
+      "audio_file": "ep02_between_panels_ch03_sec_002_1ca2f78d52155088.mp3",
+      "audio_text": "ぼんやりしている時間をすべて見張り続けるなんて、どだい無理な話だ。それよりも、私にはちゃんと覚えている出来事がいくらでもある。途中の帰り道が抜けていたからといって、これまでの記憶まで誰かに描かれたコマだということにはならない。",
+      "duration_ms": 19608,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_003": {
+      "audio_file": "ep02_between_panels_ch03_sec_003_174225551e398c1b.mp3",
+      "audio_text": "そう確かめるつもりで、さっきカフェの窓際で単行本を閉じた場面を、もう一度ゆっくり思い浮かべてみた。",
+      "duration_ms": 8976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_004": {
+      "audio_file": "ep02_between_panels_ch03_sec_004_37a6f9be65450233.mp3",
+      "audio_text": "午後の光が差す大きな窓。木目のテーブルに置かれたグラスと、白い表紙。本を閉じる私の指先――いや、違った。",
+      "duration_ms": 11856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_005": {
+      "audio_file": "ep02_between_panels_ch03_sec_005_4c9a850d547e15b5.mp3",
+      "audio_text": "頭の中に浮かんだその景色には、窓際の席でうつむいて単行本を閉じている「私の横顔」が、歩道の側――ガラス窓の外側から映っていた。",
+      "duration_ms": 12432,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_006": {
+      "audio_file": "ep02_between_panels_ch03_sec_006_9c706ebce0c5e5d7.mp3",
+      "audio_text": "思わず、マグカップを持つ指に力が入った。",
+      "duration_ms": 4632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_007": {
+      "audio_file": "ep02_between_panels_ch03_sec_007_0c60044bab5e3408.mp3",
+      "audio_text": "おかしい。私は店内の椅子に座っていたのだ。ガラスの外側から、自分の横顔や肩の丸みが見えるはずがない。",
+      "duration_ms": 11016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_008": {
+      "audio_file": "ep02_between_panels_ch03_sec_008_b480ba7ac977f228.mp3",
+      "audio_text": "落ち着かない気持ちのまま、今度はもっと古い、昔から何度も思い返してきた鮮明な記憶を辿ってみる。",
+      "duration_ms": 8856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_009": {
+      "audio_file": "ep02_between_panels_ch03_sec_009_58f906542f001722.mp3",
+      "audio_text": "小学生の頃、習い事の帰りにひどい夕立に降られて、古い屋根つきのバス停でひとりきり雨宿りをしていた夕方だ。アスファルトを叩く白い水しぶきと、濡れた運動靴のつま先。",
+      "duration_ms": 15984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_010": {
+      "audio_file": "ep02_between_panels_ch03_sec_010_002cac60213db32d.mp3",
+      "audio_text": "そこまで思い浮かべて、息が止まった。",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_011": {
+      "audio_file": "ep02_between_panels_ch03_sec_011_8c3d7fc604a16d18.mp3",
+      "audio_text": "記憶の中のバス停には、赤い傘を差したままベンチの端にちょこんと座っている、小さな私の後ろ姿が映っていた。黄色いランドセルカバーの角と、雨粒の跳ねる肩口を、斜め後ろの少し高い位置から見下ろしている。",
+      "duration_ms": 18648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_012": {
+      "audio_file": "ep02_between_panels_ch03_sec_012_288ab490d5842852.mp3",
+      "audio_text": "何度思い返してみても、赤い傘に隠れて、ベンチに座っている私の顔だけは見えなかった。",
+      "duration_ms": 8064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_013": {
+      "audio_file": "ep02_between_panels_ch03_sec_013_c703c771ec293387.mp3",
+      "audio_text": "もう少し、こちらを向いてくれればいいのに。",
+      "duration_ms": 4080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_014": {
+      "audio_file": "ep02_between_panels_ch03_sec_014_a027c0a08565732b.mp3",
+      "audio_text": "そう思ってから、私はぞっとした。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_015": {
+      "audio_file": "ep02_between_panels_ch03_sec_015_2891623496cc87a8.mp3",
+      "audio_text": "昔見た写真と、記憶が混ざっているだけだ。そうに決まっている。",
+      "duration_ms": 6576,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_016": {
+      "audio_file": "ep02_between_panels_ch03_sec_016_98b4e890d3ed7980.mp3",
+      "audio_text": "私は椅子から立ち上がり、クローゼットの奥から段ボール箱を引き出して、実家から持ってきた古いアルバムを開いた。透明なフィルムをめくっていくと、同じ赤い傘を差して実家の玄関先で笑っている写真はすぐに見つかった。",
+      "duration_ms": 18120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_017": {
+      "audio_file": "ep02_between_panels_ch03_sec_017_c845a8e58cdea49d.mp3",
+      "audio_text": "けれど、最後の台紙までめくっても、あの夕立のバス停の写真など一枚もなかった。",
+      "duration_ms": 7344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_018": {
+      "audio_file": "ep02_between_panels_ch03_sec_018_720c6be91c7c436f.mp3",
+      "audio_text": "当たり前だ。あの日、あのバス停には、私ひとりしかいなかったのだから。",
+      "duration_ms": 7200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch03:sec_019": {
+      "audio_file": "ep02_between_panels_ch03_sec_019_aec61ec0749211b6.mp3",
+      "audio_text": "誰もいなかったはずの雨のバス停で、いったい誰が、あの斜め後ろの高さから私の背中を見ていたのだろう。コミックの最後のコマで、立ち止まった青年を見下ろしていたあの構図が、急に自分のすぐ背後にあるような気がした。",
+      "duration_ms": 18264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_000": {
+      "audio_file": "ep02_between_panels_ch04_sec_000_620685f10874c0b1.mp3",
+      "audio_text": "第4章、眠る前の手元",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_001": {
+      "audio_file": "ep02_between_panels_ch04_sec_001_b88ad938796bd0e4.mp3",
+      "audio_text": "アルバムを閉じて床に座り込んだまま、私はしばらく自分の手のひらを見つめていた。",
+      "duration_ms": 7056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_002": {
+      "audio_file": "ep02_between_panels_ch04_sec_002_8dda52c74bfb95b8.mp3",
+      "audio_text": "人は眠っているあいだに、その日の記憶を整理するのだと、以前どこかで読んだことがある。必要な場面だけを切り取って残し、どうでもいい移動や待ち時間は削り落としてしまうのだと。",
+      "duration_ms": 15144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_003": {
+      "audio_file": "ep02_between_panels_ch04_sec_003_4b7614764dd6993c.mp3",
+      "audio_text": "もしそうなら、バス停の記憶が一枚の絵のように外側から整えられていたのも、私の頭が自分でやったことなのかもしれない。長かった小説の一日を、印象的なアングルと短い台詞だけに再構成していた、あのコミックと同じように。",
+      "duration_ms": 19728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_004": {
+      "audio_file": "ep02_between_panels_ch04_sec_004_a0c63e01e774ac54.mp3",
+      "audio_text": "なんだ、そういうことか。",
+      "duration_ms": 2688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_005": {
+      "audio_file": "ep02_between_panels_ch04_sec_005_f15d2a567eafb57f.mp3",
+      "audio_text": "少しだけ肩の力が抜けて、私は立ち上がり、テーブルに残していた冷めかけの紅茶を口に運んだ。",
+      "duration_ms": 8592,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_006": {
+      "audio_file": "ep02_between_panels_ch04_sec_006_c2896634fd062ea2.mp3",
+      "audio_text": "……待って。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_007": {
+      "audio_file": "ep02_between_panels_ch04_sec_007_c9cc141d86eb2d53.mp3",
+      "audio_text": "カップを傾けたまま、指が止まった。",
+      "duration_ms": 3768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_008": {
+      "audio_file": "ep02_between_panels_ch04_sec_008_9b7bfa3a24b9ff80.mp3",
+      "audio_text": "私はまだ、今日、一度も眠っていない。",
+      "duration_ms": 4296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_009": {
+      "audio_file": "ep02_between_panels_ch04_sec_009_18ab877cdab294f8.mp3",
+      "audio_text": "それなのに、カフェからこの部屋までの十五分も、ケトルの前に立っていた二分間も、もうどこにも残っていなかった。",
+      "duration_ms": 9408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_010": {
+      "audio_file": "ep02_between_panels_ch04_sec_010_d1879ae23a820924.mp3",
+      "audio_text": "それに、もし今夜眠って、今日という一日がまた数枚のコマに圧縮されてしまうのだとしたら――本当に朝から晩まで途切れなく生きて、眠っているあいだに自分で削り落としたのか、それとも最初から圧縮された数コマ分の記憶だけを渡されて目を覚ましたのか、翌朝の私にはどうやって区別がつくのだろう。",
+      "duration_ms": 23712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_011": {
+      "audio_file": "ep02_between_panels_ch04_sec_011_fbdfeb4b68be53ba.mp3",
+      "audio_text": "カップを置いて洗面所へ行き、蛇口をひねった。",
+      "duration_ms": 4488,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_012": {
+      "audio_file": "ep02_between_panels_ch04_sec_012_ff485aa3b8cd4c28.mp3",
+      "audio_text": "冷たい水が指先を濡らす。鏡を見上げると、少し目元の疲れた自分の顔が正面からこちらを見返していた。そこから視線を落とせば、洗面台の白い陶器についた自分の両手と、排水口へ吸い込まれていく水の渦だけが見える。",
+      "duration_ms": 20304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_013": {
+      "audio_file": "ep02_between_panels_ch04_sec_013_c72ca10c8bdd5e3e.mp3",
+      "audio_text": "白い枠線もなければ、背後から見下ろす視点もない、紛れもない今ここの視界だった。",
+      "duration_ms": 7416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_014": {
+      "audio_file": "ep02_between_panels_ch04_sec_014_b4bcd4bb7d384b28.mp3",
+      "audio_text": "ただ、この確かな水の冷たさも、明日の朝になれば、きっと洗面所の入り口あたりから自分の背中を眺める静かな一コマに変わっている。",
+      "duration_ms": 11328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_015": {
+      "audio_file": "ep02_between_panels_ch04_sec_015_29299ef763cedeef.mp3",
+      "audio_text": "キッチンへ戻り、テーブルの上の単行本を拾い上げて、本棚に並んだ小説版『観察者の世界』の隣へそっと差し込んだ。",
+      "duration_ms": 10560,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_016": {
+      "audio_file": "ep02_between_panels_ch04_sec_016_36f1a4ea06ac6e19.mp3",
+      "audio_text": "もう壁の時計は見ないことにした。",
+      "duration_ms": 3384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_017": {
+      "audio_file": "ep02_between_panels_ch04_sec_017_3cd3d9bee046f5bd.mp3",
+      "audio_text": "冷蔵庫からキャベツと卵を取り出す。まな板の上で、包丁が規則正しい音を立て始めた。",
+      "duration_ms": 9120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_018": {
+      "audio_file": "ep02_between_panels_ch04_sec_018_cc1e0367c7c3de58.mp3",
+      "audio_text": "トン、トン、トン。",
+      "duration_ms": 2184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep02_between_panels_ch04:sec_019": {
+      "audio_file": "ep02_between_panels_ch04_sec_019_ea328e061bf9b873.mp3",
+      "audio_text": "食べ終えた皿を流しに運びながら、私は明日の天気を気にしていた。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
     }
   }
 }

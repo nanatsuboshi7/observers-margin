@@ -65,6 +65,46 @@
       "audio_version": "2824fe1047"
     },
     {
+      "id": "ep02_between_panels_ch01",
+      "title": "コマのあいだ - 第1章 白い枠線の向こう",
+      "audio_file": "data/ep02_between_panels_ch01.mp3",
+      "data_file": "data/ep02_between_panels_ch01.json",
+      "duration_ms": 199284,
+      "illustration": "data/images/ep02_between_panels.jpg",
+      "audio_js_file": "data/audio_js/ep02_between_panels_ch01.js",
+      "audio_version": "1e1344e576"
+    },
+    {
+      "id": "ep02_between_panels_ch02",
+      "title": "コマのあいだ - 第2章 省略されない三分間",
+      "audio_file": "data/ep02_between_panels_ch02.mp3",
+      "data_file": "data/ep02_between_panels_ch02.json",
+      "duration_ms": 196500,
+      "illustration": "data/images/ep02_between_panels.jpg",
+      "audio_js_file": "data/audio_js/ep02_between_panels_ch02.js",
+      "audio_version": "11e1a5aa92"
+    },
+    {
+      "id": "ep02_between_panels_ch03",
+      "title": "コマのあいだ - 第3章 誰もいないはずの視点",
+      "audio_file": "data/ep02_between_panels_ch03.mp3",
+      "data_file": "data/ep02_between_panels_ch03.json",
+      "duration_ms": 205932,
+      "illustration": "data/images/ep02_between_panels.jpg",
+      "audio_js_file": "data/audio_js/ep02_between_panels_ch03.js",
+      "audio_version": "cfafe26986"
+    },
+    {
+      "id": "ep02_between_panels_ch04",
+      "title": "コマのあいだ - 第4章 眠る前の手元",
+      "audio_file": "data/ep02_between_panels_ch04.mp3",
+      "data_file": "data/ep02_between_panels_ch04.json",
+      "duration_ms": 180852,
+      "illustration": "data/images/ep02_between_panels.jpg",
+      "audio_js_file": "data/audio_js/ep02_between_panels_ch04.js",
+      "audio_version": "3a4e8a3250"
+    },
+    {
       "id": "ep03_observers_costume_ch01",
       "title": "観察者の衣装 - 第1章 黒衣と水色のバイザー",
       "audio_file": "data/ep03_observers_costume_ch01.mp3",
