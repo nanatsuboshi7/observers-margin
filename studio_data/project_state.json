@@ -4735,6 +4735,1030 @@
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_ep": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_ep_166c4ddb65e76cba.mp3",
+      "audio_text": "順路の向こう側",
+      "duration_ms": 2280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_000": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_000_ec69b74b80e269cd.mp3",
+      "audio_text": "第1章、二つの扉のまえで",
+      "duration_ms": 3672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_001": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_001_cb58c5d181635a66.mp3",
+      "audio_text": "重い防音扉が背後で閉まった瞬間、外の街のざわめきがすっと消えた。",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_002": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_002_5ecd0acdfe74061f.mp3",
+      "audio_text": "目の前に広がっていたのは、十月の曇り空をそのまま閉じ込めたような、高いドーム天井の下の駅前だった。湿ったアスファルトの匂いまで作り込まれている。手前の建物や電柱は実物のセットなのに、その奥へ続く街並みや並木道には精巧なプロジェクションマッピングが重なっていて、こちらの歩みに合わせて遠近や光の角度がさりげなく調整される。足を運ぶたびに遠くの雲や電車の影がわずかに流れ、動く景色そのものが、本当に映画の場面の中へ入り込んでしまったような錯覚を起こさせた。",
+      "duration_ms": 41256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_003": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_003_1934639936aa4ab8.mp3",
+      "audio_text": "映画版『観察者の世界』の世界観を再現した没入型テーマパーク。公開から半年たっても週末のチケットは取りにくく、航と二人でようやく午後の枠を押さえることができた。",
+      "duration_ms": 15144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_004": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_004_39f319dd011ca401.mp3",
+      "audio_text": "「うわ、これ、まんま映画の冒頭じゃん」",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_005": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_005_67096412a6cd1c6c.mp3",
+      "audio_text": "隣を歩く航が、少し声を弾ませて立ち止まった。",
+      "duration_ms": 4944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_006": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_006_f03af9bf7c1a0fe6.mp3",
+      "audio_text": "視線の先には、古びた木製の掲示板がある。二種類のポスターが、空調の風を受けてわずかに揺れていた。",
+      "duration_ms": 10176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_007": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_007_eb0e4be6b8125685.mp3",
+      "audio_text": "紺色の文字が並んだ「守られた日常を、次の十年へ」。その隣に、明るい灰色の見出しの「止めたままの問いに、続きを」。",
+      "duration_ms": 11832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_008": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_008_70535b817c31c76f.mp3",
+      "audio_text": "小説で読んだときも、映画館の大きなスクリーンで観たときも、私はこの「まだ開けていない朝」の章がいちばん好きだった。モラトリアム合意から十五年後の街で、大学生のレンと真由が迎える投票日の朝。けれど、二人が最終的にどちらへ票を投じたのかは、小説でも映画でも最後まで描かれなかった。",
+      "duration_ms": 26016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_009": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_009_eb56dc6c23a091c7.mp3",
+      "audio_text": "『ほんとだ。ポスターの端、ちょっとめくれてるところまで同じ』",
+      "duration_ms": 5832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_010": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_010_39c950ff947cc3bd.mp3",
+      "audio_text": "「手首のやつ、なくすなよ」",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_011": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_011_93ae443719844399.mp3",
+      "audio_text": "航が自分の左手首を軽く叩いてみせた。入口でスタッフに巻かれた、淡い灰色のリストバンド。基本は決められた順路に沿って街を歩くのだが、途中にいくつか選択肢が用意されていて、リストバンドをかざして選んだ内容によって、その先の展開やキャストの反応が変わる仕組みになっているらしい。",
+      "duration_ms": 24456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_012": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_012_3e41441b58beaf0d.mp3",
+      "audio_text": "私服姿の住人キャストたちが、ごく自然な足取りで駅前を行き交っている。すれ違いざまに「今朝、もう行った？」と会話が聞こえてくるたび、自分が物語の住人のひとりになったような気がした。",
+      "duration_ms": 16128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_013": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_013_ecd571a661e14808.mp3",
+      "audio_text": "順路の矢印を辿っていくと、やがて小学校の体育館を模した広い空間に出た。",
+      "duration_ms": 7296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_014": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_014_5858e362caf62f02.mp3",
+      "audio_text": "少し湿った床の匂い。長い机の向こうで、地域の役員に扮したキャストが名簿をめくり、細長い紙と短い鉛筆を一組ずつ手渡してくる。",
+      "duration_ms": 13152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_015": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_015_12df2969af704c08.mp3",
+      "audio_text": "最初の分岐点だった。",
+      "duration_ms": 2664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_016": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_016_6cbd3c2e3f3d37d9.mp3",
+      "audio_text": "仕切られた記入台の前で、私は白い投票用紙を見つめた。枠の中には「維持派」と「再開派」の二つの選択肢だけが並んでいる。",
+      "duration_ms": 12384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_017": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_017_ea72e6e80b95cf07.mp3",
+      "audio_text": "隣のブースから、航がひょいと顔を覗かせた。",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_018": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_018_2f254dc97ae1d149.mp3",
+      "audio_text": "「なあ、せっかくだから、別々にしてみないか」",
+      "duration_ms": 4224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_019": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_019_cc3a14f9cd70a0bc.mp3",
+      "audio_text": "『別々って、途中で離れることになるよ？』",
+      "duration_ms": 4224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_020": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_020_a88bdc26eb539bc9.mp3",
+      "audio_text": "「どうせ最後には合流するだろ。映画じゃレンと真由がどっちに入れたか分からなかったんだし、両方見られたほうが面白いじゃん。……俺、維持派にするよ。そっちのほうが、なんとなく落ち着きそうだし」",
+      "duration_ms": 15336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_021": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_021_69c1d2d6f700efbe.mp3",
+      "audio_text": "『じゃあ、私は再開派にする』",
+      "duration_ms": 3072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_022": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_022_5697816bfadda932.mp3",
+      "audio_text": "軽く笑い合って、私は短い鉛筆を握った。再開派の枠に丸をつけ、用紙を二つに折って投票箱へ落とす。",
+      "duration_ms": 11232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_023": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_023_1b4b26da842b4c11.mp3",
+      "audio_text": "投票所の奥には、左右に二つの扉が並んでいた。",
+      "duration_ms": 5136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_024": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_024_31a9549df707a602.mp3",
+      "audio_text": "『じゃあ、あとでね』",
+      "duration_ms": 2208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_025": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_025_d622efec770d83e9.mp3",
+      "audio_text": "「おう。そっちで何が起きたか、あとで教えろよ」",
+      "duration_ms": 4824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_026": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_026_1b16e342e00d3a67.mp3",
+      "audio_text": "航が左側の扉のセンサーにリストバンドをかざし、軽く手を上げて先に入っていった。",
+      "duration_ms": 7392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch01:sec_027": {
+      "audio_file": "ep04_beyond_the_route_ch01_sec_027_78a11e01714bc141.mp3",
+      "audio_text": "私は一拍おいてから、右側の扉の前に立ち、手首をかざした。電子音が鳴り、重い扉が静かに内側へ開いた。",
+      "duration_ms": 11472,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_000": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_000_8bfa6cc330f44a29.mp3",
+      "audio_text": "第2章、用意された想定外",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_001": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_001_7bde3a7237c1c568.mp3",
+      "audio_text": "右側の扉を抜けると、さっきまでの駅前よりも、街の空気が張り詰めていた。",
+      "duration_ms": 7200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_002": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_002_36f0580b4cadc55d.mp3",
+      "audio_text": "街角の電光掲示板に「開票速報」の文字が点滅している。その前に集まった数人のキャストが、腕を組んだり、不安そうに顔を寄せ合ったりしていた。",
+      "duration_ms": 13752,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_003": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_003_00d4f34c7fe5dc5c.mp3",
+      "audio_text": "『止めていた時計を動かすのは、やっぱり怖いわよね』",
+      "duration_ms": 4632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_004": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_004_fe923f5f1ff8bca0.mp3",
+      "audio_text": "すぐ横を通り過ぎた女性キャストが、隣の相手にそう呟いた。まるで、今さっき私が投じた一票を受けて、この街の空気が傾いたかのようだった。",
+      "duration_ms": 13392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_005": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_005_209e807af009efcb.mp3",
+      "audio_text": "角を曲がると、路地の壁際に置かれたベンチで、大学生風の男性キャストが缶コーヒーを両手で握りしめてうつむいている。目が合うと、彼は苦笑して「あんたも、続きを見たい派か」と声をかけてきた。",
+      "duration_ms": 17448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_006": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_006_8835ed6efcb1b5d1.mp3",
+      "audio_text": "『……まあ、どちらかといえば』",
+      "duration_ms": 2592,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_007": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_007_4525d63a777bd770.mp3",
+      "audio_text": "「そうか。俺はまだ、決めきれてないんだよな」",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_008": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_008_91391faba207858c.mp3",
+      "audio_text": "自分の選択ひとつで、目の前の街の表情や、すれ違う人の言葉が変わっていく。それだけで、ただ映画を観ていたときにはなかった確かな手応えがあった。私が選んだから、この街はいまこの姿をしている。",
+      "duration_ms": 18144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_009": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_009_d479a9f6d054c331.mp3",
+      "audio_text": "路地を奥へ進みかけたとき、通りの向こうの建物の二階にある横長の暗い窓に、人影が動いたような気がした。見上げてみたが、ドームの曇り空がぼんやりと映っているだけだった。",
+      "duration_ms": 15264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_010": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_010_6c3d31cdcee79788.mp3",
+      "audio_text": "気を取り直して次の角を曲がったところで、足が止まった。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_011": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_011_bb24f6d8767e4f5a.mp3",
+      "audio_text": "古びたトタン壁を模したセットのすぐ向こう側から、くぐもった穏やかな笑い声と、少し明るい音楽が微かに聞こえてきたのだ。",
+      "duration_ms": 10392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_012": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_012_5f9a3e351ae5ed2f.mp3",
+      "audio_text": "左側の扉――航が選んだ「維持派」のルートだった。",
+      "duration_ms": 5064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_013": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_013_a327ccc935b320f0.mp3",
+      "audio_text": "ほんの数十センチの壁を隔てた向こう側で、別の街が同時に動いている。",
+      "duration_ms": 6720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_014": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_014_8f2de038941ac39d.mp3",
+      "audio_text": "……なんだ。向こうも普通に続いてるんだ。",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_015": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_015_af66aecdf7e3097f.mp3",
+      "audio_text": "当たり前のことだった。私がこちらを選んだからといって、航の歩いている街が消えてしまうわけがない。それでも、さっきまで自分の一票で街の空気が変わったように感じていたことが、少しおかしくなった。",
+      "duration_ms": 17208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_016": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_016_7e87d4415bddda68.mp3",
+      "audio_text": "路地を抜けると、前の来場者が通ったあとに一人ずつ案内される、灰色の小部屋に出た。",
+      "duration_ms": 7728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_017": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_017_808500f71e92abbc.mp3",
+      "audio_text": "奥の壁に、また二つの扉が並んでいる。部屋の中央には白い台座があり、画面に二つのボタンと、三十秒のカウントダウンが浮かび上がっていた。",
+      "duration_ms": 13128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_018": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_018_e5c1f45bfe01b4c5.mp3",
+      "audio_text": "次の行動を選択してください\n[ 広場へ戻る ]　[ 裏通りへ進む ]\n残り時間：00:28",
+      "duration_ms": 7488,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_019": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_019_1c7ad50b09f61f42.mp3",
+      "audio_text": "私は台座の前で立ち止まった。",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_020": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_020_74d0de3bf183e816.mp3",
+      "audio_text": "ここも二択だ。どちらかを押せば、用意された次の部屋が開く。",
+      "duration_ms": 6552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_021": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_021_d094e4c00c16ce58.mp3",
+      "audio_text": "ふと、試してみたくなった。どちらも選ばなかったら、どうなるんだろう。",
+      "duration_ms": 6840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_022": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_022_242da90a251577ec.mp3",
+      "audio_text": "半分は遊び心で、私は両手をコートのポケットに入れたまま、画面を見つめ続けた。残り二十秒。十秒。",
+      "duration_ms": 11496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_023": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_023_092818f22ee19e90.mp3",
+      "audio_text": "五、四、三、二、一。",
+      "duration_ms": 3672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_024": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_024_b36c36e3ebad8b61.mp3",
+      "audio_text": "カウントがゼロになった。",
+      "duration_ms": 2544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_025": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_025_d4359356396dacaf.mp3",
+      "audio_text": "エラー音が鳴るか、頭上のスピーカーから「どちらかをお選びください」と案内が流れると思っていた。",
+      "duration_ms": 8208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_026": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_026_dc6254cfd2f93c56.mp3",
+      "audio_text": "けれど、鳴ったのは警告音ではなかった。",
+      "duration_ms": 4008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_027": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_027_24bb5af5d29eef69.mp3",
+      "audio_text": "天井の照明が青白く落ちた。二つの扉の表示が消え、代わりに右手の壁に溶け込んでいた、取っ手のない目立たない灰色の扉が、音もなく内側へ開いた。",
+      "duration_ms": 14184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_028": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_028_68ea77ce42649524.mp3",
+      "audio_text": "その向こうに、黒いジャケット姿の女性案内係が立っていた。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_029": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_029_b4184898b6fd55bb.mp3",
+      "audio_text": "『選択を保留されたのですね』",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_030": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_030_0335af70a900d725.mp3",
+      "audio_text": "驚いて息をのむ私に、彼女はまるで最初からそれを待っていたかのように、穏やかに一礼した。",
+      "duration_ms": 8448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_031": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_031_066b8345582849b8.mp3",
+      "audio_text": "『では、こちらへどうぞ』",
+      "duration_ms": 2472,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_032": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_032_51fbfafd0c74254d.mp3",
+      "audio_text": "その丁寧な微笑みを見た瞬間、背筋がすっと冷えた。",
+      "duration_ms": 5184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch02:sec_033": {
+      "audio_file": "ep04_beyond_the_route_ch02_sec_033_d3742cca40dc8dc3.mp3",
+      "audio_text": "用意された二択に逆らって、順路の外へ出たつもりだった。けれど、その反発すら、最初から用意されていた「第三の順路」に過ぎなかったのだ。",
+      "duration_ms": 13176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_000": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_000_a053c56ff47efa84.mp3",
+      "audio_text": "第3章、見下ろす回廊",
+      "duration_ms": 3336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_001": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_001_541c837dde983f2b.mp3",
+      "audio_text": "案内係に促されて薄暗い階段を上りきると、視界が一気に開けた。",
+      "duration_ms": 6840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_002": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_002_2b89fc1c88c7f91e.mp3",
+      "audio_text": "そこは、暗い聖堂のような高い天井を持つ、ガラス張りの長い回廊だった。",
+      "duration_ms": 6984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_003": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_003_93fe6585a6b52678.mp3",
+      "audio_text": "足元の床には淡い青白い線が走り、頭上には無数の小さな光がゆっくりと明滅している。映画の中で、超知能、観察者ゼロと観察者ワンが泡世界を観測していた「第零世界」を模した空間だった。",
+      "duration_ms": 18840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_004": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_004_e84f37611415af70.mp3",
+      "audio_text": "「あれ、もう着いてたのか」",
+      "duration_ms": 2616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_005": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_005_34d9f2ace77b99f7.mp3",
+      "audio_text": "声のしたほうを振り向くと、回廊の反対側にある階段から、見慣れたコート姿の航が歩いてくるところだった。",
+      "duration_ms": 9000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_006": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_006_59cba298f7b45c38.mp3",
+      "audio_text": "『航……そっちからも、ここに出るの？』",
+      "duration_ms": 3312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_007": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_007_fbc9c055a5505078.mp3",
+      "audio_text": "「ああ。なんか最後は同じ場所に合流するようになってるみたいだな」",
+      "duration_ms": 5808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_008": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_008_738e414f22fa59e3.mp3",
+      "audio_text": "航は苦笑しながら、私の隣に並んだ。",
+      "duration_ms": 4176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_009": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_009_2edc412c6bae5ef6.mp3",
+      "audio_text": "「維持派のほう、すごく穏やかだったよ。カフェの匂いまでしてさ、みんなニコニコしてた。でも、なんだかずっと安心させられてるみたいで、最後ちょっと物足りなくなっちゃって。案内の人に言われるまま上がってきたんだ」",
+      "duration_ms": 16584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_010": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_010_5e303e1a109f34b1.mp3",
+      "audio_text": "航はそこで何かを思い出したように笑った。",
+      "duration_ms": 4080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_011": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_011_5e43a088beb19838.mp3",
+      "audio_text": "「そういえばさ、途中にベンチがあっただろ？」",
+      "duration_ms": 3600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_012": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_012_119dd285e529e04d.mp3",
+      "audio_text": "『うん。缶コーヒーを持った男の人がいたところ？』",
+      "duration_ms": 4968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_013": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_013_71087cd135ff628e.mp3",
+      "audio_text": "「そうそう。あいつ、面白かったよな。もう十五年くらい、このままでもいいんじゃないかって、笑いながら言ってた」",
+      "duration_ms": 9912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_014": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_014_79ce96d0f18d51d7.mp3",
+      "audio_text": "私は、少しだけ返事に困った。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_015": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_015_0be286934fffd9de.mp3",
+      "audio_text": "私が会った彼は、缶コーヒーを両手で握りしめたまま、まだ決めきれないと言っていた。",
+      "duration_ms": 7392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_016": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_016_0c5c014245ea6a68.mp3",
+      "audio_text": "同じ場所に辿り着いているのに、航の声はいつものように軽かった。一方の私は、喉の奥に小さな棘が刺さったような息苦しさが消えていない。穏やかな街を歩いてきた航と、再開派を選び、さらに枠を外れようとして回収された私とでは、同じゴールに立っていても、見えている景色の温度がまるで違っていた。",
+      "duration_ms": 26952,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_017": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_017_992cda9b3ee69fd4.mp3",
+      "audio_text": "「すごいな、これ。下、見えるぞ」",
+      "duration_ms": 4008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_018": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_018_70693917d1584c38.mp3",
+      "audio_text": "航がガラスの手すりに両手をつき、下を覗き込んだ。",
+      "duration_ms": 4872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_019": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_019_08f8af362f7fc7a1.mp3",
+      "audio_text": "つられて私も、暗いガラスの向こうを見下ろした。",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_020": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_020_4f424d6f6c7bfc7b.mp3",
+      "audio_text": "その瞬間、息が止まった。",
+      "duration_ms": 3144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_021": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_021_51a66ff083c28332.mp3",
+      "audio_text": "天井を取り払ったセットの上を回廊が横切っていて、眼下には十月の曇り空を模したドームの下――さっきまで私が歩いていた「投票日の朝の街」が一望できた。",
+      "duration_ms": 13488,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_022": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_022_fc75164c31593635.mp3",
+      "audio_text": "木製の掲示板の前で立ち止まる人々。小学校の体育館の出口。路地裏のベンチで缶コーヒーを握っているキャストの姿まで、手のひらに収まりそうなほどくっきりと見渡せる。",
+      "duration_ms": 15768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_023": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_023_8c413bea47441a13.mp3",
+      "audio_text": "回廊の手すりの脇には、ゼロとワンの観測端末を模した半透明のパネルが並んでいた。画面には、眼下の街の開票表示や照明の切り替わりが、数字の羅列として次々と流れている。",
+      "duration_ms": 16224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_024": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_024_76585517bd8c0d5e.mp3",
+      "audio_text": "さっきまで私は、レンや真由と同じ目線で、あの街の住人として投票用紙に丸をつけていたはずだった。",
+      "duration_ms": 8976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_025": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_025_490fe4901cdc243d.mp3",
+      "audio_text": "それなのに、気づいたときには、観察者ゼロやワンの立場に回されて、あの街を見下ろしている。",
+      "duration_ms": 8256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_026": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_026_74f7251b1354bbb6.mp3",
+      "audio_text": "――あの窓だ。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_027": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_027_d738847ae2a4f883.mp3",
+      "audio_text": "さっき、再開派の路地裏から私が見上げた、建物の二階の横長の暗い窓。あの内側に、今、私は立っている。",
+      "duration_ms": 11376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_028": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_028_50b70b34977f787d.mp3",
+      "audio_text": "「なあ、あれ……さっきの俺たちみたいだな」",
+      "duration_ms": 3456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_029": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_029_82cf203bab44b624.mp3",
+      "audio_text": "航がガラス越しに下を指差した。",
+      "duration_ms": 3384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_030": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_030_2cf1a17649000949.mp3",
+      "audio_text": "見下ろすと、体育館の出口の前で、私と同年代くらいの男女の二人組が笑い合いながら、左右の扉へ分かれて入っていくところだった。",
+      "duration_ms": 11376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_031": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_031_0a4252407b8a175a.mp3",
+      "audio_text": "彼らもきっと、自分で選んだと思いながら、そのうちこの階段を上ってくる。そして今、私が立っているこの場所から、次の誰かを見下ろすことになる。",
+      "duration_ms": 13128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_032": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_032_1d26c5e08b22daf0.mp3",
+      "audio_text": "私は頷いた。",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_033": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_033_00613339c159d1b0.mp3",
+      "audio_text": "それから、なぜだか、天井を見上げた。",
+      "duration_ms": 4128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch03:sec_034": {
+      "audio_file": "ep04_beyond_the_route_ch03_sec_034_5e66467f89c6f0c7.mp3",
+      "audio_text": "暗い天井には、無数の小さな光がゆっくりと明滅していた。",
+      "duration_ms": 6048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_000": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_000_57665487d720e79a.mp3",
+      "audio_text": "第4章、出口の先の、最後の選択",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_001": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_001_b2fff3e49cea4ac1.mp3",
+      "audio_text": "回廊を降り、売店を抜けて出口ゲートをくぐると、現実の夕暮れの冷たい風が頬に当たった。",
+      "duration_ms": 8400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_002": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_002_88141c6a2e1fa67e.mp3",
+      "audio_text": "ドームの外の空は、作り物の曇り空よりもずっと深い群青色に沈みかけていた。",
+      "duration_ms": 7368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_003": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_003_a6cfd67210d58625.mp3",
+      "audio_text": "手首のリストバンドを外して回収箱へ落とすと、出口に立っていたスタッフが「本日の観測記録です」と小さな厚紙のカードを手渡してくれた。",
+      "duration_ms": 11832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_004": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_004_dda7c85f8c9c8495.mp3",
+      "audio_text": "名刺ほどの大きさの白いカードには、私がパーク内で辿った履歴が、淡い灰色の文字で印字されている。",
+      "duration_ms": 9024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_005": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_005_9dff7283a3c02bc1.mp3",
+      "audio_text": "観測記録\n選択1：再開派\n選択2：保留\n到達地点：第零回廊",
+      "duration_ms": 7992,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_006": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_006_55ed139ac34b69c6.mp3",
+      "audio_text": "「へえ、お前、二回目で保留にしたのか。そんなルートもあったんだな」",
+      "duration_ms": 6336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_007": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_007_18505b4edad5836e.mp3",
+      "audio_text": "隣からカードを覗き込んだ航が、少し感心したように笑った。航のカードには「維持派」と「広場へ戻る」の文字が並んでいる。",
+      "duration_ms": 11568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_008": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_008_a71624188daea92b.mp3",
+      "audio_text": "「結局、どっちを選んでも最後は上に着くようになってたんだな。でも、よく出来てたよな」",
+      "duration_ms": 7512,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_009": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_009_34bc7e5db10d8a94.mp3",
+      "audio_text": "『……うん。ほんとに、よく出来てた』",
+      "duration_ms": 3696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_010": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_010_260764d868d2754e.mp3",
+      "audio_text": "パークの敷地を出て、最寄り駅へ向かう緩やかな坂道を二人で歩く。",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_011": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_011_f15a985989496a86.mp3",
+      "audio_text": "街灯がぽつぽつと点り始めていた。すれ違う会社員も、コンビニの明るいガラス戸も、駅前の交差点で赤に変わった信号も、紛れもなくいつもの現実だ。",
+      "duration_ms": 13560,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_012": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_012_561274777f9e1bd5.mp3",
+      "audio_text": "それなのに、改札の右と左、ホームの上りと下り、信号待ちの列に並ぶ人々の立ち位置まで、さっきまで歩いていた順路の続きのように見えて仕方なかった。",
+      "duration_ms": 13176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_013": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_013_1ccba8e14b7680f7.mp3",
+      "audio_text": "駅のすぐ手前の横断歩道で信号が赤になり、私たちは足を止めた。",
+      "duration_ms": 6528,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_014": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_014_c4f041173f0b83dd.mp3",
+      "audio_text": "手の中に握ったままだった観測記録カードを、私は何気なく裏返した。",
+      "duration_ms": 6480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_015": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_015_173ecd8f071d60cf.mp3",
+      "audio_text": "裏面のいちばん下に、表の履歴よりもさらに小さな文字で、空白の行がひとつだけ印刷されていた。",
+      "duration_ms": 8712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_016": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_016_73daf0ec5895d181.mp3",
+      "audio_text": "最終選択：\n（※ゲートより先の順路は、記録されません）",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_017": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_017_e8ae203190b43edb.mp3",
+      "audio_text": "洒落たお土産の演出に過ぎない。",
+      "duration_ms": 3336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_018": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_018_e82c2d0f2eab16c4.mp3",
+      "audio_text": "頭では分かっているのに、カードを持つ指先が冷たくなった。",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_019": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_019_f8e4e1a12398b00a.mp3",
+      "audio_text": "航がこちらを振り返って、軽く肩をすくめた。",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_020": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_020_26b0301d535ea955.mp3",
+      "audio_text": "「このあと、駅前のカフェで少し話してくか？　それとも、今日はこのまま帰る？」",
+      "duration_ms": 7032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_021": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_021_0099cc82125cdd42.mp3",
+      "audio_text": "私は思わず、航の顔を見た。",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_022": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_022_85e98433810e52d6.mp3",
+      "audio_text": "「……何？」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_023": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_023_574ccc3331ab9086.mp3",
+      "audio_text": "『ううん。なんでもない』",
+      "duration_ms": 3264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_024": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_024_6232ed3b5dff33b2.mp3",
+      "audio_text": "歩行者用の信号が青に変わり、電子音が夕暮れの交差点に響いた。",
+      "duration_ms": 6480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_025": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_025_692c9f85e12dc6f6.mp3",
+      "audio_text": "私は観測記録カードをコートのポケットにしまった。",
+      "duration_ms": 4776,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_026": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_026_28559e720f46c96b.mp3",
+      "audio_text": "『寄っていこうか。さっき、そっちの街で何があったか、ちゃんと聞きたいから』",
+      "duration_ms": 6888,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_027": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_027_77c10c6f759ba5b9.mp3",
+      "audio_text": "「おっ、いいな。じゃあ、あそこの角の店にしよう」",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_028": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_028_90ba1979723bf941.mp3",
+      "audio_text": "航が笑って、少し先を歩き出した。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep04_beyond_the_route_ch04:sec_029": {
+      "audio_file": "ep04_beyond_the_route_ch04_sec_029_3e23c083cf2fd77d.mp3",
+      "audio_text": "夕暮れの雑踏の向こうで、駅前のカフェの温かい明かりが小さく揺れていた。",
+      "duration_ms": 6936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
     }
   }
 }

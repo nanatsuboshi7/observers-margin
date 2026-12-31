@@ -145,6 +145,46 @@
       "audio_version": "f76f8ce26c"
     },
     {
+      "id": "ep04_beyond_the_route_ch01",
+      "title": "順路の向こう側 - 第1章 二つの扉のまえで",
+      "audio_file": "data/ep04_beyond_the_route_ch01.mp3",
+      "data_file": "data/ep04_beyond_the_route_ch01.json",
+      "duration_ms": 292728,
+      "illustration": "data/images/ep04_beyond_the_route.jpg",
+      "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch01.js",
+      "audio_version": "520470acf0"
+    },
+    {
+      "id": "ep04_beyond_the_route_ch02",
+      "title": "順路の向こう側 - 第2章 用意された想定外",
+      "audio_file": "data/ep04_beyond_the_route_ch02.mp3",
+      "data_file": "data/ep04_beyond_the_route_ch02.json",
+      "duration_ms": 287004,
+      "illustration": "data/images/ep04_beyond_the_route.jpg",
+      "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch02.js",
+      "audio_version": "872ddf0b51"
+    },
+    {
+      "id": "ep04_beyond_the_route_ch03",
+      "title": "順路の向こう側 - 第3章 見下ろす回廊",
+      "audio_file": "data/ep04_beyond_the_route_ch03.mp3",
+      "data_file": "data/ep04_beyond_the_route_ch03.json",
+      "duration_ms": 284784,
+      "illustration": "data/images/ep04_beyond_the_route.jpg",
+      "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch03.js",
+      "audio_version": "6b04d773a5"
+    },
+    {
+      "id": "ep04_beyond_the_route_ch04",
+      "title": "順路の向こう側 - 第4章 出口の先の、最後の選択",
+      "audio_file": "data/ep04_beyond_the_route_ch04.mp3",
+      "data_file": "data/ep04_beyond_the_route_ch04.json",
+      "duration_ms": 209916,
+      "illustration": "data/images/ep04_beyond_the_route.jpg",
+      "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch04.js",
+      "audio_version": "9c470c70c0"
+    },
+    {
       "id": "ep05_save_point_ch01",
       "title": "セーブポイント - 第1章 泡世界の約束",
       "audio_file": "data/ep05_save_point_ch01.mp3",
