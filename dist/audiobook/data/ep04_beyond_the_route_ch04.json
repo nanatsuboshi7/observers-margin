@@ -4,8 +4,8 @@
   "illustration": "data/images/ep04_beyond_the_route.jpg",
   "audio_file": "data/ep04_beyond_the_route_ch04.mp3",
   "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch04.js",
-  "audio_version": "9c470c70c0",
-  "duration_ms": 209916,
+  "audio_version": "68618f43be",
+  "duration_ms": 210180,
   "sections": [
     {
       "id": "sec_000",
@@ -53,199 +53,199 @@
       "type": "pre",
       "text": "観測記録\n選択1：再開派\n選択2：保留\n到達地点：第零回廊",
       "start_ms": 42852,
-      "end_ms": 50844
+      "end_ms": 50868
     },
     {
       "id": "sec_006",
       "index": 6,
       "type": "p",
       "text": "「へえ、お前、二回目で保留にしたのか。そんなルートもあったんだな」",
-      "start_ms": 51144,
-      "end_ms": 57480
+      "start_ms": 51168,
+      "end_ms": 57504
     },
     {
       "id": "sec_007",
       "index": 7,
       "type": "p",
       "text": "隣からカードを覗き込んだ航が、少し感心したように笑った。航のカードには「維持派」と「広場へ戻る」の文字が並んでいる。",
-      "start_ms": 57780,
-      "end_ms": 69348
+      "start_ms": 57804,
+      "end_ms": 69372
     },
     {
       "id": "sec_008",
       "index": 8,
       "type": "p",
       "text": "「結局、どっちを選んでも最後は上に着くようになってたんだな。でも、よく出来てたよな」",
-      "start_ms": 69648,
-      "end_ms": 77160
+      "start_ms": 69672,
+      "end_ms": 77184
     },
     {
       "id": "sec_009",
       "index": 9,
       "type": "p",
       "text": "『……うん。ほんとに、よく出来てた』",
-      "start_ms": 77460,
-      "end_ms": 81156
+      "start_ms": 77484,
+      "end_ms": 81180
     },
     {
       "id": "sec_010",
       "index": 10,
       "type": "p",
       "text": "パークの敷地を出て、最寄り駅へ向かう緩やかな坂道を二人で歩く。",
-      "start_ms": 81456,
-      "end_ms": 87696
+      "start_ms": 81480,
+      "end_ms": 87720
     },
     {
       "id": "sec_011",
       "index": 11,
       "type": "p",
       "text": "街灯がぽつぽつと点り始めていた。すれ違う会社員も、コンビニの明るいガラス戸も、駅前の交差点で赤に変わった信号も、紛れもなくいつもの現実だ。",
-      "start_ms": 87996,
-      "end_ms": 101556
+      "start_ms": 88020,
+      "end_ms": 101676
     },
     {
       "id": "sec_012",
       "index": 12,
       "type": "p",
       "text": "それなのに、改札の右と左、ホームの上りと下り、信号待ちの列に並ぶ人々の立ち位置まで、さっきまで歩いていた順路の続きのように見えて仕方なかった。",
-      "start_ms": 101856,
-      "end_ms": 115032
+      "start_ms": 101976,
+      "end_ms": 115200
     },
     {
       "id": "sec_013",
       "index": 13,
       "type": "p",
       "text": "駅のすぐ手前の横断歩道で信号が赤になり、私たちは足を止めた。",
-      "start_ms": 115332,
-      "end_ms": 121860
+      "start_ms": 115500,
+      "end_ms": 122028
     },
     {
       "id": "sec_014",
       "index": 14,
       "type": "p",
       "text": "手の中に握ったままだった観測記録カードを、私は何気なく裏返した。",
-      "start_ms": 122160,
-      "end_ms": 128640
+      "start_ms": 122328,
+      "end_ms": 128808
     },
     {
       "id": "sec_015",
       "index": 15,
       "type": "p",
-      "text": "裏面のいちばん下に、表の履歴よりもさらに小さな文字で、空白の行がひとつだけ印刷されていた。",
-      "start_ms": 128940,
-      "end_ms": 137652
+      "text": "裏面のいちばん下に、表の履歴よりもさらに小さな文字で、未記入の欄がひとつだけ印刷されていた。",
+      "start_ms": 129108,
+      "end_ms": 137916
     },
     {
       "id": "sec_016",
       "index": 16,
       "type": "pre",
       "text": "最終選択：\n（※ゲートより先の順路は、記録されません）",
-      "start_ms": 137952,
-      "end_ms": 142680
+      "start_ms": 138216,
+      "end_ms": 142944
     },
     {
       "id": "sec_017",
       "index": 17,
       "type": "p",
       "text": "洒落たお土産の演出に過ぎない。",
-      "start_ms": 142980,
-      "end_ms": 146316
+      "start_ms": 143244,
+      "end_ms": 146580
     },
     {
       "id": "sec_018",
       "index": 18,
       "type": "p",
       "text": "頭では分かっているのに、カードを持つ指先が冷たくなった。",
-      "start_ms": 146616,
-      "end_ms": 152040
+      "start_ms": 146880,
+      "end_ms": 152304
     },
     {
       "id": "sec_019",
       "index": 19,
       "type": "p",
       "text": "航がこちらを振り返って、軽く肩をすくめた。",
-      "start_ms": 152340,
-      "end_ms": 156804
+      "start_ms": 152604,
+      "end_ms": 157068
     },
     {
       "id": "sec_020",
       "index": 20,
       "type": "p",
       "text": "「このあと、駅前のカフェで少し話してくか？　それとも、今日はこのまま帰る？」",
-      "start_ms": 157104,
-      "end_ms": 164136
+      "start_ms": 157368,
+      "end_ms": 164400
     },
     {
       "id": "sec_021",
       "index": 21,
       "type": "p",
       "text": "私は思わず、航の顔を見た。",
-      "start_ms": 164436,
-      "end_ms": 168084
+      "start_ms": 164700,
+      "end_ms": 168348
     },
     {
       "id": "sec_022",
       "index": 22,
       "type": "p",
       "text": "「……何？」",
-      "start_ms": 168384,
-      "end_ms": 170256
+      "start_ms": 168648,
+      "end_ms": 170520
     },
     {
       "id": "sec_023",
       "index": 23,
       "type": "p",
       "text": "『ううん。なんでもない』",
-      "start_ms": 170556,
-      "end_ms": 173820
+      "start_ms": 170820,
+      "end_ms": 174084
     },
     {
       "id": "sec_024",
       "index": 24,
       "type": "p",
       "text": "歩行者用の信号が青に変わり、電子音が夕暮れの交差点に響いた。",
-      "start_ms": 174120,
-      "end_ms": 180600
+      "start_ms": 174384,
+      "end_ms": 180864
     },
     {
       "id": "sec_025",
       "index": 25,
       "type": "p",
       "text": "私は観測記録カードをコートのポケットにしまった。",
-      "start_ms": 180900,
-      "end_ms": 185676
+      "start_ms": 181164,
+      "end_ms": 185940
     },
     {
       "id": "sec_026",
       "index": 26,
       "type": "p",
       "text": "『寄っていこうか。さっき、そっちの街で何があったか、ちゃんと聞きたいから』",
-      "start_ms": 185976,
-      "end_ms": 192864
+      "start_ms": 186240,
+      "end_ms": 193128
     },
     {
       "id": "sec_027",
       "index": 27,
       "type": "p",
       "text": "「おっ、いいな。じゃあ、あそこの角の店にしよう」",
-      "start_ms": 193164,
-      "end_ms": 198444
+      "start_ms": 193428,
+      "end_ms": 198708
     },
     {
       "id": "sec_028",
       "index": 28,
       "type": "p",
       "text": "航が笑って、少し先を歩き出した。",
-      "start_ms": 198744,
-      "end_ms": 202680
+      "start_ms": 199008,
+      "end_ms": 202944
     },
     {
       "id": "sec_029",
       "index": 29,
       "type": "p",
       "text": "夕暮れの雑踏の向こうで、駅前のカフェの温かい明かりが小さく揺れていた。",
-      "start_ms": 202980,
-      "end_ms": 209916
+      "start_ms": 203244,
+      "end_ms": 210180
     }
   ]
 }

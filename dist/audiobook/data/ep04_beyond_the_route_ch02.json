@@ -4,8 +4,8 @@
   "illustration": "data/images/ep04_beyond_the_route.jpg",
   "audio_file": "data/ep04_beyond_the_route_ch02.mp3",
   "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch02.js",
-  "audio_version": "872ddf0b51",
-  "duration_ms": 287004,
+  "audio_version": "b70bdebf38",
+  "duration_ms": 294036,
   "sections": [
     {
       "id": "sec_000",
@@ -213,71 +213,71 @@
       "type": "p",
       "text": "エラー音が鳴るか、頭上のスピーカーから「どちらかをお選びください」と案内が流れると思っていた。",
       "start_ms": 220044,
-      "end_ms": 228252
+      "end_ms": 228228
     },
     {
       "id": "sec_026",
       "index": 26,
       "type": "p",
       "text": "けれど、鳴ったのは警告音ではなかった。",
-      "start_ms": 228552,
-      "end_ms": 232560
+      "start_ms": 228528,
+      "end_ms": 232536
     },
     {
       "id": "sec_027",
       "index": 27,
       "type": "p",
       "text": "天井の照明が青白く落ちた。二つの扉の表示が消え、代わりに右手の壁に溶け込んでいた、取っ手のない目立たない灰色の扉が、音もなく内側へ開いた。",
-      "start_ms": 232860,
-      "end_ms": 247044
+      "start_ms": 232836,
+      "end_ms": 247020
     },
     {
       "id": "sec_028",
       "index": 28,
       "type": "p",
       "text": "その向こうに、黒いジャケット姿の女性案内係が立っていた。",
-      "start_ms": 247344,
-      "end_ms": 253200
+      "start_ms": 247320,
+      "end_ms": 253176
     },
     {
       "id": "sec_029",
       "index": 29,
       "type": "p",
       "text": "『選択を保留されたのですね』",
-      "start_ms": 253500,
-      "end_ms": 256524
+      "start_ms": 253476,
+      "end_ms": 256500
     },
     {
       "id": "sec_030",
       "index": 30,
       "type": "p",
       "text": "驚いて息をのむ私に、彼女はまるで最初からそれを待っていたかのように、穏やかに一礼した。",
-      "start_ms": 256824,
-      "end_ms": 265272
+      "start_ms": 256800,
+      "end_ms": 265248
     },
     {
       "id": "sec_031",
       "index": 31,
       "type": "p",
       "text": "『では、こちらへどうぞ』",
-      "start_ms": 265572,
-      "end_ms": 268044
+      "start_ms": 265548,
+      "end_ms": 268020
     },
     {
       "id": "sec_032",
       "index": 32,
       "type": "p",
-      "text": "その丁寧な微笑みを見た瞬間、背筋がすっと冷えた。",
-      "start_ms": 268344,
-      "end_ms": 273528
+      "text": "その丁寧すぎるほど迷いのない微笑みを見た瞬間、背筋がすっと冷えた。駅前の雑踏で航が口にした噂が、一瞬だけ頭をよぎる。",
+      "start_ms": 268320,
+      "end_ms": 280560
     },
     {
       "id": "sec_033",
       "index": 33,
       "type": "p",
       "text": "用意された二択に逆らって、順路の外へ出たつもりだった。けれど、その反発すら、最初から用意されていた「第三の順路」に過ぎなかったのだ。",
-      "start_ms": 273828,
-      "end_ms": 287004
+      "start_ms": 280860,
+      "end_ms": 294036
     }
   ]
 }
