@@ -305,6 +305,46 @@
       "audio_version": "15bb30dc7c"
     },
     {
+      "id": "ep08_no_such_scene_ch01",
+      "title": "そんな場面はなかった - 第1章 橋の左側の人",
+      "audio_file": "data/ep08_no_such_scene_ch01.mp3",
+      "data_file": "data/ep08_no_such_scene_ch01.json",
+      "duration_ms": 367452,
+      "illustration": "data/images/ep08_candidate_bridge.jpg",
+      "audio_js_file": "data/audio_js/ep08_no_such_scene_ch01.js",
+      "audio_version": "4c7b3f2c1a"
+    },
+    {
+      "id": "ep08_no_such_scene_ch02",
+      "title": "そんな場面はなかった - 第2章 傾けられない紙袋",
+      "audio_file": "data/ep08_no_such_scene_ch02.mp3",
+      "data_file": "data/ep08_no_such_scene_ch02.json",
+      "duration_ms": 234720,
+      "illustration": "data/images/ep08_candidate_bridge.jpg",
+      "audio_js_file": "data/audio_js/ep08_no_such_scene_ch02.js",
+      "audio_version": "1cd80d029c"
+    },
+    {
+      "id": "ep08_no_such_scene_ch03",
+      "title": "そんな場面はなかった - 第3章 間に合わなかった空",
+      "audio_file": "data/ep08_no_such_scene_ch03.mp3",
+      "data_file": "data/ep08_no_such_scene_ch03.json",
+      "duration_ms": 377448,
+      "illustration": "data/images/ep08_candidate_bridge.jpg",
+      "audio_js_file": "data/audio_js/ep08_no_such_scene_ch03.js",
+      "audio_version": "ae30e62846"
+    },
+    {
+      "id": "ep08_no_such_scene_ch04",
+      "title": "そんな場面はなかった - 第4章 最初の絵",
+      "audio_file": "data/ep08_no_such_scene_ch04.mp3",
+      "data_file": "data/ep08_no_such_scene_ch04.json",
+      "duration_ms": 318276,
+      "illustration": "data/images/ep08_candidate_bridge.jpg",
+      "audio_js_file": "data/audio_js/ep08_no_such_scene_ch04.js",
+      "audio_version": "a11f030220"
+    },
+    {
       "id": "99_epilogue",
       "title": "エピローグ 〜 余白の向こう側",
       "audio_file": "data/99_epilogue.mp3",
