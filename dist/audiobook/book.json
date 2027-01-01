@@ -265,14 +265,54 @@
       "audio_version": "0475665b41"
     },
     {
+      "id": "ep07_beyond_the_song_ch01",
+      "title": "曲の向こう側 - 第1章 帰りの電車の四分間",
+      "audio_file": "data/ep07_beyond_the_song_ch01.mp3",
+      "data_file": "data/ep07_beyond_the_song_ch01.json",
+      "duration_ms": 225144,
+      "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
+      "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch01.js",
+      "audio_version": "96b9389866"
+    },
+    {
+      "id": "ep07_beyond_the_song_ch02",
+      "title": "曲の向こう側 - 第2章 語られなかった二人",
+      "audio_file": "data/ep07_beyond_the_song_ch02.mp3",
+      "data_file": "data/ep07_beyond_the_song_ch02.json",
+      "duration_ms": 213696,
+      "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
+      "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch02.js",
+      "audio_version": "f9eaeec7db"
+    },
+    {
+      "id": "ep07_beyond_the_song_ch03",
+      "title": "曲の向こう側 - 第3章 玄関の二足",
+      "audio_file": "data/ep07_beyond_the_song_ch03.mp3",
+      "data_file": "data/ep07_beyond_the_song_ch03.json",
+      "duration_ms": 218316,
+      "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
+      "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch03.js",
+      "audio_version": "45848777bc"
+    },
+    {
+      "id": "ep07_beyond_the_song_ch04",
+      "title": "曲の向こう側 - 第4章 まだ開かないページ",
+      "audio_file": "data/ep07_beyond_the_song_ch04.mp3",
+      "data_file": "data/ep07_beyond_the_song_ch04.json",
+      "duration_ms": 124032,
+      "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
+      "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch04.js",
+      "audio_version": "15bb30dc7c"
+    },
+    {
       "id": "99_epilogue",
       "title": "エピローグ 〜 余白の向こう側",
       "audio_file": "data/99_epilogue.mp3",
       "data_file": "data/99_epilogue.json",
-      "duration_ms": 263112,
+      "duration_ms": 274248,
       "illustration": "data/images/epilogue.jpg",
       "audio_js_file": "data/audio_js/99_epilogue.js",
-      "audio_version": "bbc55ff940"
+      "audio_version": "2bd638e4f1"
     }
   ],
   "reader_config": {

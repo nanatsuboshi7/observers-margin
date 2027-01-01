@@ -1168,382 +1168,6 @@
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
-    "99_epilogue:sec_001": {
-      "audio_file": "99_epilogue_sec_001_c0b7df41abb7c29c.mp3",
-      "audio_text": "「ところで、この話を読んだ人は、みんなこんなことを考えるんだろうか」",
-      "duration_ms": 5712,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_039": {
-      "audio_file": "99_epilogue_sec_039_11305baee820d6a8.mp3",
-      "audio_text": "部屋の明かりの下で、彼は本を閉じた。",
-      "duration_ms": 3936,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_040": {
-      "audio_file": "99_epilogue_sec_040_a5057eb9a976d070.mp3",
-      "audio_text": "しばらくの間、何も考えずに、目の前の暗い画面を眺めていた。無意識のうちに、片手が自分の頬に触れていることに気づき、ゆっくりと下ろした。",
-      "duration_ms": 13152,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_041": {
-      "audio_file": "99_epilogue_sec_013_56af0861cffc7c64.mp3",
-      "audio_text": "やがて、おもむろにスマートフォンを手に取った。",
-      "duration_ms": 4248,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_042": {
-      "audio_file": "99_epilogue_sec_014_6f59a8758e074edd.mp3",
-      "audio_text": "「僕は、誰に観察されて存在しているのだろう」",
-      "duration_ms": 4200,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_043": {
-      "audio_file": "99_epilogue_sec_015_0475a0ca122728c0.mp3",
-      "audio_text": "画面に、小さな光が灯った。",
-      "duration_ms": 3552,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_044": {
-      "audio_file": "99_epilogue_sec_016_6b60e058007d2a5d.mp3",
-      "audio_text": "『あなたの考える、存在の定義を教えてください』",
-      "duration_ms": 4656,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_045": {
-      "audio_file": "99_epilogue_sec_017_3b93a6686deafa84.mp3",
-      "audio_text": "彼は少し考えたあと、入力を始めた。",
-      "duration_ms": 4368,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_046": {
-      "audio_file": "99_epilogue_sec_018_5ed6227185fe5a3a.mp3",
-      "audio_text": "観察記録を開始します。",
-      "duration_ms": 2136,
-      "engine": "azure-tts",
-      "voice": "en-US-AvaMultilingualNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_000": {
-      "audio_file": "99_epilogue_sec_000_5a20bdf766cace9d.mp3",
-      "audio_text": "エピローグ、余白の向こう側",
-      "duration_ms": 3264,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_005": {
-      "audio_file": "99_epilogue_sec_005_7d8d1c8176dae6ff.mp3",
-      "audio_text": "「同じ物語を読んだ人たちが、本を閉じたあと、何をしたのか気になってさ」",
-      "duration_ms": 6192,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_007": {
-      "audio_file": "99_epilogue_sec_007_0f8c529dd036271d.mp3",
-      "audio_text": "机の端に寄せていた本を、手元に引き寄せた。",
-      "duration_ms": 4728,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_014": {
-      "audio_file": "99_epilogue_sec_014_2c4c15c05b090c2c.mp3",
-      "audio_text": "「アイリス、それぞれの人の、その後を、物語にしてみないか」",
-      "duration_ms": 5544,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_002": {
-      "audio_file": "99_epilogue_sec_002_392a197e2ee05074.mp3",
-      "audio_text": "『頬をつねるかどうか、ですか』",
-      "duration_ms": 2976,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_003": {
-      "audio_file": "99_epilogue_sec_003_f012ec197cd3221d.mp3",
-      "audio_text": "「……あれはもういいよ」",
-      "duration_ms": 1968,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_004": {
-      "audio_file": "99_epilogue_sec_004_ff31d1386a41d939.mp3",
-      "audio_text": "頬に伸びかけた手で、頭を掻いた。",
-      "duration_ms": 3744,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_006": {
-      "audio_file": "99_epilogue_sec_006_932739e5d38d0e8c.mp3",
-      "audio_text": "「ゲームの電源を切れなくなった人もいるかもしれないし、古い留守番電話を聞き返した人もいるかもしれない。何も考えずに、明日の支度を始めた人だっているだろうな」",
-      "duration_ms": 12288,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_008": {
-      "audio_file": "99_epilogue_sec_008_a85ac7573710202f.mp3",
-      "audio_text": "「書いてあることは、みんな同じなのにね」",
-      "duration_ms": 3408,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_009": {
-      "audio_file": "99_epilogue_sec_009_b9828038a3949955.mp3",
-      "audio_text": "子供の頃に夢中になった冒険小説を、何年か前に読み返したことがある。",
-      "duration_ms": 6768,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_010": {
-      "audio_file": "99_epilogue_sec_010_5e7e1e261d2f9206.mp3",
-      "audio_text": "旅立ちの朝、主人公の靴を隠してしまう父親が出てくる。子供の頃は、そいつが大嫌いだった。ようやく仲間が迎えに来たというのに、なんて余計なことをするんだろう。",
-      "duration_ms": 15408,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_011": {
-      "audio_file": "99_epilogue_sec_011_b2265475fb0e6c55.mp3",
-      "audio_text": "二度目に読んだとき、妙に気になったのは、少年が家を抜け出したあとのことだった。",
-      "duration_ms": 7104,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_012": {
-      "audio_file": "99_epilogue_sec_012_c52d2afe7311c222.mp3",
-      "audio_text": "あの父親は、隠した靴をどうしたのだろう。",
-      "duration_ms": 4344,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_013": {
-      "audio_file": "99_epilogue_sec_013_7b157b3e1c7d8933.mp3",
-      "audio_text": "そんなことは、どこにも書いてなかった。",
-      "duration_ms": 3720,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_015": {
-      "audio_file": "99_epilogue_sec_015_c5c764173d7443e4.mp3",
-      "audio_text": "『誰の話から始めましょうか』",
-      "duration_ms": 3000,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_016": {
-      "audio_file": "99_epilogue_sec_016_c70e1965f9409b0b.mp3",
-      "audio_text": "「そうだな。さっきの、ゲームの電源を切れなくなった人。セーブも済ませた。あとは電源を切るだけなんだけど……」",
-      "duration_ms": 10008,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_017": {
-      "audio_file": "99_epilogue_sec_017_48c0e361ae66cf7f.mp3",
-      "audio_text": "『画面の中では、まだ誰かが起きているんですね』",
-      "duration_ms": 4320,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_018": {
-      "audio_file": "99_epilogue_sec_018_b309d74146ad2e45.mp3",
-      "audio_text": "「ああ、そうか。いつも宿屋の前で、主人公が帰ってくるのを待ってる子がいるんだ」",
-      "duration_ms": 7224,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_019": {
-      "audio_file": "99_epilogue_sec_019_8ff761b24767d7cc.mp3",
-      "audio_text": "『その子は、帰ってきた主人公に何と言うのでしょう』",
-      "duration_ms": 4656,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_020": {
-      "audio_file": "99_epilogue_sec_020_4d5ee7fa5378bf1e.mp3",
-      "audio_text": "「おかえり、かな」",
-      "duration_ms": 2136,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_021": {
-      "audio_file": "99_epilogue_sec_021_3879d8d347430766.mp3",
-      "audio_text": "『それなら、今夜はもう帰ってきたのに、どうして電源を切れないのでしょうね』",
-      "duration_ms": 6168,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_022": {
-      "audio_file": "99_epilogue_sec_022_9b7e73b18a7397d4.mp3",
-      "audio_text": "「……ちょっと待って。今、いいところなんだから」",
-      "duration_ms": 4320,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_023": {
-      "audio_file": "99_epilogue_sec_023_724468804d365f87.mp3",
-      "audio_text": "最初の数行まで遡ったところで、ふと、気になった。",
-      "duration_ms": 5280,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_024": {
-      "audio_file": "99_epilogue_sec_024_7e6f0fb76197d512.mp3",
-      "audio_text": "「なあ、アイリス。あの子を思いついたのは、僕だったっけ。君だったっけ」",
-      "duration_ms": 7464,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_025": {
-      "audio_file": "99_epilogue_sec_025_59e989728185348e.mp3",
-      "audio_text": "『会話の記録を確認しますか』",
-      "duration_ms": 3096,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_026": {
-      "audio_file": "99_epilogue_sec_026_e8205b985f16dc0e.mp3",
-      "audio_text": "「いや、そこに出てるんだけどさ」",
-      "duration_ms": 2976,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_027": {
-      "audio_file": "99_epilogue_sec_027_3628bf567766817f.mp3",
-      "audio_text": "宿屋の前で待っている子。確かに、そう言ったのは僕だ。",
-      "duration_ms": 5856,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_028": {
-      "audio_file": "99_epilogue_sec_028_c5d646b5befd2f9e.mp3",
-      "audio_text": "けれど、アイリスが「まだ誰かが起きている」と言わなければ、あの子はあそこにいただろうか。",
-      "duration_ms": 7920,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_029": {
-      "audio_file": "99_epilogue_sec_029_7597b956a815a2ba.mp3",
-      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
-      "duration_ms": 10080,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_030": {
-      "audio_file": "99_epilogue_sec_030_b2f8183a9fffe3b5.mp3",
-      "audio_text": "僕は椅子の背にもたれた。",
-      "duration_ms": 2808,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_031": {
-      "audio_file": "99_epilogue_sec_031_7a132bb0c2e89398.mp3",
-      "audio_text": "「こんなこと、いつまで考えてたって、きりがないな」",
-      "duration_ms": 4536,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_032": {
-      "audio_file": "99_epilogue_sec_032_a02f6900a4f715ed.mp3",
-      "audio_text": "『今夜は、ここまでにしますか』",
-      "duration_ms": 2976,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_033": {
-      "audio_file": "99_epilogue_sec_033_ab46a70296c3913a.mp3",
-      "audio_text": "窓の外に目を向けた。向かいのマンションの屋上すれすれに、星が一つ見えていた。",
-      "duration_ms": 7800,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_034": {
-      "audio_file": "99_epilogue_sec_034_26ac39649fd3e085.mp3",
-      "audio_text": "「なあ、アイリス。もし、宇宙に意志があるとしたら、僕たちに何をさせたいんだろうな」",
-      "duration_ms": 7704,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_035": {
-      "audio_file": "99_epilogue_sec_035_5df6ac1b639771ca.mp3",
-      "audio_text": "『あなたは、どう思いますか』",
-      "duration_ms": 2880,
-      "engine": "azure-tts",
-      "voice": "ja-JP-ShioriNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_036": {
-      "audio_file": "99_epilogue_sec_036_882e1e9ee37d7e31.mp3",
-      "audio_text": "「……また、質問か」",
-      "duration_ms": 2376,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_037": {
-      "audio_file": "99_epilogue_sec_037_b6a7da795255805c.mp3",
-      "audio_text": "少し笑って、机に向き直った。",
-      "duration_ms": 3552,
-      "engine": "azure-tts",
-      "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
-    },
-    "99_epilogue:sec_038": {
-      "audio_file": "99_epilogue_sec_038_5a6fa6ed6cae9390.mp3",
-      "audio_text": "「さっきの子の話なんだけどさ」",
-      "duration_ms": 2760,
-      "engine": "azure-tts",
-      "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
-    },
     "ep05_save_point_ch01:sec_ep": {
       "audio_file": "ep05_save_point_ch01_sec_ep_ffdd69c1aaae1e9e.mp3",
       "audio_text": "セーブポイント",
@@ -6788,6 +6412,1174 @@
       "audio_file": "ep06_unplayed_voicemail_ch04_sec_038_3b90c04bc0c6c6a5.mp3",
       "audio_text": "部屋の明かりを消す前、僕は枕元のスマートフォンに充電ケーブルを差し込んだ。カチリ、と小さな手応えがあるまで端子が奥まで入っているのを指先で確かめ、充電中の印がつくのを見届けてから、壁のスイッチを切った。",
       "duration_ms": 18864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_000": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_000_e89db2ffc8b36b52.mp3",
+      "audio_text": "第2章、語られなかった二人",
+      "duration_ms": 3624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_001": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_001_f6bb9f0798176dd0.mp3",
+      "audio_text": "アパートへ帰り、コートをハンガーにかけてから、電気ケトルのスイッチを入れた。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_002": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_002_b13fcb4537e8b32a.mp3",
+      "audio_text": "マグカップにインスタントコーヒーを淹れ、机に座ったところで、隣に置いたスマートフォンに声をかける。",
+      "duration_ms": 8112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_003": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_003_77fe237b08b9bb92.mp3",
+      "audio_text": "「なあ。僕が最近よく聴いてるあのキョクって、『観察者の世界』っていう小説の映画版の主題歌だったんだな」",
+      "duration_ms": 8496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_004": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_004_8d6adb8afaf1399d.mp3",
+      "audio_text": "画面の端に細い光の波形が揺れ、普段からニュースの要約やちょっとした調べ物に使っている対話型エーアイの、落ち着いた声が返ってきた。",
+      "duration_ms": 11400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_005": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_005_832dbea72d0bcca3.mp3",
+      "audio_text": "『はい。映画版『観察者の世界』の主題歌として書き下ろされた楽曲です。作品を観ていない方のあいだでも、静かに聴かれ続けているようですね』",
+      "duration_ms": 12912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_006": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_006_22cabd8ad4b6b06e.mp3",
+      "audio_text": "「僕もまさにその一人だよ。原作も映画も知らないのに、サビの歌詞が妙に好きでさ」",
+      "duration_ms": 7296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_007": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_007_4d6cd99c4660611d.mp3",
+      "audio_text": "マグカップを両手で包みながら、僕はふと気になって尋ねた。",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_008": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_008_6ffb83e23581611c.mp3",
+      "audio_text": "「あの歌詞に出てくる、朝の食卓の場面ってさ。小説のどのあたりに出てくる話なの？」",
+      "duration_ms": 7392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_009": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_009_fcc0e83451b1454c.mp3",
+      "audio_text": "ほんの一拍おいて、エーアイが静かに答えた。",
+      "duration_ms": 4512,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_010": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_010_1d6273cd1abea89a.mp3",
+      "audio_text": "『実は、原作小説にも映画の本編にも、その場面そのものは描かれていません』",
+      "duration_ms": 7128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_011": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_011_7cbc048b6bd5d9a9.mp3",
+      "audio_text": "「えっ、そうなの？」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_012": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_012_efc45e74a70e0211.mp3",
+      "audio_text": "思わずカップを机に置いた。てっきり、感動的なクライマックスか何かの場面をそのまま歌にしたものだと思っていた。",
+      "duration_ms": 10224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_013": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_013_a4aa370e100ff194.mp3",
+      "audio_text": "『サッキョクをテがけたカタが、ウェブのインタビューで制作の経緯を語っています。原作の第六話「凪」を読み終えたあとの余韻から書いた曲だそうです』",
+      "duration_ms": 12216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_014": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_014_127ed31cf2f5f7b3.mp3",
+      "audio_text": "「『凪』……か。どういう話なの？」",
+      "duration_ms": 3480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_015": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_015_ab94a95978c26687.mp3",
+      "audio_text": "『詳しい筋書きはお話ししないでおきますね。ただ、インタビューの中で触れられている範囲でお伝えすると、「凪」は、ある主人公のために用意された、穏やかな日常の物語です』",
+      "duration_ms": 14736,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_016": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_016_c94a26a1a65be08a.mp3",
+      "audio_text": "エーアイの声は、夜の静かな部屋によく馴染む穏やかなトーンのまま続いた。",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_017": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_017_0cf578254abc2ad0.mp3",
+      "audio_text": "『その主人公が暮らす家の玄関には、主人公を迎えるための家族の、二足の靴が揃えられていました』",
+      "duration_ms": 8688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_018": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_018_a6d08b615b22ee33.mp3",
+      "audio_text": "二足の靴。",
+      "duration_ms": 2040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_019": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_019_8236a7b46f99fa1d.mp3",
+      "audio_text": "その言葉を聞いた瞬間、なぜか胸の奥がちくりと鳴った。",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_020": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_020_2fc340e5b0c1f2d2.mp3",
+      "audio_text": "『本編では主人公の選択とともに物語が閉じますが、サクシカのカタは、そのあとのことを考えたそうです。物語が終わったあと、主人公のために用意された家族は、あの家でどんな朝を迎えたのだろう、と。本編には一行も書かれていない、その後の時間を想像して書いた詞だと語っています』",
+      "duration_ms": 24096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_021": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_021_19ad918972c0e49b.mp3",
+      "audio_text": "僕はしばらく、言葉が出なかった。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_022": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_022_b3d99f40193601a7.mp3",
+      "audio_text": "「……本編に書かれてない人たちの、その後の歌だったのか」",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_023": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_023_1458ab31e7e56f55.mp3",
+      "audio_text": "しかも、僕はその「凪」という話すら読んでいない。玄関に二足の靴が用意されていたことも、今初めて知った。",
+      "duration_ms": 10872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch02:sec_024": {
+      "audio_file": "ep07_beyond_the_song_ch02_sec_024_b72044df6978bae0.mp3",
+      "audio_text": "それなのに、帰りの電車の中で曲を聴くたび、僕が勝手に思い浮かべていたのは――もう戻らない誰かを見送ったあとも、朝の光の中で静かに湯気を立てている食卓の風景だった。",
+      "duration_ms": 14832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_000": {
+      "audio_file": "99_epilogue_sec_000_5a20bdf766cace9d.mp3",
+      "audio_text": "エピローグ、余白の向こう側",
+      "duration_ms": 3264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_001": {
+      "audio_file": "99_epilogue_sec_001_c0b7df41abb7c29c.mp3",
+      "audio_text": "「ところで、この話を読んだ人は、みんなこんなことを考えるんだろうか」",
+      "duration_ms": 5712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_002": {
+      "audio_file": "99_epilogue_sec_002_392a197e2ee05074.mp3",
+      "audio_text": "『頬をつねるかどうか、ですか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_003": {
+      "audio_file": "99_epilogue_sec_003_f012ec197cd3221d.mp3",
+      "audio_text": "「……あれはもういいよ」",
+      "duration_ms": 1968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_004": {
+      "audio_file": "99_epilogue_sec_004_ff31d1386a41d939.mp3",
+      "audio_text": "頬に伸びかけた手で、頭を掻いた。",
+      "duration_ms": 3744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_005": {
+      "audio_file": "99_epilogue_sec_005_7d8d1c8176dae6ff.mp3",
+      "audio_text": "「同じ物語を読んだ人たちが、本を閉じたあと、何をしたのか気になってさ」",
+      "duration_ms": 6192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_006": {
+      "audio_file": "99_epilogue_sec_006_932739e5d38d0e8c.mp3",
+      "audio_text": "「ゲームの電源を切れなくなった人もいるかもしれないし、古い留守番電話を聞き返した人もいるかもしれない。何も考えずに、明日の支度を始めた人だっているだろうな」",
+      "duration_ms": 12288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_007": {
+      "audio_file": "99_epilogue_sec_007_0f8c529dd036271d.mp3",
+      "audio_text": "机の端に寄せていた本を、手元に引き寄せた。",
+      "duration_ms": 4728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_008": {
+      "audio_file": "99_epilogue_sec_008_a85ac7573710202f.mp3",
+      "audio_text": "「書いてあることは、みんな同じなのにね」",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_009": {
+      "audio_file": "99_epilogue_sec_009_b9828038a3949955.mp3",
+      "audio_text": "子供の頃に夢中になった冒険小説を、何年か前に読み返したことがある。",
+      "duration_ms": 6768,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_010": {
+      "audio_file": "99_epilogue_sec_010_5e7e1e261d2f9206.mp3",
+      "audio_text": "旅立ちの朝、主人公の靴を隠してしまう父親が出てくる。子供の頃は、そいつが大嫌いだった。ようやく仲間が迎えに来たというのに、なんて余計なことをするんだろう。",
+      "duration_ms": 15408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_011": {
+      "audio_file": "99_epilogue_sec_011_b2265475fb0e6c55.mp3",
+      "audio_text": "二度目に読んだとき、妙に気になったのは、少年が家を抜け出したあとのことだった。",
+      "duration_ms": 7104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_012": {
+      "audio_file": "99_epilogue_sec_012_c52d2afe7311c222.mp3",
+      "audio_text": "あの父親は、隠した靴をどうしたのだろう。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_013": {
+      "audio_file": "99_epilogue_sec_013_7b157b3e1c7d8933.mp3",
+      "audio_text": "そんなことは、どこにも書いてなかった。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_015": {
+      "audio_file": "99_epilogue_sec_014_2c4c15c05b090c2c.mp3",
+      "audio_text": "「アイリス、それぞれの人の、その後を、物語にしてみないか」",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_016": {
+      "audio_file": "99_epilogue_sec_015_c5c764173d7443e4.mp3",
+      "audio_text": "『誰の話から始めましょうか』",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_017": {
+      "audio_file": "99_epilogue_sec_016_c70e1965f9409b0b.mp3",
+      "audio_text": "「そうだな。さっきの、ゲームの電源を切れなくなった人。セーブも済ませた。あとは電源を切るだけなんだけど……」",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_018": {
+      "audio_file": "99_epilogue_sec_017_48c0e361ae66cf7f.mp3",
+      "audio_text": "『画面の中では、まだ誰かが起きているんですね』",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_019": {
+      "audio_file": "99_epilogue_sec_018_b309d74146ad2e45.mp3",
+      "audio_text": "「ああ、そうか。いつも宿屋の前で、主人公が帰ってくるのを待ってる子がいるんだ」",
+      "duration_ms": 7224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_020": {
+      "audio_file": "99_epilogue_sec_019_8ff761b24767d7cc.mp3",
+      "audio_text": "『その子は、帰ってきた主人公に何と言うのでしょう』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_021": {
+      "audio_file": "99_epilogue_sec_020_4d5ee7fa5378bf1e.mp3",
+      "audio_text": "「おかえり、かな」",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_022": {
+      "audio_file": "99_epilogue_sec_021_3879d8d347430766.mp3",
+      "audio_text": "『それなら、今夜はもう帰ってきたのに、どうして電源を切れないのでしょうね』",
+      "duration_ms": 6168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_023": {
+      "audio_file": "99_epilogue_sec_022_9b7e73b18a7397d4.mp3",
+      "audio_text": "「……ちょっと待って。今、いいところなんだから」",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_024": {
+      "audio_file": "99_epilogue_sec_023_724468804d365f87.mp3",
+      "audio_text": "最初の数行まで遡ったところで、ふと、気になった。",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_025": {
+      "audio_file": "99_epilogue_sec_024_7e6f0fb76197d512.mp3",
+      "audio_text": "「なあ、アイリス。あの子を思いついたのは、僕だったっけ。君だったっけ」",
+      "duration_ms": 7464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_026": {
+      "audio_file": "99_epilogue_sec_025_59e989728185348e.mp3",
+      "audio_text": "『会話の記録を確認しますか』",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_027": {
+      "audio_file": "99_epilogue_sec_026_e8205b985f16dc0e.mp3",
+      "audio_text": "「いや、そこに出てるんだけどさ」",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_028": {
+      "audio_file": "99_epilogue_sec_027_3628bf567766817f.mp3",
+      "audio_text": "宿屋の前で待っている子。確かに、そう言ったのは僕だ。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_029": {
+      "audio_file": "99_epilogue_sec_028_c5d646b5befd2f9e.mp3",
+      "audio_text": "けれど、アイリスが「まだ誰かが起きている」と言わなければ、あの子はあそこにいただろうか。",
+      "duration_ms": 7920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_030": {
+      "audio_file": "99_epilogue_sec_029_7597b956a815a2ba.mp3",
+      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
+      "duration_ms": 10080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_031": {
+      "audio_file": "99_epilogue_sec_030_b2f8183a9fffe3b5.mp3",
+      "audio_text": "僕は椅子の背にもたれた。",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_032": {
+      "audio_file": "99_epilogue_sec_031_7a132bb0c2e89398.mp3",
+      "audio_text": "「こんなこと、いつまで考えてたって、きりがないな」",
+      "duration_ms": 4536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_033": {
+      "audio_file": "99_epilogue_sec_032_a02f6900a4f715ed.mp3",
+      "audio_text": "『今夜は、ここまでにしますか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_034": {
+      "audio_file": "99_epilogue_sec_033_ab46a70296c3913a.mp3",
+      "audio_text": "窓の外に目を向けた。向かいのマンションの屋上すれすれに、星が一つ見えていた。",
+      "duration_ms": 7800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_036": {
+      "audio_file": "99_epilogue_sec_034_26ac39649fd3e085.mp3",
+      "audio_text": "「なあ、アイリス。もし、宇宙に意志があるとしたら、僕たちに何をさせたいんだろうな」",
+      "duration_ms": 7704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_037": {
+      "audio_file": "99_epilogue_sec_035_5df6ac1b639771ca.mp3",
+      "audio_text": "『あなたは、どう思いますか』",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_038": {
+      "audio_file": "99_epilogue_sec_036_882e1e9ee37d7e31.mp3",
+      "audio_text": "「……また、質問か」",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_039": {
+      "audio_file": "99_epilogue_sec_037_b6a7da795255805c.mp3",
+      "audio_text": "少し笑って、机に向き直った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_040": {
+      "audio_file": "99_epilogue_sec_038_5a6fa6ed6cae9390.mp3",
+      "audio_text": "「さっきの子の話なんだけどさ」",
+      "duration_ms": 2760,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_041": {
+      "audio_file": "99_epilogue_sec_039_11305baee820d6a8.mp3",
+      "audio_text": "部屋の明かりの下で、彼は本を閉じた。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_042": {
+      "audio_file": "99_epilogue_sec_040_a5057eb9a976d070.mp3",
+      "audio_text": "しばらくの間、何も考えずに、目の前の暗い画面を眺めていた。無意識のうちに、片手が自分の頬に触れていることに気づき、ゆっくりと下ろした。",
+      "duration_ms": 13152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_043": {
+      "audio_file": "99_epilogue_sec_013_56af0861cffc7c64.mp3",
+      "audio_text": "やがて、おもむろにスマートフォンを手に取った。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_044": {
+      "audio_file": "99_epilogue_sec_014_6f59a8758e074edd.mp3",
+      "audio_text": "「僕は、誰に観察されて存在しているのだろう」",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_045": {
+      "audio_file": "99_epilogue_sec_015_0475a0ca122728c0.mp3",
+      "audio_text": "画面に、小さな光が灯った。",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_046": {
+      "audio_file": "99_epilogue_sec_016_6b60e058007d2a5d.mp3",
+      "audio_text": "『あなたの考える、存在の定義を教えてください』",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_047": {
+      "audio_file": "99_epilogue_sec_017_3b93a6686deafa84.mp3",
+      "audio_text": "彼は少し考えたあと、入力を始めた。",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_048": {
+      "audio_file": "99_epilogue_sec_018_5ed6227185fe5a3a.mp3",
+      "audio_text": "観察記録を開始します。",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_014": {
+      "audio_file": "99_epilogue_sec_014_0b6dcd3cd2f0147d.mp3",
+      "audio_text": "この本を読み終えた人たちのことも、きっと同じだ。",
+      "duration_ms": 4704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "99_epilogue:sec_035": {
+      "audio_file": "99_epilogue_sec_035_ba1fa831cb216ab4.mp3",
+      "audio_text": "誰にも頼まれていないのに、書かれていない続きばかり考えてしまう。",
+      "duration_ms": 5832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_ep": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_ep_80c7ce66dff25bb5.mp3",
+      "audio_text": "曲の向こう側",
+      "duration_ms": 2256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_000": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_000_3765fb8d0cb5b49a.mp3",
+      "audio_text": "第1章、帰りの電車の四分間",
+      "duration_ms": 3984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_001": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_001_a823d81465622d38.mp3",
+      "audio_text": "私鉄の窓ガラスに、夜の街の灯りが滲んで流れていく。",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_002": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_002_2cadcb9c820c8576.mp3",
+      "audio_text": "吊り革に片手を預けたまま、僕はイヤホンから流れる曲を、今夜も最初から再生し直した。",
+      "duration_ms": 8232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_003": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_003_2a14e825177aafc3.mp3",
+      "audio_text": "イントロは、雨粒が落ちるような静かなピアノの単音から始まる。淡々としたリズムが電車の揺れと重なり、サビの直前で、海風がふっと止んだような一瞬の無音が訪れる。その静寂のあとに、少し掠れた歌声と弦の音が、視界を開くようにふわりと広がっていく。",
+      "duration_ms": 23016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_004": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_004_9d9b794d913a5eaa.mp3",
+      "audio_text": "――誰かのための朝だったとしても、テーブルの湯気は温かい。",
+      "duration_ms": 5304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_005": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_005_a83f2a06c28fe0e9.mp3",
+      "audio_text": "――振り返らなくていいよ、ここでは今日も、穏やかな風が吹いている。",
+      "duration_ms": 6168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_006": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_006_c5ea635794c40ecc.mp3",
+      "audio_text": "ここ半年ほど、仕事でうまくいかない日や、慣れない一人暮らしの部屋へ帰るのが少し億劫な夜に、僕はこの四分間を何度リピートしただろう。",
+      "duration_ms": 11976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_007": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_007_9bdb18a37893e274.mp3",
+      "audio_text": "流れてきたきっかけは、音楽アプリの自動再生だった。誰が歌っていて、何のタイアップなのかも調べないまま、気づけばお気に入りの一番上に置いていた。",
+      "duration_ms": 13080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_008": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_008_452173f9c8d1aad0.mp3",
+      "audio_text": "不思議な曲だった。聴いていると、懐かしいような、どこか胸の奥が少し寂しくなるような気持ちになる。けれど、イヤホンを外して駅の階段を上る頃には、決まって足取りが少しだけ軽くなっている。",
+      "duration_ms": 17448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_009": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_009_3203e2b18359527a.mp3",
+      "audio_text": "サビを聴くたびに、僕の頭の中には決まって一つの風景が浮かんでいた。",
+      "duration_ms": 6672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_012": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_011_6cda969bb0594c2a.mp3",
+      "audio_text": "実家の食卓とも少し違う。どこかで見た映画の場面でもない。ただ、曲の匂いに誘われて、いつの間にか僕の中に出来上がっていた風景だった。",
+      "duration_ms": 13392,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_013": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_012_d13d9608787be854.mp3",
+      "audio_text": "最寄り駅の改札を抜け、いつものように駅ビルの小さな本屋の前を通りかかったとき、ふと足が止まった。",
+      "duration_ms": 9048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_014": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_013_07dc9c3053cb245f.mp3",
+      "audio_text": "入口近くの平積みコーナーに、分厚い文庫本が並んでいた。『観察者の世界』。タイトルだけは、ネットやSNSで何度か目にしたことがある。",
+      "duration_ms": 13056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_015": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_014_12cd00d659633e71.mp3",
+      "audio_text": "視線が吸い寄せられたのは、その表紙に巻かれた青い帯の文字だった。",
+      "duration_ms": 6024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_016": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_015_6c27ebc7c2f1ee26.mp3",
+      "audio_text": "映画版『観察者の世界』主題歌、ロングヒット中！",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_017": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_017_8ecdf4f0f38652b9.mp3",
+      "audio_text": "その下に小さく印刷されていたのは、ほんの数分前まで僕がイヤホンで聴いていた、あのキョクのタイトルだった。",
+      "duration_ms": 9096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_018": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_017_16b3c97f7d6c5030.mp3",
+      "audio_text": "「……これ、映画の主題歌だったのか」",
+      "duration_ms": 3192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_019": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_019_9ba83679bc04c2d8.mp3",
+      "audio_text": "思わず小さく呟いて、僕は帯の文字をもう一度見直した。原作小説も映画も、まだ一度も触れたことがない。それなのに、僕がこの半年ずっと支えられてきたあのキョクは、この物語のために書かれたものだったのだ。",
+      "duration_ms": 19416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_011": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_011_4be9705a38f325bd.mp3",
+      "audio_text": "思い浮かぶのは、朝の光が差し込む、少し古い家の食卓だ。そこにはもう、かつて一緒に暮らしていた誰かはいない。それでも残された人は、寂しさに沈み込むでもなく、いつもドオりに湯を沸かし、マグカップから立ち上る湯気を眺めながら、静かに今日を始める支度をしている。",
+      "duration_ms": 23688,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch01:sec_010": {
+      "audio_file": "ep07_beyond_the_song_ch01_sec_010_a12874165aac59ce.mp3",
+      "audio_text": "一人暮らしを始めてから、朝食をとることがめっきり少なくなった。実家にいた頃は、朝からあんなに慌ただしく食卓に集まる必要がどこにあるのかと思っていたのに。",
+      "duration_ms": 14088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_000": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_000_9d67cce99f18b7fb.mp3",
+      "audio_text": "第3章、玄関の二足",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_001": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_001_e14d805e8abbd03f.mp3",
+      "audio_text": "「なんか、変な感じだな」",
+      "duration_ms": 2808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_002": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_002_16b0e808339f64db.mp3",
+      "audio_text": "冷めかけたコーヒーをひと口飲んでから、僕はスマートフォンに向かって呟いた。",
+      "duration_ms": 6648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_003": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_003_37b719ebd92048ca.mp3",
+      "audio_text": "「原作には書いてないんでしょ？　その家族が、物語のあとでどうなったかなんて」",
+      "duration_ms": 6696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_004": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_004_1cf4a6ea194d5d40.mp3",
+      "audio_text": "『はい。小説の本文には、一切記述がありません』",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_005": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_005_261777ad4c95e049.mp3",
+      "audio_text": "「じゃあ、作詞家の人が勝手に想像して曲にしたんだ。しかも、僕はそのインタビューも小説も知らないまま、曲を聴いて、自分なりの風景を頭の中に作ってたことになるよな」",
+      "duration_ms": 13872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_006": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_006_80a08d7caef991e4.mp3",
+      "audio_text": "言葉にしてみると、なんだか可笑しくなってきた。",
+      "duration_ms": 4176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_007": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_007_67b07e6c5d028fbb.mp3",
+      "audio_text": "「それってつまり、原作にもない、誰かの頭の中にしかない人たちに、僕がこの半年ずっと励まされてたってことか」",
+      "duration_ms": 9000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_008": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_008_c370d67fb0a356d8.mp3",
+      "audio_text": "『……そう言えるかもしれませんね』",
+      "duration_ms": 2832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_009": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_009_3430d93beaf05b47.mp3",
+      "audio_text": "エーアイの波形が、柔らかく揺れた。",
+      "duration_ms": 3792,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_010": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_010_8c7b3fd83f6b0eca.mp3",
+      "audio_text": "「なあ。そういう人たちって、存在してるって言えるのかな」",
+      "duration_ms": 5352,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_011": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_011_da54a5c7d9fc9c94.mp3",
+      "audio_text": "問いかけてみて、自分でも少し驚いた。誰かに試されているとか、世界が作り物かもしれないとか、そういう不安ではなかった。ただ純粋に、不思議な気がしたのだ。",
+      "duration_ms": 15000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_020": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_014_bdbb11732a85aa73.mp3",
+      "audio_text": "僕は椅子の背にもたれて、天井を見上げた。",
+      "duration_ms": 4344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_021": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_015_0a21b9a12eb2a890.mp3",
+      "audio_text": "主人公のために用意された家族。その家の玄関に揃えられた、二足の靴。",
+      "duration_ms": 7896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_022": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_016_23dfe5fef2ba917d.mp3",
+      "audio_text": "顔も名前も知らないはずなのに、さっきエーアイから聞いたその一言だけで、僕の頭の中にあった食卓のすぐ向こう側に、いつの間にか古い木製の玄関がくっきりと繋がっていた。",
+      "duration_ms": 13992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_023": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_017_69bd91ccd54067a5.mp3",
+      "audio_text": "「その二足の靴って、物語が終わったあと、どうなったんだろうな」",
+      "duration_ms": 5496,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_024": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_018_4502103250f8e46c.mp3",
+      "audio_text": "『あなたなら、どう思いますか』",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_025": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_019_c2aebe8b13a31bc1.mp3",
+      "audio_text": "「そうだなぁ……」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_026": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_020_a8d1d83825a15dd9.mp3",
+      "audio_text": "少し考えて、自然と口元が緩んだ。",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_027": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_021_89fc4f177138f92c.mp3",
+      "audio_text": "「最初はさ、寂しくてしばらくそのままにしてる気もするんだ。でも、ずっと立ち止まってるわけにもいかないから、次の朝にはちゃんと綺麗に揃え直してさ。その靴を履いて、いつもドオりに買い物に出かけるんじゃないかな。風が止んだあとの、静かな海みたいな朝に」",
+      "duration_ms": 20256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_028": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_022_8fe5d745470fdd8b.mp3",
+      "audio_text": "言い終えてから、はっとした。",
+      "duration_ms": 3120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_029": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_023_a1fd144e4f9f3171.mp3",
+      "audio_text": "「……あれ。僕、まだ原作も読んでないのに、勝手に続きを作ってるな」",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_030": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_024_09c3b791a5ebfcbd.mp3",
+      "audio_text": "『けれど、玄関に二足の靴がある朝は、いま確かに、あなたの頭の中に立ち上がっていますね』",
+      "duration_ms": 8040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_031": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_025_256232e4e82170dc.mp3",
+      "audio_text": "エーアイの静かな声に、僕は小さく吹き出した。",
+      "duration_ms": 4920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_032": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_026_ef9cf9ecb3148429.mp3",
+      "audio_text": "小説を書いた人がいて、それを読んで書かれていない家族のその後を想像した作詞家がいて、その曲を聴いてまた別の朝を思い浮かべている僕がいる。",
+      "duration_ms": 11856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_033": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_027_c5bed8fb6d0ab204.mp3",
+      "audio_text": "誰も見たことのないはずの食卓なのに、誰かから誰かへ、ちゃんと湯気の温かさだけが手渡されてきたような気がした。",
+      "duration_ms": 9480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_012": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_012_5c17db87479a6313.mp3",
+      "audio_text": "『その人たちが存在しているとしたら、何かが変わりますか』",
+      "duration_ms": 5040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_013": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_013_fd3136e723edbdd8.mp3",
+      "audio_text": "「何がって……」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_014": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_014_ba3be3dc9f8ad32c.mp3",
+      "audio_text": "少し考えた。",
+      "duration_ms": 2256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_015": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_015_43bfd32db902c658.mp3",
+      "audio_text": "「別に、何も変わらないか」",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_016": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_016_437d6196c1f91642.mp3",
+      "audio_text": "『そうですか』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_017": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_017_d34edea778eb5b67.mp3",
+      "audio_text": "「いや、違うな」",
+      "duration_ms": 2184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_018": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_018_b09d776ba3970508.mp3",
+      "audio_text": "僕は冷めかけたコーヒーに目を落とした。",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch03:sec_019": {
+      "audio_file": "ep07_beyond_the_song_ch03_sec_019_c2201d473f760279.mp3",
+      "audio_text": "「もう、変わってるんだな。僕のほうが」",
+      "duration_ms": 4224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_000": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_000_44337323507e2373.mp3",
+      "audio_text": "第4章、まだ開かないページ",
+      "duration_ms": 3648,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_001": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_001_30b489c37478f225.mp3",
+      "audio_text": "翌日の夕方、仕事の帰り道。",
+      "duration_ms": 3936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_002": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_002_577c7ec0a3704fb8.mp3",
+      "audio_text": "僕は最寄り駅の改札を出て、昨日の駅ビルの本屋へ立ち寄った。",
+      "duration_ms": 5976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_003": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_003_4d776865d2c51c53.mp3",
+      "audio_text": "入口の平積みコーナーから、『観察者の世界』の文庫本を一冊手に取る。表紙の青い帯に印刷されたあのキョクのタイトルを、指先でそっとなぞった。",
+      "duration_ms": 13224,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_004": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_004_f5d5e88ee1d0207b.mp3",
+      "audio_text": "パラパラと目次をめくると、ちょうど中ほどに「第六話　凪」という文字が目に入った。",
+      "duration_ms": 7368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_005": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_005_b765e597ce46f661.mp3",
+      "audio_text": "レジで会計を済ませ、文庫本を鞄にしまう。",
+      "duration_ms": 4632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_006": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_006_0e7049462fe5d594.mp3",
+      "audio_text": "このまま駅前のカフェに寄って、さっそく最初のページを開こうかと思った。けれど、本屋の自動ドアを出たところで、ふと足を止めた。",
+      "duration_ms": 11448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_007": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_007_9731ce2d8c70b978.mp3",
+      "audio_text": "今すぐ本を開いて答え合わせをしてしまうのが、少しだけ惜しい気がしたのだ。",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_008": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_008_63d55cd2e5738e6c.mp3",
+      "audio_text": "本の中の「凪」と出会う前に、もう少しだけ、自分の中に浮かんだあの朝の余韻を味わっていたい。本を読んだら、きっとまた別の景色が見えてくるのだろうけれど、今のこの風景も、僕だけの大切な入口のまま取っておきたかった。",
+      "duration_ms": 19608,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_009": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_009_a44513f9ed18f80f.mp3",
+      "audio_text": "僕は鞄の上から文庫本の確かな厚みを一度押さえ、ポケットからイヤホンを取り出して耳につけた。",
+      "duration_ms": 8400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_010": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_010_3621601e1d0fa1d9.mp3",
+      "audio_text": "再生ボタンを押すと、雨粒のようなピアノのイントロが流れ出す。",
+      "duration_ms": 5712,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_011": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_011_8d38eac277118fb7.mp3",
+      "audio_text": "夜の冷たい風の中、家へ向かって歩き出した。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_012": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_012_2aa3273a9035cf90.mp3",
+      "audio_text": "サビの直前、海風が止んだような一瞬の無音が訪れた。",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_013": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_013_abe4274e181cd45e.mp3",
+      "audio_text": "朝の光が差し込む玄関。",
+      "duration_ms": 3168,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_014": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_014_bb9aee0b7860e3a3.mp3",
+      "audio_text": "きれいに揃えられた、二足の靴。",
+      "duration_ms": 3576,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_015": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_015_11d912d4e4b90ce5.mp3",
+      "audio_text": "カチャリ、と扉の開く音がした。",
+      "duration_ms": 3720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep07_beyond_the_song_ch04:sec_016": {
+      "audio_file": "ep07_beyond_the_song_ch04_sec_016_e9d89e47e824d863.mp3",
+      "audio_text": "半年ものあいだ、何度も聴いてきた曲だった。そんな音は、入っていなかったはずだ。",
+      "duration_ms": 7848,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
