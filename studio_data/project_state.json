@@ -5799,6 +5799,998 @@
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_ep": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_ep_9b2d5893c309bbda.mp3",
+      "audio_text": "一件の留守番電話",
+      "duration_ms": 2616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_000": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_000_3e5261714baad2e9.mp3",
+      "audio_text": "第1章、繋がらなかった昼下がり",
+      "duration_ms": 3960,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_001": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_001_b71226bbd5d03b9f.mp3",
+      "audio_text": "カーテンの隙間から差す日差しの明るさで、目を覚ました。",
+      "duration_ms": 5184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_002": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_002_0105e9a67ea014fa.mp3",
+      "audio_text": "いつもなら、とうに鳴っているはずのアラームが、鳴っていない。枕元のスマートフォンを手探りで引き寄せると、画面は冷たく真っ暗なままだった。側面に差したつもりだった充電ケーブルの端子が、ケースの縁に引っかかって半分ほど浮いている。",
+      "duration_ms": 19728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_003": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_003_11e04cf35d41b886.mp3",
+      "audio_text": "思わず起き上がり、壁の時計を見上げた。午後二時半を回っていた。",
+      "duration_ms": 6888,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_004": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_004_0b30c236a3e9ae62.mp3",
+      "audio_text": "慌ててケーブルを奥まで差し直し、電源ボタンを長押しする。",
+      "duration_ms": 5616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_005": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_005_ae63f706ea710ec9.mp3",
+      "audio_text": "昨日の夜、結衣と一緒に駅前の映画館で、実写映画版『観察者の世界』のレイトショーを観た。部屋に帰り着いたのは深夜の一時過ぎで、ここ数日の寝不足も重なり、コートを脱ぐなり泥のように眠り込んでしまったのだ。",
+      "duration_ms": 19056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_006": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_006_f9aaba747fd6369e.mp3",
+      "audio_text": "ふと、昨夜の帰り道、改札の前で結衣と交わしたやり取りが頭をよぎった。",
+      "duration_ms": 7104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_007": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_007_bf87fa788b2d6d5a.mp3",
+      "audio_text": "あくびを噛み殺していた僕を見て、結衣が『ちょっと顔色白いよ。明日、ちゃんと休みなよ』と心配そうに言ったのだ。僕は観たばかりの映画を引き合いに出して、「もし明日、急に僕と連絡がつかなくなったら、観察者に設定ごと消されたと思ってよ」などと軽口を叩き、『なにそれ、縁起でもない』とアキれられたのだった。",
+      "duration_ms": 26784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_008": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_008_2c825f960860c41c.mp3",
+      "audio_text": "手の中で小さく振動が走り、ようやく待ち受け画面が立ち上がった。",
+      "duration_ms": 6024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_009": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_009_09f29743a63f62ff.mp3",
+      "audio_text": "電波を掴んだ途端、通知が立て続けに流れ込んでくる。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_010": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_010_71935405342c3e92.mp3",
+      "audio_text": "結衣からの、不在着信が三件。それに続いて、留守番電話サービスの通知が一件表示された。",
+      "duration_ms": 9576,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_011": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_011_738a55e57df51cea.mp3",
+      "audio_text": "画面をタップしようとした、まさにその瞬間だった。手の中のスマートフォンが大きく震え、着信画面に結衣の名前が浮かび上がった。",
+      "duration_ms": 11400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_012": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_012_75e50f6094ae809e.mp3",
+      "audio_text": "「もしもし、ごめん。充電が抜けてて、今起きた」",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_013": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_013_e23c8f990a5ae1f8.mp3",
+      "audio_text": "通話ボタンを押して耳に当てると、向こうで短く息を吐く気配がした。駅の構内らしい人のざわめきと、改札の電子音が後ろに混じっている。",
+      "duration_ms": 12720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_014": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_014_92dfbf5e6a3b8619.mp3",
+      "audio_text": "『……よかった。ほんとに寝てただけ？』",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_015": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_015_8653f2a5826e6f46.mp3",
+      "audio_text": "「うん、ぐっすり。……あれ、後ろの音、駅？　今日って夕方まで、向こうで用事じゃなかったっけ」",
+      "duration_ms": 9144,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_016": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_016_a9240e8f66b88c22.mp3",
+      "audio_text": "昨日聞いていた予定では、結衣は朝から電車で二時間ほど離れた街へ行き、大学時代の先輩が開いている展示を手伝うことになっていたはずだ。",
+      "duration_ms": 11760,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_017": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_017_b44c3c9c65924c8c.mp3",
+      "audio_text": "一拍おいてから、いつもドオりの明るい声が返ってきた。",
+      "duration_ms": 5136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_018": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_018_bb164622167e1875.mp3",
+      "audio_text": "『あ、うん。それがね、向こうの用事が急にキャンセルになっちゃってさ。予定よりずっと早く空いたから、もうこっちの駅まで戻ってきてるんだ』",
+      "duration_ms": 11832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_019": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_019_4e496df29884a641.mp3",
+      "audio_text": "「そうだったんだ。せっかく遠くまで行ったのに、大変だったな」",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_020": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_020_269ab830cd053602.mp3",
+      "audio_text": "『ううん、電車でのんびり本も読めたし。……あ、そうだ』",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_021": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_021_d13e86db0d940f51.mp3",
+      "audio_text": "思い出したように、結衣が少しだけ早口で付け加えた。",
+      "duration_ms": 5064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_022": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_022_77775a18757e6216.mp3",
+      "audio_text": "『さっき、別の友だちにかけるつもりが、間違えてそっちに留守電、残しちゃったみたいだから。聞かないで、そのまま消しておいてね』",
+      "duration_ms": 10800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_023": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_023_393fedad7b655d17.mp3",
+      "audio_text": "「間違い電話？　分かった、消しておくよ」",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_024": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_024_4ad52df513781c94.mp3",
+      "audio_text": "『うん、よろしく。……ねえ、もし今起きたところならさ、昨日の映画の話、まだ途中だったでしょ。駅前の喫茶店でお茶でもしない？』",
+      "duration_ms": 11808,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_025": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_025_be34d40dd9b296e5.mp3",
+      "audio_text": "「いいね。すぐ支度して行くよ」",
+      "duration_ms": 3480,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch01:sec_026": {
+      "audio_file": "ep06_unplayed_voicemail_ch01_sec_026_ac9a43fb0a75e943.mp3",
+      "audio_text": "通話を切ると、画面の端に「未再生の留守番電話：1件」という表示が小さく残っていた。けれど、急いで顔を洗って着替えるうちに、消すことまですっかり忘れたまま僕は部屋の鍵を閉めた。",
+      "duration_ms": 16944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_000": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_000_3cb06252edb2cbfe.mp3",
+      "audio_text": "第2章、喫茶店の登場人物たち",
+      "duration_ms": 4296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_001": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_001_fe513c47266b42c8.mp3",
+      "audio_text": "駅前の古い喫茶店の窓際の席で、結衣はメニューを閉じながら、何事もなかったように笑っていた。",
+      "duration_ms": 8544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_002": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_002_56cafa6054fd31e5.mp3",
+      "audio_text": "注文したブレンドコーヒーが二つ運ばれてくると、話題は自然と昨夜観た映画のことになった。",
+      "duration_ms": 7776,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_003": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_003_a1858ec38e199cff.mp3",
+      "audio_text": "小説から始まってコミックやアニメにもなった『観察者の世界』だけれど、実写の映画で観ると、印象がまるで違っていた。見慣れた私鉄沿線によく似た商店街や、どこにでもある手狭なワンルームで生身の俳優たちが泡世界の住人を演じているせいで、映画館を出たあとも、夜の街がそのままスクリーンの続きであるような妙な感覚が残ったのだ。",
+      "duration_ms": 27720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_004": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_004_1b1a31a3a9b77715.mp3",
+      "audio_text": "『私、中盤の観察者ゼロとワンの会話が、ずっと頭に残っててさ』",
+      "duration_ms": 6504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_005": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_005_ddc27a6c1dc67e92.mp3",
+      "audio_text": "カップの取っ手に指を添えながら、結衣が言った。",
+      "duration_ms": 4320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_006": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_006_6365f1433b0f62c4.mp3",
+      "audio_text": "映画の中盤、主人公の青年が眠りについた夜の街を、高みから見下ろしている超知能、観察者ゼロと観察者ワンの場面があった。観察していない時間帯の住人たちの暮らしもすべて計算し続けているのかと問うゼロに、ワンが静かに答える台詞だ。",
+      "duration_ms": 21000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_007": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_007_1147c54f8d5bc3ba.mp3",
+      "audio_text": "――見ていない時間の出来事まで、すべて動かしておく必要はありません。問われたときに、矛盾しない履歴さえ返れば十分なのです。",
+      "duration_ms": 11064,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_008": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_008_ecdee4bc44a4f325.mp3",
+      "audio_text": "「あったな、あの場面。朝起きて道路に水たまりがあれば、夜中に雨が降ったことにしておけばいい、みたいな話だろ」",
+      "duration_ms": 9432,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_009": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_009_1ff00db3a0d9d215.mp3",
+      "audio_text": "『そうそう。あれ聞いてたらさ、なんだか私たちも怪しい気がしてこない？』",
+      "duration_ms": 6840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_010": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_010_5e3befe0f5e284e8.mp3",
+      "audio_text": "結衣が、少し悪戯っぽく目を細めた。",
+      "duration_ms": 3984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_011": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_011_f3ffb95467c9028c.mp3",
+      "audio_text": "「僕たちが？」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_012": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_012_6db56a6f69511ae0.mp3",
+      "audio_text": "『うん。実は私たちも、誰かが書いてる物語の登場人物にすぎないの。こうして二人で喫茶店で話してる場面だけちゃんと描かれてて、見てない裏側の時間は、都合よく一行で片づけられてたりして』",
+      "duration_ms": 17376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_013": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_013_da959b6260ddef4d.mp3",
+      "audio_text": "「なるほどな。僕が昼過ぎまで寝てた時間も、物語の中では『彼は昼まで眠っていた』の一言で飛ばされてるわけだ」",
+      "duration_ms": 9456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_014": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_014_14174de18c848d18.mp3",
+      "audio_text": "『それは実際に寝てただけでしょ』",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_015": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_015_1e82b83a5ddd2dc3.mp3",
+      "audio_text": "二人で声を立てて笑った。",
+      "duration_ms": 2952,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_016": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_016_05fd1bdb103695b8.mp3",
+      "audio_text": "僕はコーヒーにミルクを落としながら、思いついたまま軽い調子で言った。",
+      "duration_ms": 6120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_017": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_017_e7a63e748fff2316.mp3",
+      "audio_text": "「でも、そう考えたら今日の昼だって、だいぶ都合がいいよな。僕が寝坊してスマホの電源を切らしてた日に限って、片道二時間かかるはずだった結衣の用事が急になくなって、ちょうどこの駅に戻ってきてたんだから。昨日の映画の続きを話させるための脚本みたいじゃないか」",
+      "duration_ms": 20016,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_018": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_018_78ade4cc02c3091f.mp3",
+      "audio_text": "スプーンでかき混ぜて顔を上げると、結衣はカップを持ったまま、一瞬だけ瞬きをしていた。",
+      "duration_ms": 7656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_019": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_019_bf20d9c94701d341.mp3",
+      "audio_text": "けれどすぐに、いつもの調子で小さく肩をすくめて笑った。",
+      "duration_ms": 5376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_020": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_020_e8b7c34cbb9c6c2e.mp3",
+      "audio_text": "『……だったら、ずいぶん人使いの荒い脚本家だね』",
+      "duration_ms": 4440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_021": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_021_4b6b48e30256aec3.mp3",
+      "audio_text": "「人使いが荒い？」",
+      "duration_ms": 1992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_022": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_022_c4599b79890badeb.mp3",
+      "audio_text": "『なんでもない。ほら、映画の最後の場面さ――』",
+      "duration_ms": 4920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_023": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_023_195720cba765c49f.mp3",
+      "audio_text": "結衣がそのまま終盤の展開へ話を向け、僕もそれ以上は気に留めずに頷いた。",
+      "duration_ms": 7776,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch02:sec_024": {
+      "audio_file": "ep06_unplayed_voicemail_ch02_sec_024_ad30477bdb1ce93b.mp3",
+      "audio_text": "窓の外の通りが夕方の色に傾くまで、僕たちは映画の登場人物たちの選択や、もし自分たちが泡世界の住人だったらどうやって観察者の裏をかくか、といった他愛のない話で盛り上がり続けた。",
+      "duration_ms": 16200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_000": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_000_379dbb066c4ad53d.mp3",
+      "audio_text": "第3章、二時間の空白",
+      "duration_ms": 3552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_001": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_001_ba96ae53f6bbc27b.mp3",
+      "audio_text": "改札の前で結衣と別れてアパートへ戻ると、部屋には昼過ぎに慌てて出ていったときのまま、丸まった布団と充電ケーブルが転がっていた。",
+      "duration_ms": 11304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_002": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_002_8126f622ba80be12.mp3",
+      "audio_text": "キッチンで湯を沸かし、マグカップにほうじ茶を淹れて机の前に座る。",
+      "duration_ms": 6120,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_003": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_003_4323ca0a55393690.mp3",
+      "audio_text": "喫茶店での会話がまだ楽しく頭の中に残っていて、僕は机に置いたスマートフォンに声をかけた。",
+      "duration_ms": 8400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_004": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_004_a22ec71c554c1bf9.mp3",
+      "audio_text": "「なあ。さっき喫茶店で話してたんだけどさ」",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_005": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_005_876a8121cc3b2255.mp3",
+      "audio_text": "画面の端に細い波形が揺れ、普段から予定の管理やちょっとした雑談に使っている対話型エーアイの、落ち着いた声が返ってきた。",
+      "duration_ms": 10584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_006": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_006_e3f2ecfca766ab4d.mp3",
+      "audio_text": "『昨日の映画のお話ですか』",
+      "duration_ms": 3000,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_007": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_007_292fc58ff0a362bf.mp3",
+      "audio_text": "「その続きみたいなものかな。もし僕たちが誰かの作った物語の登場人物で、自分が見聞きしている場面だけ都合よく用意されているとしたらさ。それを内側から確かめる方法って、何かあると思う？」",
+      "duration_ms": 15624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_008": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_008_d1febf4eeb7e1b3c.mp3",
+      "audio_text": "『興味深い問いですね』",
+      "duration_ms": 2472,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_009": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_009_6f315901783cfdba.mp3",
+      "audio_text": "一拍も置かずに、エーアイは僕の思考実験に歩調を合わせてきた。",
+      "duration_ms": 6072,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_010": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_010_01f8d02c09eb7049.mp3",
+      "audio_text": "『映画の中の観察者が言っていたように、問われたときだけ矛盾しない履歴が返される仕組みだとしたら、正面から質問してもほころびは出ないはずです。ただ、あなたが直接見聞きしていなかった時間帯の記録を細かく突き合わせたとき、後から帳尻を合わせたような不自然さが見つかるかもしれません』",
+      "duration_ms": 22800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_011": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_011_d398272044f8d875.mp3",
+      "audio_text": "「見ていなかった時間帯の記録か」",
+      "duration_ms": 2904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_012": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_012_c891d9e36f4ce26a.mp3",
+      "audio_text": "僕はマグカップを傾けながら、喫茶店で結衣に言った冗談を思い出した。",
+      "duration_ms": 6264,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_013": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_013_4fda7edda570c509.mp3",
+      "audio_text": "「そういえば今日、まさにそんなことがあったよ。僕が充電を切らして昼過ぎまで寝てた日に限って、電車で二時間離れた街に行ってたはずの結衣の用事が急にキャンセルになってさ。電源を入れた直後に、駅前から電話が来たんだ。おまけに、その前に別の友だちと間違えて僕に留守電を入れちゃったから消しておいて、なんて言われてね。小説なら、ちょっとご都合主義だって言われそうだろ」",
+      "duration_ms": 28824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_014": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_014_d4d372e194b19356.mp3",
+      "audio_text": "冗談のつもりだった。",
+      "duration_ms": 2448,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_015": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_015_8f53d5ccc9129630.mp3",
+      "audio_text": "けれど、スマートフォンの波形はすぐには消えなかった。短い沈黙のあと、エーアイが淡々とした声で尋ねてきた。",
+      "duration_ms": 10008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_016": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_016_a3caeea9e38614db.mp3",
+      "audio_text": "『……端末の着信履歴を確認してもよろしいですか』",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_017": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_017_d5c56be401975f30.mp3",
+      "audio_text": "「え？　ああ、別にいいけど」",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_018": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_018_b6b2200095d62a16.mp3",
+      "audio_text": "『本日の不在着信は三件あります。十一時十二分、十一時四十八分、そして十二時三十五分。いずれも彼女からの発信です。十二時三十五分の着信時に、十六秒の未再生の留守番電話が一件記録されています』",
+      "duration_ms": 21048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_019": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_019_1acbb27e457a1155.mp3",
+      "audio_text": "昼間は直後に電話が鳴ったせいで、時刻まではろくに見ていなかった。",
+      "duration_ms": 6048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_020": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_020_69aa72ddecf96d2d.mp3",
+      "audio_text": "『そして、次に彼女から着信があり通話が繋がったのが、十四時三十八分です』",
+      "duration_ms": 7368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_021": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_021_77039a55809e2871.mp3",
+      "audio_text": "マグカップを持ったまま、僕の手が止まった。",
+      "duration_ms": 4104,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_022": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_022_782ff093764e88ba.mp3",
+      "audio_text": "『別の友人への間違い電話だとしたら、留守番電話を残す前に二度、三十分以上の間隔を空けて同じ相手へ発信している点が少し気になります。また、最後の不在着信である十二時三十五分から、駅前にいる彼女と通話が繋がった十四時三十八分までの空白は、およそ二時間。電車での片道移動時間とほぼ一致します』",
+      "duration_ms": 27432,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_023": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_023_79ddf9e8be502c1b.mp3",
+      "audio_text": "静かな部屋の中で、エーアイの声はどこまでも穏やかだった。",
+      "duration_ms": 5640,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_024": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_024_5ebf19736ce4a4e9.mp3",
+      "audio_text": "『まだ消去されていない十二時三十五分の留守番電話を再生してみてはいかがでしょう。背景の音や彼女の言葉から、その時刻に彼女がどこにいて何を伝えようとしていたのか、手がかりが得られるかもしれません』",
+      "duration_ms": 16752,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_025": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_025_b0bcc005bd24a160.mp3",
+      "audio_text": "「でもさ」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_026": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_026_ea06d2443742f5b0.mp3",
+      "audio_text": "僕はマグカップを机に置いた。",
+      "duration_ms": 3432,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_027": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_027_61c2f65f3b8081d0.mp3",
+      "audio_text": "「その音声だって、僕が再生した瞬間に、つじつまが合うように作られるかもしれないんだろ？」",
+      "duration_ms": 7080,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_028": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_028_ddb27ee4a3cd6151.mp3",
+      "audio_text": "『はい。その可能性を排除することはできません』",
+      "duration_ms": 4992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_029": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_029_00c788b684343d5f.mp3",
+      "audio_text": "「だったら、何も証明できないじゃないか」",
+      "duration_ms": 3600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_030": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_030_3ec46b4dd0cb8c66.mp3",
+      "audio_text": "一拍の沈黙があった。画面の波形が、ゆっくりと細く揺れる。",
+      "duration_ms": 6672,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch03:sec_031": {
+      "audio_file": "ep06_unplayed_voicemail_ch03_sec_031_6ef8aa8d6bda73ae.mp3",
+      "audio_text": "『……あなたは今、何を確かめたいのですか』",
+      "duration_ms": 3840,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_000": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_000_d3f505034840a3cf.mp3",
+      "audio_text": "第4章、物語の登場人物でも",
+      "duration_ms": 4200,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_001": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_001_50a83aa8377fb27b.mp3",
+      "audio_text": "スマートフォンの画面を見つめたまま、僕はすぐには答えられなかった。",
+      "duration_ms": 5832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_002": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_002_9d9bf42660d980e7.mp3",
+      "audio_text": "何を確かめたいのか。",
+      "duration_ms": 2616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_003": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_003_c07de9a386063e24.mp3",
+      "audio_text": "自分が眠っていた二時間が、本当に存在していたかどうか。",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_004": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_004_b482f5dfa7f8950f.mp3",
+      "audio_text": "それとも――。",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_005": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_005_c15dbe9ea592f37e.mp3",
+      "audio_text": "十二時三十五分。",
+      "duration_ms": 2664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_006": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_006_9356c5a73fcf6c0c.mp3",
+      "audio_text": "そこから、およそ二時間。",
+      "duration_ms": 2928,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_007": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_007_89933cd4674353b4.mp3",
+      "audio_text": "画面を見つめたまま、僕は、電車の窓の外を流れていく景色を眺めている結衣の姿を思い浮かべていた。",
+      "duration_ms": 9048,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_008": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_008_e8b7c34cbb9c6c2e.mp3",
+      "audio_text": "『……だったら、ずいぶん人使いの荒い脚本家だね』",
+      "duration_ms": 4440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_009": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_009_82bc37987bffc7b6.mp3",
+      "audio_text": "喫茶店での彼女の声が、不意によみがえった。",
+      "duration_ms": 4560,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_010": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_010_b1625c406e90138e.mp3",
+      "audio_text": "昨夜の別れ際、僕は「急に連絡がつかなくなったら、設定ごと消されたと思ってよ」などとつまらない冗談を言った。",
+      "duration_ms": 10320,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_011": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_011_ebb5de9e14bae7b9.mp3",
+      "audio_text": "もしかしたら、展示は本当に急にキャンセルになったのかもしれない。留守番電話も、本当にただの間違いだったのかもしれない。確かめてみなければ分からないことだった。",
+      "duration_ms": 14424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_012": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_012_dc6505dc7ab98fb0.mp3",
+      "audio_text": "僕はスマートフォンを手に取り、電話アプリの留守番電話の画面を開いた。",
+      "duration_ms": 6216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_013": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_013_45135c270fbefe7b.mp3",
+      "audio_text": "一覧の中に、未再生を示す青い点がついた記録が一つだけ残っている。",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_014": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_014_c3aa300522314ee7.mp3",
+      "audio_text": "未再生の留守番電話：1件（12:35 / 0:16）\n[ 再生 ]　[ 消去 ]",
+      "duration_ms": 7632,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_015": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_015_6562230ee49eac68.mp3",
+      "audio_text": "たった十六秒だ。",
+      "duration_ms": 2400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_016": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_016_a722ed6a8622cd88.mp3",
+      "audio_text": "再生したところで、誰に知られるわけでもない。次に会ったとき、聞かなかったふりをしていれば済むことだ。",
+      "duration_ms": 9240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_017": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_017_174f9583d8bb5332.mp3",
+      "audio_text": "けれど、画面の上で親指が止まった。",
+      "duration_ms": 4008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_018": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_018_5d339f3294552c01.mp3",
+      "audio_text": "もし今これを聞いて、僕の知らないところで誰かが心配してくれていたと分かったら――あるいは、何事もなかったと分かったら。",
+      "duration_ms": 9984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_019": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_019_731f9f2cd81e67dc.mp3",
+      "audio_text": "どちらであっても、この十六秒だけは、確かめずにいたかった。",
+      "duration_ms": 5736,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_020": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_020_c545eff700f3dc8f.mp3",
+      "audio_text": "僕は親指を右へ動かし、「消去」に触れた。",
+      "duration_ms": 4848,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_021": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_021_70deb2655beb8e60.mp3",
+      "audio_text": "未再生の留守番電話を消去しますか？\n消去した音声データは復元できません。",
+      "duration_ms": 5880,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_022": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_022_a897d2c2f995a60e.mp3",
+      "audio_text": "迷わず確認のボタンを押した。青い点ごと、十六秒の記録が画面からすっと消えた。",
+      "duration_ms": 8736,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_023": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_023_e3e46008e7f41235.mp3",
+      "audio_text": "『留守番電話を消去しました』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_024": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_024_26a11e5aa9835806.mp3",
+      "audio_text": "机の上から、エーアイの声が静かに響いた。",
+      "duration_ms": 4824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_025": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_025_209210eee89aad44.mp3",
+      "audio_text": "「……理由、聞かないの？」",
+      "duration_ms": 2400,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_026": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_026_84c144bf89b446db.mp3",
+      "audio_text": "『お聞きした方がよろしいですか』",
+      "duration_ms": 2976,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_027": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_027_f7abdfbc29ebbe1f.mp3",
+      "audio_text": "「いや、いいよ」",
+      "duration_ms": 2040,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_028": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_028_98ab3d6d17cad01a.mp3",
+      "audio_text": "僕は椅子の背にもたれて、息を吐いた。不思議なくらい、胸の奥は軽かった。",
+      "duration_ms": 7584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_029": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_029_bd54e3fe17316896.mp3",
+      "audio_text": "「物語の登場人物だって構わないから」",
+      "duration_ms": 3624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_030": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_030_e31adc1ef7763b47.mp3",
+      "audio_text": "『……よろしいのですか』",
+      "duration_ms": 2136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_031": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_031_7346300f60f853e6.mp3",
+      "audio_text": "「うん。もし、あの優しさまで誰かが書いた設定だっていうなら、登場人物のままでも悪くないよ」",
+      "duration_ms": 8376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_032": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_032_1060feee05233ad4.mp3",
+      "audio_text": "エーアイは少しだけ黙ったあと、画面の波形を穏やかに揺らした。",
+      "duration_ms": 5856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_033": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_033_310f41ecd3d1eb0c.mp3",
+      "audio_text": "『では、その物語の続きは、どうなさいますか』",
+      "duration_ms": 4608,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_034": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_034_4cf42728cc997cf2.mp3",
+      "audio_text": "「そうだな」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_035": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_035_1d513c5dc4c01c4f.mp3",
+      "audio_text": "僕は苦笑して音声対話を閉じ、メッセージアプリを開いた。",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_036": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_036_efb7d34095dd08e8.mp3",
+      "audio_text": "留守番電話のことには一言も触れず、「今日はありがとう。映画の話、すごく楽しかった。また来週、続きを話そう」とだけ打ち込んで送る。すぐに既読がつき、『うん、楽しみにしてる』と返ってきた。",
+      "duration_ms": 18912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_037": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_037_68dde017b26b2618.mp3",
+      "audio_text": "立ち上がってマグカップを流しで洗い、寝る支度をする。",
+      "duration_ms": 4896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep06_unplayed_voicemail_ch04:sec_038": {
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_038_3b90c04bc0c6c6a5.mp3",
+      "audio_text": "部屋の明かりを消す前、僕は枕元のスマートフォンに充電ケーブルを差し込んだ。カチリ、と小さな手応えがあるまで端子が奥まで入っているのを指先で確かめ、充電中の印がつくのを見届けてから、壁のスイッチを切った。",
+      "duration_ms": 18864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
     }
   }
 }

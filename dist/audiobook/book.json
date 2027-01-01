@@ -225,6 +225,46 @@
       "audio_version": "e97c436bc9"
     },
     {
+      "id": "ep06_unplayed_voicemail_ch01",
+      "title": "一件の留守番電話 - 第1章 繋がらなかった昼下がり",
+      "audio_file": "data/ep06_unplayed_voicemail_ch01.mp3",
+      "data_file": "data/ep06_unplayed_voicemail_ch01.json",
+      "duration_ms": 260556,
+      "illustration": "data/images/ep06_unplayed_voicemail.jpg",
+      "audio_js_file": "data/audio_js/ep06_unplayed_voicemail_ch01.js",
+      "audio_version": "589a5c7eb0"
+    },
+    {
+      "id": "ep06_unplayed_voicemail_ch02",
+      "title": "一件の留守番電話 - 第2章 喫茶店の登場人物たち",
+      "audio_file": "data/ep06_unplayed_voicemail_ch02.mp3",
+      "data_file": "data/ep06_unplayed_voicemail_ch02.json",
+      "duration_ms": 227928,
+      "illustration": "data/images/ep06_unplayed_voicemail.jpg",
+      "audio_js_file": "data/audio_js/ep06_unplayed_voicemail_ch02.js",
+      "audio_version": "026ac3f096"
+    },
+    {
+      "id": "ep06_unplayed_voicemail_ch03",
+      "title": "一件の留守番電話 - 第3章 二時間の空白",
+      "audio_file": "data/ep06_unplayed_voicemail_ch03.mp3",
+      "data_file": "data/ep06_unplayed_voicemail_ch03.json",
+      "duration_ms": 281772,
+      "illustration": "data/images/ep06_unplayed_voicemail.jpg",
+      "audio_js_file": "data/audio_js/ep06_unplayed_voicemail_ch03.js",
+      "audio_version": "ff6856f946"
+    },
+    {
+      "id": "ep06_unplayed_voicemail_ch04",
+      "title": "一件の留守番電話 - 第4章 物語の登場人物でも",
+      "audio_file": "data/ep06_unplayed_voicemail_ch04.mp3",
+      "data_file": "data/ep06_unplayed_voicemail_ch04.json",
+      "duration_ms": 248616,
+      "illustration": "data/images/ep06_unplayed_voicemail.jpg",
+      "audio_js_file": "data/audio_js/ep06_unplayed_voicemail_ch04.js",
+      "audio_version": "0475665b41"
+    },
+    {
       "id": "99_epilogue",
       "title": "エピローグ 〜 余白の向こう側",
       "audio_file": "data/99_epilogue.mp3",
