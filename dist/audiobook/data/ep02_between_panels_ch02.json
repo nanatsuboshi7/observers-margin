@@ -4,8 +4,8 @@
   "illustration": "data/images/ep02_between_panels.jpg",
   "audio_file": "data/ep02_between_panels_ch02.mp3",
   "audio_js_file": "data/audio_js/ep02_between_panels_ch02.js",
-  "audio_version": "11e1a5aa92",
-  "duration_ms": 196500,
+  "audio_version": "7a2c9c59a7",
+  "duration_ms": 196548,
   "sections": [
     {
       "id": "sec_000",
@@ -93,63 +93,63 @@
       "type": "p",
       "text": "ケトルの底から、小さな泡がぷつぷつと浮き上がり始める。二十秒、四十秒。水の鳴る低い音が、少しずつ膨らんでいく。一分が過ぎたところで、ほら、ちゃんと途中もあるじゃないか、と胸の奥で苦笑しかけた。",
       "start_ms": 113856,
-      "end_ms": 133848
+      "end_ms": 133896
     },
     {
       "id": "sec_011",
       "index": 11,
       "type": "p",
       "text": "窓の外で、川沿いの木々が風に鳴った。そういえば、あの左側のコマの青年も、テーブルにマグカップを置いていたっけ――そんなことを思った、次の瞬間だった。",
-      "start_ms": 134148,
-      "end_ms": 148404
+      "start_ms": 134196,
+      "end_ms": 148452
     },
     {
       "id": "sec_012",
       "index": 12,
       "type": "p",
       "text": "カチリ、と乾いた音がした。",
-      "start_ms": 148704,
-      "end_ms": 151920
+      "start_ms": 148752,
+      "end_ms": 151968
     },
     {
       "id": "sec_013",
       "index": 13,
       "type": "p",
       "text": "はっとして手元を見ると、ケトルのランプはもう消えていた。注ぎ口から、白い湯気が細く立ち上っている。",
-      "start_ms": 152220,
-      "end_ms": 161820
+      "start_ms": 152268,
+      "end_ms": 161868
     },
     {
       "id": "sec_014",
       "index": 14,
       "type": "p",
       "text": "慌てて壁の時計を見上げた。針は、三時二十三分を過ぎていた。",
-      "start_ms": 162120,
-      "end_ms": 169344
+      "start_ms": 162168,
+      "end_ms": 169392
     },
     {
       "id": "sec_015",
       "index": 15,
       "type": "p",
       "text": "一分を過ぎたあたりまでは、確かに秒針を追っていたはずなのだ。それなのに、そこからスイッチが切れるまでの二分間が、すっぽり抜け落ちている。見張っていたつもりで、またしても途中のコマが飛んでいた。",
-      "start_ms": 169644,
-      "end_ms": 187092
+      "start_ms": 169692,
+      "end_ms": 187140
     },
     {
       "id": "sec_016",
       "index": 16,
       "type": "p",
       "text": "『……嘘でしょう』",
-      "start_ms": 187392,
-      "end_ms": 189264
+      "start_ms": 187440,
+      "end_ms": 189312
     },
     {
       "id": "sec_017",
       "index": 17,
       "type": "p",
       "text": "小さく漏れた自分の声が、静かなキッチンに拍子抜けするほど頼りなく響いた。",
-      "start_ms": 189564,
-      "end_ms": 196500
+      "start_ms": 189612,
+      "end_ms": 196548
     }
   ]
 }

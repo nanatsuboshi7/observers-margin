@@ -4,8 +4,8 @@
   "illustration": "data/images/ep05_save_point.jpg",
   "audio_file": "data/ep05_save_point_ch01.mp3",
   "audio_js_file": "data/audio_js/ep05_save_point_ch01.js",
-  "audio_version": "65ab7a1087",
-  "duration_ms": 248748,
+  "audio_version": "600f92348a",
+  "duration_ms": 248772,
   "sections": [
     {
       "id": "sec_ep",
@@ -117,183 +117,183 @@
       "type": "p",
       "text": "参加者がいる世界は、参加者同士の繋がりによって存在している――というものだ。誰も訪れず、誰とも関わらなくなった領域は、やがて輪郭を失って霧に沈む。橋のような大きな構造物は他のプレイヤーにも見えるけれど、個別の関係によって維持されている小さな場所や道具は、繋がりを持つ者同士にしか見えないらしい。",
       "start_ms": 109092,
-      "end_ms": 136236
+      "end_ms": 136260
     },
     {
       "id": "sec_013",
       "index": 13,
       "type": "p",
       "text": "対岸の景色を確かめたあと、僕たちは再び橋を渡って、たもとの広場へ戻った。",
-      "start_ms": 136536,
-      "end_ms": 144288
+      "start_ms": 136560,
+      "end_ms": 144312
     },
     {
       "id": "sec_014",
       "index": 14,
       "type": "p",
       "text": "そこには、相変わらず少し不格好な木製のベンチが置かれている。",
-      "start_ms": 144588,
-      "end_ms": 150492
+      "start_ms": 144612,
+      "end_ms": 150516
     },
     {
       "id": "sec_015",
       "index": 15,
       "type": "p",
       "text": "ミナトが作ったものだ。",
-      "start_ms": 150792,
-      "end_ms": 153288
+      "start_ms": 150816,
+      "end_ms": 153312
     },
     {
       "id": "sec_016",
       "index": 16,
       "type": "p",
       "text": "初めてこの場所を訪れたとき、僕は操作方法もよく分からず、何度も川に落ちた。ようやく岸に上がるたびに、ミナトは同じ場所で待っていた。",
-      "start_ms": 153588,
-      "end_ms": 166620
+      "start_ms": 153612,
+      "end_ms": 166644
     },
     {
       "id": "sec_017",
       "index": 17,
       "type": "p",
       "text": "「悪い、待たせた」",
-      "start_ms": 166920,
-      "end_ms": 169224
+      "start_ms": 166944,
+      "end_ms": 169248
     },
     {
       "id": "sec_018",
       "index": 18,
       "type": "p",
       "text": "「いいよ。どうせ暇だし」",
-      "start_ms": 169524,
-      "end_ms": 172788
+      "start_ms": 169548,
+      "end_ms": 172812
     },
     {
       "id": "sec_019",
       "index": 19,
       "type": "p",
       "text": "五度目に川から上がったときには、そこにそのベンチができていた。",
-      "start_ms": 173088,
-      "end_ms": 178512
+      "start_ms": 173112,
+      "end_ms": 178536
     },
     {
       "id": "sec_020",
       "index": 20,
       "type": "p",
       "text": "「……何してんだよ」",
-      "start_ms": 178812,
-      "end_ms": 180684
+      "start_ms": 178836,
+      "end_ms": 180708
     },
     {
       "id": "sec_021",
       "index": 21,
       "type": "p",
       "text": "「立って待ってるのも疲れるからさ」",
-      "start_ms": 180984,
-      "end_ms": 183768
+      "start_ms": 181008,
+      "end_ms": 183792
     },
     {
       "id": "sec_022",
       "index": 22,
       "type": "p",
       "text": "アバターが疲れるわけがない。それでも、二人でしばらく笑った。",
-      "start_ms": 184068,
-      "end_ms": 190524
+      "start_ms": 184092,
+      "end_ms": 190548
     },
     {
       "id": "sec_023",
       "index": 23,
       "type": "p",
       "text": "ベンチの前で、ミナトのアバターが足を止めた。",
-      "start_ms": 190824,
-      "end_ms": 195168
+      "start_ms": 190848,
+      "end_ms": 195192
     },
     {
       "id": "sec_024",
       "index": 24,
       "type": "p",
       "text": "「今日はこの辺にしとくか。もう遅いし」",
-      "start_ms": 195468,
-      "end_ms": 199500
+      "start_ms": 195492,
+      "end_ms": 199524
     },
     {
       "id": "sec_025",
       "index": 25,
       "type": "p",
       "text": "「そうだね。明日はあの向こうの塔から？」",
-      "start_ms": 199800,
-      "end_ms": 203784
+      "start_ms": 199824,
+      "end_ms": 203808
     },
     {
       "id": "sec_026",
       "index": 26,
       "type": "p",
       "text": "「ああ。二十時くらいに、またここで」",
-      "start_ms": 204084,
-      "end_ms": 208164
+      "start_ms": 204108,
+      "end_ms": 208188
     },
     {
       "id": "sec_027",
       "index": 27,
       "type": "p",
       "text": "ふと気になって、別れ際に軽く尋ねた。",
-      "start_ms": 208464,
-      "end_ms": 212592
+      "start_ms": 208488,
+      "end_ms": 212616
     },
     {
       "id": "sec_028",
       "index": 28,
       "type": "p",
       "text": "「そういえば、お前っていつもいるよな」",
-      "start_ms": 212892,
-      "end_ms": 216132
+      "start_ms": 212916,
+      "end_ms": 216156
     },
     {
       "id": "sec_029",
       "index": 29,
       "type": "p",
       "text": "「それ、こっちの台詞なんだけど」",
-      "start_ms": 216432,
-      "end_ms": 219528
+      "start_ms": 216456,
+      "end_ms": 219552
     },
     {
       "id": "sec_030",
       "index": 30,
       "type": "p",
       "text": "「まあ、似たような生活してるんだろうな」",
-      "start_ms": 219828,
-      "end_ms": 223308
+      "start_ms": 219852,
+      "end_ms": 223332
     },
     {
       "id": "sec_031",
       "index": 31,
       "type": "p",
       "text": "笑い合って、ミナトが軽く手を振る。僕もコントローラーのボタンを押して、手を振り返した。",
-      "start_ms": 223608,
-      "end_ms": 232056
+      "start_ms": 223632,
+      "end_ms": 232080
     },
     {
       "id": "sec_032",
       "index": 32,
       "type": "p",
       "text": "メニューを開き、セーブを選ぶ。",
-      "start_ms": 232356,
-      "end_ms": 235692
+      "start_ms": 232380,
+      "end_ms": 235716
     },
     {
       "id": "sec_033",
       "index": 33,
       "type": "pre",
       "text": "セーブデータを記録しました。\n現在の泡世界：#214",
-      "start_ms": 235992,
-      "end_ms": 241416
+      "start_ms": 236016,
+      "end_ms": 241440
     },
     {
       "id": "sec_034",
       "index": 34,
       "type": "p",
       "text": "ログアウトのボタンを押すと、モニターが暗転し、自分の顔がうっすらと映り込んだ。",
-      "start_ms": 241716,
-      "end_ms": 248748
+      "start_ms": 241740,
+      "end_ms": 248772
     }
   ]
 }

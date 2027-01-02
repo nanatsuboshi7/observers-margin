@@ -29,10 +29,10 @@
       "title": "夢の中の痛み - 第1章 再生終了の前",
       "audio_file": "data/ep01_pain_in_dream_ch01.mp3",
       "data_file": "data/ep01_pain_in_dream_ch01.json",
-      "duration_ms": 187308,
+      "duration_ms": 187260,
       "illustration": "data/images/ep01_pain_in_dream.jpg",
       "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch01.js",
-      "audio_version": "045929baed"
+      "audio_version": "57d5f90139"
     },
     {
       "id": "ep01_pain_in_dream_ch02",
@@ -59,10 +59,10 @@
       "title": "夢の中の痛み - 第4章 三度目の目覚め",
       "audio_file": "data/ep01_pain_in_dream_ch04.mp3",
       "data_file": "data/ep01_pain_in_dream_ch04.json",
-      "duration_ms": 160788,
+      "duration_ms": 160740,
       "illustration": "data/images/ep01_pain_in_dream.jpg",
       "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch04.js",
-      "audio_version": "2824fe1047"
+      "audio_version": "bbfa08feda"
     },
     {
       "id": "ep02_between_panels_ch01",
@@ -79,20 +79,20 @@
       "title": "コマのあいだ - 第2章 省略されない三分間",
       "audio_file": "data/ep02_between_panels_ch02.mp3",
       "data_file": "data/ep02_between_panels_ch02.json",
-      "duration_ms": 196500,
+      "duration_ms": 196548,
       "illustration": "data/images/ep02_between_panels.jpg",
       "audio_js_file": "data/audio_js/ep02_between_panels_ch02.js",
-      "audio_version": "11e1a5aa92"
+      "audio_version": "7a2c9c59a7"
     },
     {
       "id": "ep02_between_panels_ch03",
       "title": "コマのあいだ - 第3章 誰もいないはずの視点",
       "audio_file": "data/ep02_between_panels_ch03.mp3",
       "data_file": "data/ep02_between_panels_ch03.json",
-      "duration_ms": 205932,
+      "duration_ms": 205884,
       "illustration": "data/images/ep02_between_panels.jpg",
       "audio_js_file": "data/audio_js/ep02_between_panels_ch03.js",
-      "audio_version": "cfafe26986"
+      "audio_version": "91ccffc854"
     },
     {
       "id": "ep02_between_panels_ch04",
@@ -169,30 +169,30 @@
       "title": "順路の向こう側 - 第3章 見下ろす回廊",
       "audio_file": "data/ep04_beyond_the_route_ch03.mp3",
       "data_file": "data/ep04_beyond_the_route_ch03.json",
-      "duration_ms": 284856,
+      "duration_ms": 284784,
       "illustration": "data/images/ep04_beyond_the_route.jpg",
       "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch03.js",
-      "audio_version": "571fd57114"
+      "audio_version": "be701baac0"
     },
     {
       "id": "ep04_beyond_the_route_ch04",
       "title": "順路の向こう側 - 第4章 出口の先の、最後の選択",
       "audio_file": "data/ep04_beyond_the_route_ch04.mp3",
       "data_file": "data/ep04_beyond_the_route_ch04.json",
-      "duration_ms": 210180,
+      "duration_ms": 210132,
       "illustration": "data/images/ep04_beyond_the_route.jpg",
       "audio_js_file": "data/audio_js/ep04_beyond_the_route_ch04.js",
-      "audio_version": "68618f43be"
+      "audio_version": "74920d2e3a"
     },
     {
       "id": "ep05_save_point_ch01",
       "title": "セーブポイント - 第1章 泡世界の約束",
       "audio_file": "data/ep05_save_point_ch01.mp3",
       "data_file": "data/ep05_save_point_ch01.json",
-      "duration_ms": 248748,
+      "duration_ms": 248772,
       "illustration": "data/images/ep05_save_point.jpg",
       "audio_js_file": "data/audio_js/ep05_save_point_ch01.js",
-      "audio_version": "65ab7a1087"
+      "audio_version": "600f92348a"
     },
     {
       "id": "ep05_save_point_ch02",
@@ -262,17 +262,17 @@
       "duration_ms": 248616,
       "illustration": "data/images/ep06_unplayed_voicemail.jpg",
       "audio_js_file": "data/audio_js/ep06_unplayed_voicemail_ch04.js",
-      "audio_version": "0475665b41"
+      "audio_version": "d93df892ab"
     },
     {
       "id": "ep07_beyond_the_song_ch01",
       "title": "曲の向こう側 - 第1章 帰りの電車の四分間",
       "audio_file": "data/ep07_beyond_the_song_ch01.mp3",
       "data_file": "data/ep07_beyond_the_song_ch01.json",
-      "duration_ms": 225144,
+      "duration_ms": 225168,
       "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
       "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch01.js",
-      "audio_version": "96b9389866"
+      "audio_version": "4048236d6a"
     },
     {
       "id": "ep07_beyond_the_song_ch02",
@@ -309,10 +309,10 @@
       "title": "そんな場面はなかった - 第1章 橋の左側の人",
       "audio_file": "data/ep08_no_such_scene_ch01.mp3",
       "data_file": "data/ep08_no_such_scene_ch01.json",
-      "duration_ms": 367452,
+      "duration_ms": 368556,
       "illustration": "data/images/ep08_candidate_bridge.jpg",
       "audio_js_file": "data/audio_js/ep08_no_such_scene_ch01.js",
-      "audio_version": "4c7b3f2c1a"
+      "audio_version": "785321787c"
     },
     {
       "id": "ep08_no_such_scene_ch02",
@@ -322,37 +322,37 @@
       "duration_ms": 234720,
       "illustration": "data/images/ep08_candidate_bridge.jpg",
       "audio_js_file": "data/audio_js/ep08_no_such_scene_ch02.js",
-      "audio_version": "1cd80d029c"
+      "audio_version": "41a1b41848"
     },
     {
       "id": "ep08_no_such_scene_ch03",
       "title": "そんな場面はなかった - 第3章 間に合わなかった空",
       "audio_file": "data/ep08_no_such_scene_ch03.mp3",
       "data_file": "data/ep08_no_such_scene_ch03.json",
-      "duration_ms": 377448,
+      "duration_ms": 377640,
       "illustration": "data/images/ep08_candidate_bridge.jpg",
       "audio_js_file": "data/audio_js/ep08_no_such_scene_ch03.js",
-      "audio_version": "ae30e62846"
+      "audio_version": "47be05c795"
     },
     {
       "id": "ep08_no_such_scene_ch04",
       "title": "そんな場面はなかった - 第4章 最初の絵",
       "audio_file": "data/ep08_no_such_scene_ch04.mp3",
       "data_file": "data/ep08_no_such_scene_ch04.json",
-      "duration_ms": 318276,
+      "duration_ms": 318156,
       "illustration": "data/images/ep08_candidate_bridge.jpg",
       "audio_js_file": "data/audio_js/ep08_no_such_scene_ch04.js",
-      "audio_version": "a11f030220"
+      "audio_version": "076a96f3b0"
     },
     {
       "id": "99_epilogue",
       "title": "エピローグ 〜 余白の向こう側",
       "audio_file": "data/99_epilogue.mp3",
       "data_file": "data/99_epilogue.json",
-      "duration_ms": 274248,
+      "duration_ms": 274224,
       "illustration": "data/images/epilogue.jpg",
       "audio_js_file": "data/audio_js/99_epilogue.js",
-      "audio_version": "2bd638e4f1"
+      "audio_version": "8c8690609b"
     }
   ],
   "reader_config": {

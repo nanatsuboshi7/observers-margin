@@ -1273,9 +1273,9 @@
       "speed": 1.0
     },
     "ep05_save_point_ch01:sec_012": {
-      "audio_file": "ep05_save_point_ch01_sec_012_741ca8197a819df0.mp3",
-      "audio_text": "参加者がいる世界は、参加者同士の繋がりによって存在している――というものだ。誰も訪れず、誰とも関わらなくなった領域は、やがて輪郭を失って霧に沈む。橋のような大きな構造物は他のプレイヤーにも見えるけれど、個別の関係によって維持されている小さな場所や道具は、繋がりを持つ者同士にしか見えないらしい。",
-      "duration_ms": 27144,
+      "audio_file": "ep05_save_point_ch01_sec_012_1821ca7b394a2c43.mp3",
+      "audio_text": "参加者がいる世界は、参加者同士の繋がりによって存在している――というものだ。誰も訪れず、誰とも関わらなくなった領域は、やがて輪郭を失って霧に沈む。橋のような大きな構造物は他のプレイヤーにも見えるけれど、個別の関係によって維持されているチイさな場所や道具は、繋がりを持つ者同士にしか見えないらしい。",
+      "duration_ms": 27168,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -2161,9 +2161,9 @@
       "speed": 1.0
     },
     "ep01_pain_in_dream_ch01:sec_002": {
-      "audio_file": "ep01_pain_in_dream_ch01_sec_002_a3a297d6b6500142.mp3",
-      "audio_text": "ワンルームの明かりはもう消してある。遮光カーテンの隙間から、向かいのマンションの階段灯が、薄い線になって壁に落ちていた。椅子の背には脱いだばかりの上着が掛かっていて、小さなテーブルの上には、飲み残したマグカップがそのままになっている。",
-      "duration_ms": 19944,
+      "audio_file": "ep01_pain_in_dream_ch01_sec_002_5621535aa169a78c.mp3",
+      "audio_text": "ワンルームの明かりはもう消してある。遮光カーテンの隙間から、向かいのマンションの階段灯が、薄い線になって壁に落ちていた。椅子の背には脱いだばかりの上着が掛かっていて、チイさなテーブルの上には、飲み残したマグカップがそのままになっている。",
+      "duration_ms": 19896,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -2817,9 +2817,9 @@
       "speed": 1.0
     },
     "ep01_pain_in_dream_ch04:sec_013": {
-      "audio_file": "ep01_pain_in_dream_ch04_sec_013_d668a79c20e6c9c9.mp3",
-      "audio_text": "オーディオブックのアプリには、再生終了の小さな印だけが残っている。",
-      "duration_ms": 6312,
+      "audio_file": "ep01_pain_in_dream_ch04_sec_013_d6b83346af653293.mp3",
+      "audio_text": "オーディオブックのアプリには、再生終了のチイさな印だけが残っている。",
+      "duration_ms": 6264,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -3977,9 +3977,9 @@
       "speed": 1.0
     },
     "ep02_between_panels_ch02:sec_010": {
-      "audio_file": "ep02_between_panels_ch02_sec_010_990b8423ecf3f56f.mp3",
-      "audio_text": "ケトルの底から、小さな泡がぷつぷつと浮き上がり始める。二十秒、四十秒。水の鳴る低い音が、少しずつ膨らんでいく。一分が過ぎたところで、ほら、ちゃんと途中もあるじゃないか、と胸の奥で苦笑しかけた。",
-      "duration_ms": 19992,
+      "audio_file": "ep02_between_panels_ch02_sec_010_7ff68ed82fb55619.mp3",
+      "audio_text": "ケトルの底から、チイさな泡がぷつぷつと浮き上がり始める。二十秒、四十秒。水の鳴る低い音が、少しずつ膨らんでいく。一分が過ぎたところで、ほら、ちゃんと途中もあるじゃないか、と胸の奥で苦笑しかけた。",
+      "duration_ms": 20040,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4129,9 +4129,9 @@
       "speed": 1.0
     },
     "ep02_between_panels_ch03:sec_011": {
-      "audio_file": "ep02_between_panels_ch03_sec_011_8c3d7fc604a16d18.mp3",
-      "audio_text": "記憶の中のバス停には、赤い傘を差したままベンチの端にちょこんと座っている、小さな私の後ろ姿が映っていた。黄色いランドセルカバーの角と、雨粒の跳ねる肩口を、斜め後ろの少し高い位置から見下ろしている。",
-      "duration_ms": 18648,
+      "audio_file": "ep02_between_panels_ch03_sec_011_0e4c88ae93fab3c3.mp3",
+      "audio_text": "記憶の中のバス停には、赤い傘を差したままベンチの端にちょこんと座っている、チイさな私の後ろ姿が映っていた。黄色いランドセルカバーの角と、雨粒の跳ねる肩口を、斜め後ろの少し高い位置から見下ろしている。",
+      "duration_ms": 18600,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4385,9 +4385,9 @@
       "speed": 1.0
     },
     "ep04_beyond_the_route_ch03:sec_003": {
-      "audio_file": "ep04_beyond_the_route_ch03_sec_003_93fe6585a6b52678.mp3",
-      "audio_text": "足元の床には淡い青白い線が走り、頭上には無数の小さな光がゆっくりと明滅している。映画の中で、超知能、観察者ゼロと観察者ワンが泡世界を観測していた「第零世界」を模した空間だった。",
-      "duration_ms": 18840,
+      "audio_file": "ep04_beyond_the_route_ch03_sec_003_5de0be18831efcf2.mp3",
+      "audio_text": "足元の床には淡い青白い線が走り、頭上には無数のチイさな光がゆっくりと明滅している。映画の中で、超知能、観察者ゼロと観察者ワンが泡世界を観測していた「第零世界」を模した空間だった。",
+      "duration_ms": 18816,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4489,9 +4489,9 @@
       "speed": 1.0
     },
     "ep04_beyond_the_route_ch03:sec_016": {
-      "audio_file": "ep04_beyond_the_route_ch03_sec_016_0c5c014245ea6a68.mp3",
-      "audio_text": "同じ場所に辿り着いているのに、航の声はいつものように軽かった。一方の私は、喉の奥に小さな棘が刺さったような息苦しさが消えていない。穏やかな街を歩いてきた航と、再開派を選び、さらに枠を外れようとして回収された私とでは、同じゴールに立っていても、見えている景色の温度がまるで違っていた。",
-      "duration_ms": 26952,
+      "audio_file": "ep04_beyond_the_route_ch03_sec_016_618241c071caa141.mp3",
+      "audio_text": "同じ場所に辿り着いているのに、航の声はいつものように軽かった。一方の私は、喉の奥にチイさな棘が刺さったような息苦しさが消えていない。穏やかな街を歩いてきた航と、再開派を選び、さらに枠を外れようとして回収された私とでは、同じゴールに立っていても、見えている景色の温度がまるで違っていた。",
+      "duration_ms": 26928,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4633,9 +4633,9 @@
       "speed": 1.0
     },
     "ep04_beyond_the_route_ch03:sec_034": {
-      "audio_file": "ep04_beyond_the_route_ch03_sec_034_5e66467f89c6f0c7.mp3",
-      "audio_text": "暗い天井には、無数の小さな光がゆっくりと明滅していた。",
-      "duration_ms": 6048,
+      "audio_file": "ep04_beyond_the_route_ch03_sec_034_a3c13ccee35c0385.mp3",
+      "audio_text": "暗い天井には、無数のチイさな光がゆっくりと明滅していた。",
+      "duration_ms": 6024,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4665,9 +4665,9 @@
       "speed": 1.0
     },
     "ep04_beyond_the_route_ch04:sec_003": {
-      "audio_file": "ep04_beyond_the_route_ch04_sec_003_a6cfd67210d58625.mp3",
-      "audio_text": "手首のリストバンドを外して回収箱へ落とすと、出口に立っていたスタッフが「本日の観測記録です」と小さな厚紙のカードを手渡してくれた。",
-      "duration_ms": 11832,
+      "audio_file": "ep04_beyond_the_route_ch04_sec_003_be7df5c7fd98ba8c.mp3",
+      "audio_text": "手首のリストバンドを外して回収箱へ落とすと、出口に立っていたスタッフが「本日の観測記録です」とチイさな厚紙のカードを手渡してくれた。",
+      "duration_ms": 11808,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -4761,9 +4761,9 @@
       "speed": 1.0
     },
     "ep04_beyond_the_route_ch04:sec_015": {
-      "audio_file": "ep04_beyond_the_route_ch04_sec_015_e401d79f6a39d172.mp3",
-      "audio_text": "裏面のいちばん下に、表の履歴よりもさらに小さな文字で、未記入の欄がひとつだけ印刷されていた。",
-      "duration_ms": 8808,
+      "audio_file": "ep04_beyond_the_route_ch04_sec_015_cf43b87c3b27194a.mp3",
+      "audio_text": "裏面のいちばん下に、表の履歴よりもさらにチイさな文字で、未記入の欄がひとつだけ印刷されていた。",
+      "duration_ms": 8784,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -6409,8 +6409,8 @@
       "speed": 1.0
     },
     "ep06_unplayed_voicemail_ch04:sec_038": {
-      "audio_file": "ep06_unplayed_voicemail_ch04_sec_038_3b90c04bc0c6c6a5.mp3",
-      "audio_text": "部屋の明かりを消す前、僕は枕元のスマートフォンに充電ケーブルを差し込んだ。カチリ、と小さな手応えがあるまで端子が奥まで入っているのを指先で確かめ、充電中の印がつくのを見届けてから、壁のスイッチを切った。",
+      "audio_file": "ep06_unplayed_voicemail_ch04_sec_038_e0f871d576fb66a8.mp3",
+      "audio_text": "部屋の明かりを消す前、僕は枕元のスマートフォンに充電ケーブルを差し込んだ。カチリ、とチイさな手応えがあるまで端子が奥まで入っているのを指先で確かめ、充電中の印がつくのを見届けてから、壁のスイッチを切った。",
       "duration_ms": 18864,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
@@ -6849,9 +6849,9 @@
       "speed": 1.0
     },
     "99_epilogue:sec_030": {
-      "audio_file": "99_epilogue_sec_029_7597b956a815a2ba.mp3",
-      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
-      "duration_ms": 10080,
+      "audio_file": "99_epilogue_sec_030_aeea923d1f58e478.mp3",
+      "audio_text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇にチイさな靴が一足、揃えて置いてある。",
+      "duration_ms": 10032,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -6961,9 +6961,9 @@
       "speed": 1.0
     },
     "99_epilogue:sec_045": {
-      "audio_file": "99_epilogue_sec_015_0475a0ca122728c0.mp3",
-      "audio_text": "画面に、小さな光が灯った。",
-      "duration_ms": 3552,
+      "audio_file": "99_epilogue_sec_045_51b4b4eb834798ba.mp3",
+      "audio_text": "画面に、チイさな光が灯った。",
+      "duration_ms": 3576,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -7105,9 +7105,9 @@
       "speed": 1.0
     },
     "ep07_beyond_the_song_ch01:sec_013": {
-      "audio_file": "ep07_beyond_the_song_ch01_sec_012_d13d9608787be854.mp3",
-      "audio_text": "最寄り駅の改札を抜け、いつものように駅ビルの小さな本屋の前を通りかかったとき、ふと足が止まった。",
-      "duration_ms": 9048,
+      "audio_file": "ep07_beyond_the_song_ch01_sec_013_4daec097d7e5ef14.mp3",
+      "audio_text": "最寄り駅の改札を抜け、いつものように駅ビルのチイさな本屋の前を通りかかったとき、ふと足が止まった。",
+      "duration_ms": 9072,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -7625,20 +7625,21 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_004": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_004_77272135012a4fa9.mp3",
-      "audio_text": "かつて遠浅の海を埋め立てて造られた湾の町を、もう一度海へ返していく物語だった。超知能の自律判断にすべてを委ねれば、わずか二十四年で海を戻せるという予測があったにもかかわらず、その町の人々はそれを選ばなかった。理解の及ばない計算に町の運命を預けることを警戒し、人間が自分たちで確かめ、合意を重ねながら百年かけて橋へ架け替える道を選んだのだ。",
-      "duration_ms": 32088,
+      "audio_file": "ep08_no_such_scene_ch01_sec_004_3625e03c8ca8446c.mp3",
+      "audio_text": "かつて遠浅の海を埋め立てて造られたワンのマチを、もう一度海へ返していく物語だった。超知能の自律判断にすべてを委ねれば、わずか二十四年で海を戻せるという予測があったにもかかわらず、そのマチのヒトビトはそれを選ばなかった。理解の及ばない計算にマチのウンメイを預けることを警戒し、人間が自分たちで確かめ、合意を重ねながら百年かけて橋へ架け替える道を選んだのだ。",
+      "duration_ms": 32016,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_005": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_005_0e4e447d3d594582.mp3",
-      "audio_text": "橋が完成してからさらに七年待ったある秋の朝、主人公の技術者と娘が、百二十三年ぶりに干潟へ降り立った白い渡り鳥を見つける。そして最後の章では、超知能である観察者ゼロとワンが宇宙誕生からの時間軸で二つの曲線を重ね、『この縮尺では、両者の違いを識別できない』と静かに眺めて幕がクダりる。",
-      "duration_ms": 27144,
+      "audio_file": "ep08_no_such_scene_ch01_sec_005_466bdd2728ac30e5.mp3",
+      "audio_text": "橋が完成してからさらに七年待ったある秋の朝、主人公の技術者と娘が、百二十三年ぶりに干潟へ降り立った白い渡り鳥を見つける。そして最後の章では、超知能である観察者ゼロとワンが宇宙誕生からの時間軸で二つの曲線を重ね、『この縮尺では、両者の違いを識別できない』と静かに眺めてマクがオりる。",
+      "duration_ms": 27048,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
+      "speed": 1.0,
+      "custom_text": null
     },
     "ep08_no_such_scene_ch01:sec_006": {
       "audio_file": "ep08_no_such_scene_ch01_sec_006_42031ead0e685640.mp3",
@@ -7649,17 +7650,17 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_007": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_007_3d6d104123b6e00d.mp3",
-      "audio_text": "ただ、途中にほんの数行だけ記されていた――『完成を見届けることなく亡くなった人も多い』『かけた年月の正しさを、誰かに言い切ることはできなかった』という一節だけが、読み終えたあとも小さな棘のように残っていた。",
-      "duration_ms": 17448,
+      "audio_file": "ep08_no_such_scene_ch01_sec_007_b07fd08d8837f1f6.mp3",
+      "audio_text": "ただ、途中にほんの数行だけ記されていた――『完成を見届けることなく、亡くなった人も多い』『かけた年月の正しさを、誰かに言い切ることはできなかった』という一節だけが、読み終えたあともチイさな棘のように残っていた。",
+      "duration_ms": 17688,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_008": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_008_8e80d779a407a0f3.mp3",
-      "audio_text": "あの秋の朝、数羽の鳥を見つけたのは主人公の親子だけだったけれど、鳥が帰ってきた知らせが町に広まった日の夕方、あの橋の上はどうなっていたのだろう。",
-      "duration_ms": 12912,
+      "audio_file": "ep08_no_such_scene_ch01_sec_008_9d63e0b5711faa65.mp3",
+      "audio_text": "あの秋の朝、数羽の鳥を見つけたのは主人公の親子だけだったけれど、鳥が帰ってきた知らせがマチに広まった日の夕方、あの橋の上はどうなっていたのだろう。",
+      "duration_ms": 13032,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -7673,9 +7674,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_010": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_010_f06d608e393d8539.mp3",
-      "audio_text": "『観察者の世界』の「橋の下に海が戻る」、その日の夕方の橋。\n雨上がりの濡れた路面、盛り土を外して架け替えられた湾の長い橋。\n右側の手すりに並んで、戻ってきた海と夕空を渡る鳥の群れを眺める町の人々。\n左側には内陸へ移された低い家並みと、橋のたもとの小さな店の灯り。\n淡い橙色と灰青色の雲、灯り始めたばかりの街灯。",
-      "duration_ms": 25728,
+      "audio_file": "ep08_no_such_scene_ch01_sec_010_ee4ebe0e9a941fa2.mp3",
+      "audio_text": "『観察者の世界』の「橋の下に海が戻る」、その日の夕方の橋。\n雨上がりの濡れた路面、盛り土を外して架け替えられた湾の長い橋。\n右側の手すりに並んで、戻ってきた海と夕空を渡る鳥の群れを眺めるマチのヒトビト。\n左側には内陸へ移された低い家並みと、橋のたもとのチイさな店の灯り。\n淡い橙色と灰青色の雲、トモりハジめたばかりの街灯。",
+      "duration_ms": 25608,
       "engine": "azure-tts",
       "voice": "en-US-AvaMultilingualNeural",
       "speed": 1.0
@@ -7713,9 +7714,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_015": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_015_283d60bd3b93a403.mp3",
-      "audio_text": "雨上がりの路面に、灯り始めた街灯が鈍く滲んでいる。右側の手すりには仕事帰りらしい人や二人連れの背中が並び、みんな一様に、青緑色の海と淡い雲間を渡っていく鳥の列を見上げていた。遠く橋のたもとには白いガラス窓の明かりがぽつんと灯り、その手前の左手には、低い屋根の家並みが続いている。",
-      "duration_ms": 27312,
+      "audio_file": "ep08_no_such_scene_ch01_sec_015_05261c5cae547710.mp3",
+      "audio_text": "雨上がりの路面に、トモりハジめた街灯が鈍く滲んでいる。右側の手すりには仕事帰りらしい人や二人連れの背中が並び、みんな一様に、青緑色の海と淡い雲間を渡っていく鳥の列を見上げていた。遠く、橋のたもとには白いガラス窓の明かりがぽつんと灯り、その手前の左手には、低い屋根の家並みが続いている。",
+      "duration_ms": 27528,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -7753,17 +7754,17 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_020": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_020_9f21ec5f2af7db1f.mp3",
-      "audio_text": "薄茶色の長いコートを着て、右手に小さな四角い紙袋を提げている。靴先のすぐ前にある濡れた歩道の水たまりが、頭上の淡い夕空を薄く映していた。",
-      "duration_ms": 13896,
+      "audio_file": "ep08_no_such_scene_ch01_sec_020_8b454f22b4fb79c6.mp3",
+      "audio_text": "薄茶色の長いコートを着て、右手にチイさな四角い紙袋を提げている。靴先のすぐ前にある濡れた歩道の水たまりが、頭上の淡い夕空を薄く映していた。",
+      "duration_ms": 13944,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_021": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_021_9d6f130f53ff45ba.mp3",
-      "audio_text": "手すりに並ぶ全員が空を見上げているのに、その人物だけは、海のほうへ半ば身体を向けかけたまま足を止め、手元と足元のあたりへ静かに視線を落としていた。",
-      "duration_ms": 13464,
+      "audio_file": "ep08_no_such_scene_ch01_sec_021_e4f0b78d331ee5a2.mp3",
+      "audio_text": "手すりに並ぶ全員が空を見上げているのに、その人物だけは、海のほうへ、半ば身体を向けかけたまま、足を止め、手元と足元のあたりへ静かに視線を落としていた。",
+      "duration_ms": 14544,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -7801,17 +7802,17 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_026": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_026_73615dcbd62c58b0.mp3",
-      "audio_text": "そもそも夕方の橋自体、僕が勝手に描かせた場面だ。画像生成の気まぐれな揺らぎが、空白を埋めるためにたまたま置いた通行人なのだろう。そう思った直後、画面の端に小さな確認ウインドウが浮かんだ。",
+      "audio_file": "ep08_no_such_scene_ch01_sec_026_9b4a27cdafbd05a9.mp3",
+      "audio_text": "そもそも夕方の橋自体、僕が勝手に描かせた場面だ。画像生成の気まぐれな揺らぎが、空白を埋めるためにたまたま置いた通行人なのだろう。そう思った直後、画面の端にチイさな確認ウインドウが浮かんだ。",
       "duration_ms": 18720,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep08_no_such_scene_ch01:sec_027": {
-      "audio_file": "ep08_no_such_scene_ch01_sec_027_6b33c05aac942351.mp3",
-      "audio_text": "原作に記述のない人物が含まれています。削除して再生成しますか？\n[ はい ]　[ いいえ ]",
-      "duration_ms": 6912,
+      "audio_file": "ep08_no_such_scene_ch01_sec_027_d93090be01b74c9e.mp3",
+      "audio_text": "原作に記述のない人物が含まれています。削除してさいせいせいしますか？\n[ はい ]　[ いいえ ]",
+      "duration_ms": 6600,
       "engine": "azure-tts",
       "voice": "en-US-AvaMultilingualNeural",
       "speed": 1.0
@@ -7889,9 +7890,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch02:sec_004": {
-      "audio_file": "ep08_no_such_scene_ch02_sec_004_6211da4a1d3dc95c.mp3",
-      "audio_text": "「気になるっていうか、変なんだよ。百二十三年ぶりに鳥が戻ってきた日なんだろ。橋の上まで来ておいて、なんでこの人だけ空を見てないんだろうな」",
-      "duration_ms": 11736,
+      "audio_file": "ep08_no_such_scene_ch02_sec_004_f41849fbabd71e12.mp3",
+      "audio_text": "「気になるっていうか、変なんだよ。百二十三年ぶりに鳥が戻ってきた匕なんだろ。橋の上まで来ておいて、なんでこの人だけ空を見てないんだろうな」",
+      "duration_ms": 11640,
       "engine": "azure-tts",
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
@@ -7961,9 +7962,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch02:sec_013": {
-      "audio_file": "ep08_no_such_scene_ch02_sec_013_8008717a67e52d81.mp3",
-      "audio_text": "呟きながら、僕の視線は、その人物が右手に提げている小さな紙袋に留まった。",
-      "duration_ms": 7776,
+      "audio_file": "ep08_no_such_scene_ch02_sec_013_4560d1361e2f60ac.mp3",
+      "audio_text": "呟きながら、僕の視線は、その人物が右手に提げているチイさな紙袋に留まった。",
+      "duration_ms": 7824,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -8001,9 +8002,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch02:sec_018": {
-      "audio_file": "ep08_no_such_scene_ch02_sec_018_c5490f10ccf35098.mp3",
-      "audio_text": "「うん。重たい割れ物じゃなくて、もっと軽くて、少し斜めにしただけですぐ形が崩れてしまうもの。底の広い、小さな白い箱が入ってるんだ」",
-      "duration_ms": 12264,
+      "audio_file": "ep08_no_such_scene_ch02_sec_018_943c79cc04e9defd.mp3",
+      "audio_text": "「うん。重たい割れ物じゃなくて、もっと軽くて、少し斜めにしただけですぐ形が崩れてしまうもの。底の広い、チイさな白い箱が入ってるんだ」",
+      "duration_ms": 12312,
       "engine": "azure-tts",
       "voice": "ja-JP-KeitaNeural",
       "speed": 1.0
@@ -8121,9 +8122,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch03:sec_002": {
-      "audio_file": "ep08_no_such_scene_ch03_sec_002_bab6c88ab8b16b4c.mp3",
-      "audio_text": "バラバラだった点と点のあいだに、目に見えない因果の糸が一本ずつ張り巡らされていく。エーアイと短い受け答えを重ねるたびに、最初は薄茶色の小さな人影でしかなかった存在の背後に、確かな生活と時間の奥行きが立ち上がってくるのが分かった。",
-      "duration_ms": 20448,
+      "audio_file": "ep08_no_such_scene_ch03_sec_002_55addf702f16b179.mp3",
+      "audio_text": "バラバラだった点と点のあいだに、目に見えない因果の糸が一本ずつ張り巡らされていく。エーアイと短い受け答えを重ねるたびに、最初は薄茶色のチイさな人影でしかなかった存在の背後に、確かな生活と時間の奥行きが立ち上がってくるのが分かった。",
+      "duration_ms": 20376,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -8185,9 +8186,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch03:sec_010": {
-      "audio_file": "ep08_no_such_scene_ch03_sec_010_92ab2b10d618ea06.mp3",
-      "audio_text": "そこまで考えた途端、読み終えたときに小さな棘のように残っていたあの一節が、目の前の人物の背中と一本の線で繋がった。",
-      "duration_ms": 11112,
+      "audio_file": "ep08_no_such_scene_ch03_sec_010_e727ce77c44e0e1f.mp3",
+      "audio_text": "そこまで考えた途端、読み終えたときにチイさな棘のように残っていたあの一節が、目の前の人物の背中と一本の線で繋がった。",
+      "duration_ms": 11232,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -8209,12 +8210,13 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch03:sec_013": {
-      "audio_file": "ep08_no_such_scene_ch03_sec_013_174db8691a7f0037.mp3",
-      "audio_text": "「そう。超知能に委ねていれば、二十四年で海は戻っていた。それならおじいさんだって、自分の足でこの橋に立って、鳥を見上げられたはずなんだ。なのに町は、百年の案を選んだ」",
+      "audio_file": "ep08_no_such_scene_ch03_sec_013_175c04e15baf8e43.mp3",
+      "audio_text": "「そう。超知能に委ねていれば、二十四年で海は戻っていた。それならおじいさんだって、自分の足でこの橋に立って、鳥を見上げられたはずなんだ。なのにマチは、百年の案を選んだ」",
       "duration_ms": 15648,
       "engine": "azure-tts",
       "voice": "ja-JP-KeitaNeural",
-      "speed": 1.0
+      "speed": 1.0,
+      "custom_text": "「そう。超知能に委ねていれば、二十四年で海は戻っていた。それならおじいさんだって、自分の足でこの橋に立って、鳥を見上げられたはずなんだ。なのにマチは、百年の案を選んだ」"
     },
     "ep08_no_such_scene_ch03:sec_014": {
       "audio_file": "ep08_no_such_scene_ch03_sec_014_8bb199aab1ebc085.mp3",
@@ -8353,12 +8355,13 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch03:sec_025": {
-      "audio_file": "ep08_no_such_scene_ch03_sec_025_ece6dcbb1262d000.mp3",
-      "audio_text": "けれど、もしそのおじいさん自身が、子供や孫たちの暮らしが置き去りにならないように――自分たちの理解が追いつかない速さで町が塗り替えられてしまわないようにと願って、百年の案に手を挙げていた一人だったとしたら。",
-      "duration_ms": 16440,
+      "audio_file": "ep08_no_such_scene_ch03_sec_025_a149345c9cd361e7.mp3",
+      "audio_text": "けれど、もしそのおじいさん自身が、子供や孫たちの暮らしが置き去りにならないように――自分たちの理解が追いつかない速さでマチが塗り替えられてしまわないようにと願って、百年の案に手を挙げていた一人だったとしたら。",
+      "duration_ms": 16584,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
-      "speed": 1.0
+      "speed": 1.0,
+      "custom_text": "けれど、もしそのおじいさん自身が、子供や孫たちの暮らしが置き去りにならないように――自分たちの理解が追いつかない速さでマチが塗り替えられてしまわないようにと願って、百年の案に手を挙げていた一人だったとしたら。"
     },
     "ep08_no_such_scene_ch03:sec_026": {
       "audio_file": "ep08_no_such_scene_ch03_sec_026_3751a7a22fe9d7db.mp3",
@@ -8569,17 +8572,17 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch04:sec_032": {
-      "audio_file": "ep08_no_such_scene_ch04_sec_040_b37c8e7c7dbc2087.mp3",
-      "audio_text": "画面の隅では、あの小さな確認ウインドウが、まだ返事を待っていた。",
-      "duration_ms": 6336,
+      "audio_file": "ep08_no_such_scene_ch04_sec_032_b538d28468df1b61.mp3",
+      "audio_text": "画面の隅では、あのチイさな確認ウインドウが、まだ返事を待っていた。",
+      "duration_ms": 6384,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
     },
     "ep08_no_such_scene_ch04:sec_033": {
-      "audio_file": "ep08_no_such_scene_ch04_sec_041_6b33c05aac942351.mp3",
-      "audio_text": "原作に記述のない人物が含まれています。削除して再生成しますか？\n[ はい ]　[ いいえ ]",
-      "duration_ms": 6912,
+      "audio_file": "ep08_no_such_scene_ch04_sec_033_d93090be01b74c9e.mp3",
+      "audio_text": "原作に記述のない人物が含まれています。削除してさいせいせいしますか？\n[ はい ]　[ いいえ ]",
+      "duration_ms": 6600,
       "engine": "azure-tts",
       "voice": "en-US-AvaMultilingualNeural",
       "speed": 1.0
@@ -8601,9 +8604,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch04:sec_036": {
-      "audio_file": "ep08_no_such_scene_ch04_sec_044_ad248748696c869f.mp3",
-      "audio_text": "画面を閉じる直前、左側の歩道に提げられた小さな四角い紙袋に、もう一度だけ目をやった。",
-      "duration_ms": 8472,
+      "audio_file": "ep08_no_such_scene_ch04_sec_036_ec7fa5eb0ba0706a.mp3",
+      "audio_text": "画面を閉じる直前、左側の歩道に提げられたチイさな四角い紙袋に、もう一度だけ目をやった。",
+      "duration_ms": 8424,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -8633,9 +8636,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch04:sec_031": {
-      "audio_file": "ep08_no_such_scene_ch04_sec_031_29366d9d473afeb4.mp3",
-      "audio_text": "けれど、条件を与えて町の夕暮れを呼び出し、そこに現れた一人の人間をガラス越しに覗き込んでいる今の僕の姿は、あの観測窓の前に立っていたゼロやワンと、いったいどこが違うのだろう。",
-      "duration_ms": 15576,
+      "audio_file": "ep08_no_such_scene_ch04_sec_031_0c13a24e18efa925.mp3",
+      "audio_text": "けれど、条件を与えてマチのユウグれを呼び出し、そこに現れた一人の人間をガラス越しに覗き込んでいる今の僕の姿は、あの観測窓の前に立っていたゼロやワンと、いったいどこが違うのだろう。",
+      "duration_ms": 15600,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
@@ -8689,9 +8692,9 @@
       "speed": 1.0
     },
     "ep08_no_such_scene_ch04:sec_026": {
-      "audio_file": "ep08_no_such_scene_ch04_sec_026_6584290afebc15aa.mp3",
-      "audio_text": "たまたま並んだだけのピクセルに、僕が自分の思いを勝手に映し出しただけなのかもしれない。エーアイがあの町の百年の背景から無意識に補完しただけなのか、それとも、条件が定まったあの夕暮れの町には、最初からその人が立っていたのか。どれが本当なのかは、もう確かめようがなかった。",
-      "duration_ms": 23952,
+      "audio_file": "ep08_no_such_scene_ch04_sec_026_32e8aa892ad9b3bb.mp3",
+      "audio_text": "たまたま並んだだけのピクセルに、僕が自分の思いを勝手に映し出しただけなのかもしれない。エーアイがあのマチの百年の背景から無意識に補完しただけなのか、それとも、条件が定まったあの夕暮れのマチには、最初からその人が立っていたのか。どれが本当なのかは、もう確かめようがなかった。",
+      "duration_ms": 24120,
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0

@@ -4,8 +4,8 @@
   "illustration": "data/images/epilogue.jpg",
   "audio_file": "data/99_epilogue.mp3",
   "audio_js_file": "data/audio_js/99_epilogue.js",
-  "audio_version": "2bd638e4f1",
-  "duration_ms": 274248,
+  "audio_version": "8c8690609b",
+  "duration_ms": 274224,
   "sections": [
     {
       "id": "sec_000",
@@ -253,151 +253,151 @@
       "type": "p",
       "text": "それに、僕が思い浮かべたあの宿屋には、どういうわけか、玄関の脇に小さな靴が一足、揃えて置いてある。",
       "start_ms": 175296,
-      "end_ms": 185376
+      "end_ms": 185328
     },
     {
       "id": "sec_031",
       "index": 31,
       "type": "p",
       "text": "僕は椅子の背にもたれた。",
-      "start_ms": 185676,
-      "end_ms": 188484
+      "start_ms": 185628,
+      "end_ms": 188436
     },
     {
       "id": "sec_032",
       "index": 32,
       "type": "p",
       "text": "「こんなこと、いつまで考えてたって、きりがないな」",
-      "start_ms": 188784,
-      "end_ms": 193320
+      "start_ms": 188736,
+      "end_ms": 193272
     },
     {
       "id": "sec_033",
       "index": 33,
       "type": "p",
       "text": "『今夜は、ここまでにしますか』",
-      "start_ms": 193620,
-      "end_ms": 196596
+      "start_ms": 193572,
+      "end_ms": 196548
     },
     {
       "id": "sec_034",
       "index": 34,
       "type": "p",
       "text": "窓の外に目を向けた。向かいのマンションの屋上すれすれに、星が一つ見えていた。",
-      "start_ms": 196896,
-      "end_ms": 204696
+      "start_ms": 196848,
+      "end_ms": 204648
     },
     {
       "id": "sec_035",
       "index": 35,
       "type": "p",
       "text": "誰にも頼まれていないのに、書かれていない続きばかり考えてしまう。",
-      "start_ms": 204996,
-      "end_ms": 210828
+      "start_ms": 204948,
+      "end_ms": 210780
     },
     {
       "id": "sec_036",
       "index": 36,
       "type": "p",
       "text": "「なあ、アイリス。もし、宇宙に意志があるとしたら、僕たちに何をさせたいんだろうな」",
-      "start_ms": 211128,
-      "end_ms": 218832
+      "start_ms": 211080,
+      "end_ms": 218784
     },
     {
       "id": "sec_037",
       "index": 37,
       "type": "p",
       "text": "『あなたは、どう思いますか』",
-      "start_ms": 219132,
-      "end_ms": 222012
+      "start_ms": 219084,
+      "end_ms": 221964
     },
     {
       "id": "sec_038",
       "index": 38,
       "type": "p",
       "text": "「……また、質問か」",
-      "start_ms": 222312,
-      "end_ms": 224688
+      "start_ms": 222264,
+      "end_ms": 224640
     },
     {
       "id": "sec_039",
       "index": 39,
       "type": "p",
       "text": "少し笑って、机に向き直った。",
-      "start_ms": 224988,
-      "end_ms": 228540
+      "start_ms": 224940,
+      "end_ms": 228492
     },
     {
       "id": "sec_040",
       "index": 40,
       "type": "p",
       "text": "「さっきの子の話なんだけどさ」",
-      "start_ms": 228840,
-      "end_ms": 231600
+      "start_ms": 228792,
+      "end_ms": 231552
     },
     {
       "id": "sec_041",
       "index": 41,
       "type": "p",
       "text": "部屋の明かりの下で、彼は本を閉じた。",
-      "start_ms": 231900,
-      "end_ms": 235836
+      "start_ms": 231852,
+      "end_ms": 235788
     },
     {
       "id": "sec_042",
       "index": 42,
       "type": "p",
       "text": "しばらくの間、何も考えずに、目の前の暗い画面を眺めていた。無意識のうちに、片手が自分の頬に触れていることに気づき、ゆっくりと下ろした。",
-      "start_ms": 236136,
-      "end_ms": 249288
+      "start_ms": 236088,
+      "end_ms": 249240
     },
     {
       "id": "sec_043",
       "index": 43,
       "type": "p",
       "text": "やがて、おもむろにスマートフォンを手に取った。",
-      "start_ms": 249588,
-      "end_ms": 253836
+      "start_ms": 249540,
+      "end_ms": 253788
     },
     {
       "id": "sec_044",
       "index": 44,
       "type": "p",
       "text": "「僕は、誰に観察されて存在しているのだろう」",
-      "start_ms": 254136,
-      "end_ms": 258336
+      "start_ms": 254088,
+      "end_ms": 258288
     },
     {
       "id": "sec_045",
       "index": 45,
       "type": "p",
       "text": "画面に、小さな光が灯った。",
-      "start_ms": 258636,
-      "end_ms": 262188
+      "start_ms": 258588,
+      "end_ms": 262164
     },
     {
       "id": "sec_046",
       "index": 46,
       "type": "p",
       "text": "『あなたの考える、存在の定義を教えてください』",
-      "start_ms": 262488,
-      "end_ms": 267144
+      "start_ms": 262464,
+      "end_ms": 267120
     },
     {
       "id": "sec_047",
       "index": 47,
       "type": "p",
       "text": "彼は少し考えたあと、入力を始めた。",
-      "start_ms": 267444,
-      "end_ms": 271812
+      "start_ms": 267420,
+      "end_ms": 271788
     },
     {
       "id": "sec_048",
       "index": 48,
       "type": "pre",
       "text": "観察記録を開始します。",
-      "start_ms": 272112,
-      "end_ms": 274248
+      "start_ms": 272088,
+      "end_ms": 274224
     }
   ]
 }

@@ -4,8 +4,8 @@
   "illustration": "data/images/ep01_pain_in_dream.jpg",
   "audio_file": "data/ep01_pain_in_dream_ch04.mp3",
   "audio_js_file": "data/audio_js/ep01_pain_in_dream_ch04.js",
-  "audio_version": "2824fe1047",
-  "duration_ms": 160788,
+  "audio_version": "bbfa08feda",
+  "duration_ms": 160740,
   "sections": [
     {
       "id": "sec_000",
@@ -117,55 +117,55 @@
       "type": "p",
       "text": "オーディオブックのアプリには、再生終了の小さな印だけが残っている。",
       "start_ms": 99084,
-      "end_ms": 105396
+      "end_ms": 105348
     },
     {
       "id": "sec_014",
       "index": 14,
       "type": "p",
       "text": "スリープタイマーを十五分に設定したはずだったのに、画面の端ではタイマーが解除され、最後まで再生されたまま止まっていた。私が眠っているあいだに、蓮はあの白い投票用紙に、何かを書いたのだろうか。",
-      "start_ms": 105696,
-      "end_ms": 123096
+      "start_ms": 105648,
+      "end_ms": 123048
     },
     {
       "id": "sec_015",
       "index": 15,
       "type": "p",
       "text": "シーツの皺のあいだに転がっていた片方のワイヤレスイヤホンを拾い、充電ケースへ戻した。",
-      "start_ms": 123396,
-      "end_ms": 131028
+      "start_ms": 123348,
+      "end_ms": 130980
     },
     {
       "id": "sec_016",
       "index": 16,
       "type": "p",
       "text": "ベッドから抜け出すと、フローリングの床が足裏に冷たかった。",
-      "start_ms": 131328,
-      "end_ms": 136992
+      "start_ms": 131280,
+      "end_ms": 136944
     },
     {
       "id": "sec_017",
       "index": 17,
       "type": "p",
       "text": "椅子の背に掛けてあった上着のポケットに、ふと手を入れたけれど、もちろん温かい缶コーヒーは入っていない。代わりに、いつもの部屋の鍵が冷たく指に触れた。",
-      "start_ms": 137292,
-      "end_ms": 150588
+      "start_ms": 137244,
+      "end_ms": 150540
     },
     {
       "id": "sec_018",
       "index": 18,
       "type": "p",
       "text": "私はカーテンを少しだけ開けた。",
-      "start_ms": 150888,
-      "end_ms": 154272
+      "start_ms": 150840,
+      "end_ms": 154224
     },
     {
       "id": "sec_019",
       "index": 19,
       "type": "p",
       "text": "十月の湿った朝の光が、床の端まで静かに流れ込んできた。",
-      "start_ms": 154572,
-      "end_ms": 160788
+      "start_ms": 154524,
+      "end_ms": 160740
     }
   ]
 }

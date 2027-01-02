@@ -4,8 +4,8 @@
   "illustration": "data/images/ep07_candidate_wooden_genkan.jpg",
   "audio_file": "data/ep07_beyond_the_song_ch01.mp3",
   "audio_js_file": "data/audio_js/ep07_beyond_the_song_ch01.js",
-  "audio_version": "96b9389866",
-  "duration_ms": 225144,
+  "audio_version": "4048236d6a",
+  "duration_ms": 225168,
   "sections": [
     {
       "id": "sec_ep",
@@ -125,55 +125,55 @@
       "type": "p",
       "text": "最寄り駅の改札を抜け、いつものように駅ビルの小さな本屋の前を通りかかったとき、ふと足が止まった。",
       "start_ms": 158928,
-      "end_ms": 167976
+      "end_ms": 168000
     },
     {
       "id": "sec_014",
       "index": 14,
       "type": "p",
       "text": "入口近くの平積みコーナーに、分厚い文庫本が並んでいた。『観察者の世界』。タイトルだけは、ネットやSNSで何度か目にしたことがある。",
-      "start_ms": 168276,
-      "end_ms": 181332
+      "start_ms": 168300,
+      "end_ms": 181356
     },
     {
       "id": "sec_015",
       "index": 15,
       "type": "p",
       "text": "視線が吸い寄せられたのは、その表紙に巻かれた青い帯の文字だった。",
-      "start_ms": 181632,
-      "end_ms": 187656
+      "start_ms": 181656,
+      "end_ms": 187680
     },
     {
       "id": "sec_016",
       "index": 16,
       "type": "pre",
       "text": "映画版『観察者の世界』主題歌、ロングヒット中！",
-      "start_ms": 187956,
-      "end_ms": 192540
+      "start_ms": 187980,
+      "end_ms": 192564
     },
     {
       "id": "sec_017",
       "index": 17,
       "type": "p",
       "text": "その下に小さく印刷されていたのは、ほんの数分前まで僕がイヤホンで聴いていた、あの曲のタイトルだった。",
-      "start_ms": 192840,
-      "end_ms": 201936
+      "start_ms": 192864,
+      "end_ms": 201960
     },
     {
       "id": "sec_018",
       "index": 18,
       "type": "p",
       "text": "「……これ、映画の主題歌だったのか」",
-      "start_ms": 202236,
-      "end_ms": 205428
+      "start_ms": 202260,
+      "end_ms": 205452
     },
     {
       "id": "sec_019",
       "index": 19,
       "type": "p",
       "text": "思わず小さく呟いて、僕は帯の文字をもう一度見直した。原作小説も映画も、まだ一度も触れたことがない。それなのに、僕がこの半年ずっと支えられてきたあの曲は、この物語のために書かれたものだったのだ。",
-      "start_ms": 205728,
-      "end_ms": 225144
+      "start_ms": 205752,
+      "end_ms": 225168
     }
   ]
 }
