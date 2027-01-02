@@ -345,6 +345,46 @@
       "audio_version": "076a96f3b0"
     },
     {
+      "id": "ep09_unwritten_line_ch01",
+      "title": "まだ書かれていない一行 - 第1章 何を書こうとしていたのか",
+      "audio_file": "data/ep09_unwritten_line_ch01.mp3",
+      "data_file": "data/ep09_unwritten_line_ch01.json",
+      "duration_ms": 232164,
+      "illustration": "data/images/ep09_candidate_observation_window.jpg",
+      "audio_js_file": "data/audio_js/ep09_unwritten_line_ch01.js",
+      "audio_version": "333eb167a6"
+    },
+    {
+      "id": "ep09_unwritten_line_ch02",
+      "title": "まだ書かれていない一行 - 第2章 勝手に動き出す人々",
+      "audio_file": "data/ep09_unwritten_line_ch02.mp3",
+      "data_file": "data/ep09_unwritten_line_ch02.json",
+      "duration_ms": 270912,
+      "illustration": "data/images/ep09_candidate_observation_window.jpg",
+      "audio_js_file": "data/audio_js/ep09_unwritten_line_ch02.js",
+      "audio_version": "0fe001ccc4"
+    },
+    {
+      "id": "ep09_unwritten_line_ch03",
+      "title": "まだ書かれていない一行 - 第3章 最後の登場人物",
+      "audio_file": "data/ep09_unwritten_line_ch03.mp3",
+      "data_file": "data/ep09_unwritten_line_ch03.json",
+      "duration_ms": 363504,
+      "illustration": "data/images/ep09_candidate_observation_window.jpg",
+      "audio_js_file": "data/audio_js/ep09_unwritten_line_ch03.js",
+      "audio_version": "b6ccb6ad6c"
+    },
+    {
+      "id": "ep09_unwritten_line_ch04",
+      "title": "まだ書かれていない一行 - 第4章 空白",
+      "audio_file": "data/ep09_unwritten_line_ch04.mp3",
+      "data_file": "data/ep09_unwritten_line_ch04.json",
+      "duration_ms": 215844,
+      "illustration": "data/images/ep09_candidate_observation_window.jpg",
+      "audio_js_file": "data/audio_js/ep09_unwritten_line_ch04.js",
+      "audio_version": "4ca29b894a"
+    },
+    {
       "id": "99_epilogue",
       "title": "エピローグ 〜 余白の向こう側",
       "audio_file": "data/99_epilogue.mp3",

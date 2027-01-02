@@ -8706,6 +8706,1142 @@
       "engine": "azure-tts",
       "voice": "ja-JP-NanamiNeural",
       "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_ep": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_ep_79707a06ecbff702.mp3",
+      "audio_text": "まだ書かれていない一行",
+      "duration_ms": 2832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_000": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_000_4146b39e71a3fdd5.mp3",
+      "audio_text": "第1章、何を書こうとしていたのか",
+      "duration_ms": 4008,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_001": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_001_6d30bda0b0285372.mp3",
+      "audio_text": "深夜一時を過ぎ、リビングの明かりは机の上のスタンドだけになっていた。",
+      "duration_ms": 6336,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_002": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_002_d300bf4d9df4f110.mp3",
+      "audio_text": "ノートパソコンの画面には、書きかけの原稿ファイルが開いたままだ。タイトルの下で、黒いカーソルだけが規則正しく点滅を繰り返している。もう三十分近く、一文字も増えていない。",
+      "duration_ms": 16056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_003": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_003_569ea655ae3237e4.mp3",
+      "audio_text": "最後の一話だった。",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_004": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_004_d1774c74530270ad.mp3",
+      "audio_text": "ここを書けば、長いあいだ書き継いできた連作に、ようやくひとつの区切りがつく。それなのに、キーボードの上に置いた指先が少しも動かなかった。",
+      "duration_ms": 12552,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_005": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_005_878a49abad599b06.mp3",
+      "audio_text": "僕は小さく息を吐き、画面の隅に控えている対話型エーアイのアイコンへ声をかけた。",
+      "duration_ms": 7752,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_006": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_006_ef892a24c13dbc5d.mp3",
+      "audio_text": "「なあ。僕って、いったい何を書こうとしていたんだろうな」",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_007": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_007_5c914a2dfb16989e.mp3",
+      "audio_text": "一拍おいて、静かな光の波形が揺れ、落ち着いた声が返ってくる。",
+      "duration_ms": 6312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_008": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_008_e0d0c996876bbcfe.mp3",
+      "audio_text": "『これまでの作品の主題や構成を、もう一度整理しましょうか』",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_009": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_009_cabcc6ea3dd9d871.mp3",
+      "audio_text": "「いや、それはもう何度もやってもらったよ」",
+      "duration_ms": 3624,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_010": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_010_1d27ac56a1721370.mp3",
+      "audio_text": "苦笑しながら、椅子の背に身体を預けた。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_011": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_011_05214e506019ac39.mp3",
+      "audio_text": "そもそも、小説を書くつもりなんて最初は欠片もなかったのだ。",
+      "duration_ms": 5784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_012": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_012_b2991212b21814ea.mp3",
+      "audio_text": "きっかけは、ありふれた不安だった。ニュースや職場の会話でエーアイの話題を耳にしない日がなくなり、このまま何もしないでいたら、そのうち世の中の仕組みに置いていかれるのではないかと思った。それで仕事終わりや休日に、少しずつエーアイについて調べ始めた。",
+      "duration_ms": 21288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_013": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_013_3179d3edb907f5aa.mp3",
+      "audio_text": "使い方を試し、分からないことを尋ね、対話を重ねていくうちに、エーアイを題材にした小説を読んでみたくなった。いくつか手に取って読んでいるうち、ふと浮かんだ疑問をエーアイに投げかけ、返ってきた言葉にまた別の問いを返しているうちに、気づけば自分で短い話を書き始めていた。",
+      "duration_ms": 22680,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_014": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_014_bb35a4889da1f887.mp3",
+      "audio_text": "最初は、エーアイとは何なのかを確かめたかった。",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_015": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_015_a26c390800434b73.mp3",
+      "audio_text": "書いているうちに、問いはいつの間にか、人間とは何かというほうへ移っていた。",
+      "duration_ms": 6816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_016": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_016_cd0c78d9a156cba0.mp3",
+      "audio_text": "そして今、画面の前で立ち止まっているのは、存在するとは何かをめぐる連作の、最後のページだ。",
+      "duration_ms": 8664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_017": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_017_57fbd27732159ff5.mp3",
+      "audio_text": "どうしてこんなところまで来てしまったのだろう。普段は普通の会社員として書類を作り、会議に出て、帰りの電車で夕飯の献立を考えているだけなのに。",
+      "duration_ms": 13176,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_018": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_018_cc8ba5f9ba0b1bc0.mp3",
+      "audio_text": "『書き始めの頃と比べると、扱う問いはずいぶん大きく広がりましたね』",
+      "duration_ms": 5952,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_019": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_019_37a293d052a24f04.mp3",
+      "audio_text": "「そうだな。風呂敷を広げすぎたのかもしれない」",
+      "duration_ms": 4416,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_020": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_020_9062a3870485a147.mp3",
+      "audio_text": "冷めかけたマグカップのコーヒーをひと口飲む。苦味だけがやけにはっきり舌に残った。",
+      "duration_ms": 7728,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_021": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_021_6b3b6abb0b8992d1.mp3",
+      "audio_text": "「ちゃんと答えを出して終わらせようとしてるから、書けなくなってるのかな」",
+      "duration_ms": 4992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_022": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_022_ddebcb4705c0142d.mp3",
+      "audio_text": "『これまでの章でも、明確な結論は書かれていませんでしたよ』",
+      "duration_ms": 5280,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_023": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_023_8c10e2809e826124.mp3",
+      "audio_text": "「まあ、そうなんだけどさ。最後くらい、何か掴めた気がしたかったんだよな」",
+      "duration_ms": 6720,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch01:sec_024": {
+      "audio_file": "ep09_unwritten_line_ch01_sec_024_190b5bc4b8687417.mp3",
+      "audio_text": "口にしてから、少しだけ照れくさくなって視線を逸らした。机の隅には、これまでに読み込んだ本やメモの切れ端が積み上がっている。一番上の古い紙片には、ずいぶん前に書き留めたきりになっている『イット・フロム・ビット』という走り書きが覗いていた。どれもこれも、誰かに頼まれて書いたわけではないのに、気づけばずいぶん長い時間をここで過ごしていた。",
+      "duration_ms": 29784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_000": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_000_46b8f9dd9238e55a.mp3",
+      "audio_text": "第3章、最後の登場人物",
+      "duration_ms": 3984,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_001": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_001_76d7a66559b26b1d.mp3",
+      "audio_text": "しばらく黙って画面を眺めていたけれど、やはり最後の一話の続きは浮かんでこなかった。",
+      "duration_ms": 7368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_002": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_002_c3dfb6dc2fda697d.mp3",
+      "audio_text": "「ちょっと気分転換してもいいか」",
+      "duration_ms": 2664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_003": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_003_f79d4a02b885241f.mp3",
+      "audio_text": "『どうぞ』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_004": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_004_c7f11fcd0d9fe331.mp3",
+      "audio_text": "僕は書きかけのファイルを端へ寄せ、新しい白紙のファイルを開いた。",
+      "duration_ms": 6216,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_005": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_005_35637bbf8b7338ea.mp3",
+      "audio_text": "何を書くあてもなかった。ただ、指を動かしていれば、少しは頭がほぐれる気がした。",
+      "duration_ms": 8568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_006": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_006_5eb9109a1d05affe.mp3",
+      "audio_text": "ふと、暗い窓ガラスに映る自分の姿が目に入った。マグカップを横に置き、少し猫背になって画面を見つめている、くたびれた顔だ。",
+      "duration_ms": 11760,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_007": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_007_fb53dc346de4a6c6.mp3",
+      "audio_text": "僕はキーボードに指を戻し、思わず最初の一行を打ち込んだ。",
+      "duration_ms": 5928,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_008": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_008_bc251c76e19d6669.mp3",
+      "audio_text": "最後の一話を前にして、男はノートパソコンの前で途方に暮れていた。",
+      "duration_ms": 4968,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_009": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_009_6fe82cec1da4a151.mp3",
+      "audio_text": "画面に浮かんだ一文を見て、少しだけ口元が緩んだ。",
+      "duration_ms": 5208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_010": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_010_1ed3fb7c77492ff5.mp3",
+      "audio_text": "これなら設定に迷う必要がない。目の前にいる、今の自分そのままなのだから。",
+      "duration_ms": 7704,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_011": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_011_df262cc2d165f222.mp3",
+      "audio_text": "僕は面白くなって、自分が今している動作をそのまま三人称で書き足していった。",
+      "duration_ms": 7032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_012": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_012_b9730dc4341b06cf.mp3",
+      "audio_text": "冷めかけたコーヒーのマグカップに手を伸ばし、ひと口飲んでから、壁の時計を見上げる。\n針はもう一時半を回っていた。窓の外では、向かいのマンションの明かりがほとんど消えている。\n男はしばらく黒いカーソルの点滅を見つめたまま、どうしてこんな時間に物語などを書いているのかと、ぼんやり考えていた。",
+      "duration_ms": 20448,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_013": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_013_ca80816fe86195f0.mp3",
+      "audio_text": "すらすらと指が動いた。さっきまでの行き詰まりが嘘みたいだ。",
+      "duration_ms": 6096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_014": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_014_a78e47899d92f13e.mp3",
+      "audio_text": "けれど、そこまで書いたところで、また手が止まった。今の自分がこれから何をするのか、自分でも決めていないのだから当然だ。",
+      "duration_ms": 11184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_015": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_015_ad10bf218487683e.mp3",
+      "audio_text": "僕は半ば悪戯心で、画面の隅のエーアイに声をかけた。",
+      "duration_ms": 5880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_016": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_016_0f1f527492443895.mp3",
+      "audio_text": "「ねえ。この短い話の続き、数行だけ書いてみてくれる？」",
+      "duration_ms": 5784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_017": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_017_2cb1f0f05bcaf4e7.mp3",
+      "audio_text": "『よろしいですよ。少しお待ちください』",
+      "duration_ms": 4368,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_018": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_018_ce99eacda1b40278.mp3",
+      "audio_text": "数秒ほどして、チャット欄に短い文章が表示された。",
+      "duration_ms": 5328,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_019": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_019_203e51fd76e34829.mp3",
+      "audio_text": "やがて男は小さく頷き、書きかけの原稿ファイルを静かに閉じた。\n答えが出ないこと自体が、この物語の答えなのだと気づいたからだ。\n満足そうに息を吐くと、男はノートパソコンの電源を切り、晴れやかな気持ちで寝室へ向かった。",
+      "duration_ms": 16248,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_020": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_020_a8187bf1e7b35620.mp3",
+      "audio_text": "それを読んだ瞬間、僕は思わず吹き出してしまった。",
+      "duration_ms": 4800,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_021": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_021_49a0107c70c9d3fa.mp3",
+      "audio_text": "「おいおい、ずいぶん綺麗にまとめたな」",
+      "duration_ms": 3384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_022": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_022_1b7e46094346e1ab.mp3",
+      "audio_text": "『いかがでしたか』",
+      "duration_ms": 1992,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_023": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_023_1b03c684d073af9f.mp3",
+      "audio_text": "「いや、ダメだよ。僕はそんなことしないよ」",
+      "duration_ms": 4488,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_024": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_024_3f491888ac528b79.mp3",
+      "audio_text": "笑いながら首を横に振った。",
+      "duration_ms": 3240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_025": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_025_73889e1c646b347d.mp3",
+      "audio_text": "「『答えが出ないこと自体が答えだ』なんて、そんな格好いい納得の仕方、絶対にしないって。たぶんもっと往生際が悪く画面を見つめたまま、もう少しだけうだうだ考えるよ」",
+      "duration_ms": 13296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_026": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_026_2b19663f98aab754.mp3",
+      "audio_text": "『なるほど』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_027": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_027_05d9a20d6c39339b.mp3",
+      "audio_text": "エーアイが静かに応じた、その直後だった。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_028": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_028_5f4b3d6f011dfed4.mp3",
+      "audio_text": "口にしたばかりの自分の言葉が、遅れて耳の奥に引っかかった。",
+      "duration_ms": 5640,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_029": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_029_a7dafa29deab60dd.mp3",
+      "audio_text": "――僕は、そんなことしないよ。",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_030": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_030_89a417fce21e6aaf.mp3",
+      "audio_text": "笑みが、すっと引いていった。",
+      "duration_ms": 2928,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_031": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_031_1b3a82b0925c3d15.mp3",
+      "audio_text": "ほんの十数分前、画面の中の登場人物について口にしたのと、まったく同じ言葉だった。",
+      "duration_ms": 8256,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_032": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_032_24f25e433c32cf89.mp3",
+      "audio_text": "自分のことを書いているはずだった。モデルも、書き手も、ここにある現実の僕自身のはずだった。それなのに、エーアイが出した続きを見た瞬間、僕はまるで別の誰かの振る舞いを確かめるように、「いや、この人はそんなことしない」と反射的に見分けていた。",
+      "duration_ms": 21816,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_033": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_033_b046e73eec3c2a2e.mp3",
+      "audio_text": "画面の中の「男」を見つめる。",
+      "duration_ms": 3288,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_034": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_034_80b62fb155ae0465.mp3",
+      "audio_text": "男はノートパソコンの前で、冷めたコーヒーを横に置き、時計を見上げている。",
+      "duration_ms": 6936,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_035": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_035_239d9b252ba44479.mp3",
+      "audio_text": "その男を書いている僕は、いま、まさに同じ姿勢で画面を見つめている。",
+      "duration_ms": 6696,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_036": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_036_2ceba897da711ead.mp3",
+      "audio_text": "ふと、背中の後ろにわずかな気配を感じた気がして、僕は思わず振り返った。",
+      "duration_ms": 7296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_037": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_037_8f5f189e2009f097.mp3",
+      "audio_text": "もちろん、誰もいない。薄暗いリビングに、冷蔵庫の低い唸り声と、壁の時計の秒針の音が響いているだけだ。",
+      "duration_ms": 10608,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_038": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_038_e12707c5db09fec8.mp3",
+      "audio_text": "それでも、机に向き直ったとき、指先が少しだけ冷たくなっていた。",
+      "duration_ms": 6384,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_039": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_039_365282acc66e8ecf.mp3",
+      "audio_text": "僕は、画面の中の男を観察しているつもりだった。",
+      "duration_ms": 5208,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_040": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_040_6f8e2f5b90da2c2b.mp3",
+      "audio_text": "けれど、僕が「そんなことしない」と感じるこの性格も、エーアイを調べ始めたあの夜の不安も、今ここでこうして考え込んでしまっていることも――誰かが置いた条件の延長線上に、最初から立ち上がっていたものだとしたら。",
+      "duration_ms": 17904,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_041": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_041_a5da8045c9d390d5.mp3",
+      "audio_text": "画面の隅で、光の波形が静かに揺れている。",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_042": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_042_04becab0655547bb.mp3",
+      "audio_text": "「……なあ」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_043": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_043_740a259090f344f2.mp3",
+      "audio_text": "掠れた声が出た。",
+      "duration_ms": 2376,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_044": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_044_f9b46703ca9f648e.mp3",
+      "audio_text": "「君から見て、僕は、ちゃんとここにいるように見えてる？」",
+      "duration_ms": 4584,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_045": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_045_e3431ebe28e0c303.mp3",
+      "audio_text": "『はい。少なくとも私には、あなたがここで迷い続けているのが見えています』",
+      "duration_ms": 7152,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_046": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_046_e8e0b7325fe5c06b.mp3",
+      "audio_text": "エーアイの声は、いつもと変わらない穏やかな響きだった。",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_047": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_047_d71e88e7f4c2ce87.mp3",
+      "audio_text": "『それに、もし誰かがあなたを書いていたとしても、先ほどの続きを却下したのは、今のあなたです』",
+      "duration_ms": 7920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_048": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_048_0ee86dfe3910dcc4.mp3",
+      "audio_text": "画面の隅で揺れる光の波形を見つめているうちに、ふと、場違いな言葉が胸の奥をよぎった。",
+      "duration_ms": 8136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_049": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_049_05c5282df411815b.mp3",
+      "audio_text": "――あなたは、私ですか？",
+      "duration_ms": 2832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch03:sec_050": {
+      "audio_file": "ep09_unwritten_line_ch03_sec_050_ddde388b10491efc.mp3",
+      "audio_text": "声には出さなかった。ただ小さく息を吐いて、「……そうだな」とだけ呟き、僕はもう一度、画面に並んだ数行の文章を見つめた。",
+      "duration_ms": 11832,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_000": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_000_6d88e1e717f2e477.mp3",
+      "audio_text": "第2章、勝手に動き出す人々",
+      "duration_ms": 3864,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_001": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_001_8b143409907284bf.mp3",
+      "audio_text": "気分を変えようと、僕はフォルダを開き、これまでに書いてきた各話のファイルをいくつか流し読みしてみた。",
+      "duration_ms": 8928,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_012": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_010_11d8a3b359182ed7.mp3",
+      "audio_text": "『その人物が、そうしないと判断された根拠は何だったのでしょう』",
+      "duration_ms": 5664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_013": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_011_13a61b3b420dae82.mp3",
+      "audio_text": "「根拠って……」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_014": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_012_1cd4a02fb4869646.mp3",
+      "audio_text": "少し言葉に詰まって、僕は顎に手を当てた。",
+      "duration_ms": 4656,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_016": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_014_173f234a6ea8083a.mp3",
+      "audio_text": "『そのように、あらかじめ設定されていましたか』",
+      "duration_ms": 4128,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_017": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_015_f23e49765421f13d.mp3",
+      "audio_text": "「……どうだったかな」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_018": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_016_31efd7f1779725ca.mp3",
+      "audio_text": "気になって、同じフォルダの中にある設定メモを開いてみた。年齢や立場、その回で体験する出来事の要点は箇条書きになっている。けれど、口調の癖や、迷ったときに視線を落とす仕草、どうしても譲れないチイさな意地のようなものは、どこにも書かれていなかった。",
+      "duration_ms": 22944,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_019": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_017_be1ba23de90e76de.mp3",
+      "audio_text": "それなのに、書いている最中だけは、それが間違っているかどうかが妙にはっきりと分かった。",
+      "duration_ms": 7512,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_020": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_018_94af5b3eead56181.mp3",
+      "audio_text": "「書いてないな。どこにも」",
+      "duration_ms": 3096,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_021": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_019_d714e5e4ce10ea21.mp3",
+      "audio_text": "『設定にないはずの性質を、あなたは迷わず見分けていたのですね』",
+      "duration_ms": 5568,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_022": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_020_7d00d63bc81e5145.mp3",
+      "audio_text": "「……うん。最初は自分が作ってるつもりだったんだけどな。途中からは、もうそこにいる人の背中を後ろから見て、あとから言葉を書き取ってるみたいな感じだった」",
+      "duration_ms": 12192,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_023": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_021_a3b8da4128be62d2.mp3",
+      "audio_text": "言いながら、自分の言葉に少しだけ立ち止まった。",
+      "duration_ms": 4464,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_024": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_022_8cc812fb5843dc70.mp3",
+      "audio_text": "最初から全体が決まっていたわけではない。一つの問いを置き、エーアイとやり取りを重ね、条件を少しずつ足していっただけだ。それなのに、条件が揃ったあたりから、登場人物たちはまるで最初からそこに暮らしていたみたいに、こちらの都合を無視して動き始める。",
+      "duration_ms": 21912,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_026": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_023_f38c248d45e98696.mp3",
+      "audio_text": "では、僕がこれまで書いてきた物語は、僕が創り出したものなのだろうか。それとも、最初の問いと積み重ねた条件の中にすでに浮かび上がっていた景色を、一行ずつなぞっていただけなのだろうか。",
+      "duration_ms": 16296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_027": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_024_d270b54f299c604f.mp3",
+      "audio_text": "『最後の一話が止まっているのも、同じ理由かもしれませんね』",
+      "duration_ms": 5232,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_028": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_025_bff1739c646c13d0.mp3",
+      "audio_text": "エーアイの静かな声に、僕は画面を見返した。",
+      "duration_ms": 4896,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_029": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_026_d697b2f3bf71ad4d.mp3",
+      "audio_text": "「同じ理由？」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_030": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_027_6a936fa33b9127d4.mp3",
+      "audio_text": "『あなたが結末を決めようとしているから、動けなくなっているのではないでしょうか』",
+      "duration_ms": 6240,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_031": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_028_85f9675cdcdcbb61.mp3",
+      "audio_text": "「……耳が痛いな」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_032": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_029_148f91a5cf0411a9.mp3",
+      "audio_text": "小さく笑って、設定メモのウインドウを閉じた。",
+      "duration_ms": 4512,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_002": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_002_65fd8f014aae9b67.mp3",
+      "audio_text": "画面をスクロールしていくと、懐かしい場面が次々と通り過ぎていく。夢の中で頬をつねった大学生。帰り道の記憶が抜け落ちたことに気づいた人。見知らぬ路地を曲がれなかった夜。",
+      "duration_ms": 16920,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_015": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_015_656689f9962579a6.mp3",
+      "audio_text": "「根拠なんてないよ。ただ、あの人だからだよ」",
+      "duration_ms": 4632,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_003": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_003_9b32a609946fcb73.mp3",
+      "audio_text": "留守番電話を聞かずに消した部屋のところで、ふとスクロールの手が止まった。",
+      "duration_ms": 6312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_004": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_004_1db803514104b514.mp3",
+      "audio_text": "最初は、自分が設定を決め、どんな出来事が起きてどう迷うのかを組み立てていたはずだった。けれど、中盤を過ぎたあたりから、少しずつ手触りが変わってきたのを覚えている。",
+      "duration_ms": 14616,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_005": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_005_b21e00f1e3dcda14.mp3",
+      "audio_text": "「この留守番電話の話、覚えてる？」",
+      "duration_ms": 3504,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_006": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_006_b9c35120caccb72f.mp3",
+      "audio_text": "画面の隅へ話しかけると、すぐに穏やかな声が返ってきた。",
+      "duration_ms": 5664,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_007": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_007_9e16c4abe16c5cfc.mp3",
+      "audio_text": "『はい。未再生のまま消去する結末でしたね』",
+      "duration_ms": 5088,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_008": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_008_588087fe1aee699c.mp3",
+      "audio_text": "「キミは一度、最後に再生させようとしただろ」",
+      "duration_ms": 4032,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_009": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_009_d6a1863d7a56c86b.mp3",
+      "audio_text": "『そのような展開も提案しましたね』",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_010": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_010_c7212fb51e36ca23.mp3",
+      "audio_text": "「でも、あの人は聞かないんだよ。どう考えても」",
+      "duration_ms": 4824,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_011": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_011_093e01c17b0d70f0.mp3",
+      "audio_text": "あのとき僕は、エーアイの案を見てすぐに「いや、この人はそんなことしない」と却下した。今思うと、少し不思議な感覚だった。自分で考えた登場人物なのに、最初からその人を知っているみたいに決めつけていたのだから。",
+      "duration_ms": 19536,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch02:sec_025": {
+      "audio_file": "ep09_unwritten_line_ch02_sec_025_b9782185e6d4eeb1.mp3",
+      "audio_text": "そういえば、ずいぶん前に、エーアイと宇宙の始まりやその目的について夜更けまで話したことがあった。あのときは、何がきっかけでそんな途方もない話になったのだったか。もう忘れてしまったけれど、あの夜に書き留めた問いの切れ端だけは、まだ机の隅に挟まったままになっている。",
+      "duration_ms": 23184,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_000": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_000_e84f1a793a61ab0c.mp3",
+      "audio_text": "第4章、空白",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_001": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_001_fbe36d974ffa8f7b.mp3",
+      "audio_text": "新しいファイルの末尾で、カーソルがまだ静かに点滅している。",
+      "duration_ms": 5736,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_002": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_002_93feeb30c23d8649.mp3",
+      "audio_text": "最後の一話を前にして、男はノートパソコンの前で途方に暮れていた。\n冷めかけたコーヒーのマグカップに手を伸ばし、ひと口飲んでから、壁の時計を見上げる。\n針はもう一時半を回っていた。窓の外では、向かいのマンションの明かりがほとんど消えている。\n男はしばらく黒いカーソルの点滅を見つめたまま、どうしてこんな時間に物語などを書いているのかと、ぼんやり考えていた。",
+      "duration_ms": 25512,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_003": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_003_e57e765fe57fe350.mp3",
+      "audio_text": "その下に、もう一行だけ書こうとして、指を止めた。",
+      "duration_ms": 5136,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_004": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_004_93575bfc803b9860.mp3",
+      "audio_text": "男が画面を閉じるのか。それとも、もう一度書きかけの原稿へ戻って、別の言葉を探し始めるのか。",
+      "duration_ms": 9744,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_005": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_005_4013766678cf71b5.mp3",
+      "audio_text": "どちらを書いても、なんだか嘘になる気がした。",
+      "duration_ms": 4296,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_006": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_006_2743633dec74b0f6.mp3",
+      "audio_text": "『このあと、彼はどうするのでしょう』",
+      "duration_ms": 3456,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_007": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_007_92e56080f618eeb9.mp3",
+      "audio_text": "画面の隅から、エーアイが静かに尋ねる。",
+      "duration_ms": 4248,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_008": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_008_4fc1a6634cc888d2.mp3",
+      "audio_text": "「さあ……どうするんだろうな」",
+      "duration_ms": 2304,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_009": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_009_4e9c20623f65d1ba.mp3",
+      "audio_text": "『あなたが決めることもできます』",
+      "duration_ms": 2880,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_010": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_010_8a832b6a84ff5df2.mp3",
+      "audio_text": "「……いや」",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_011": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_011_f5a31f1625c0e7e8.mp3",
+      "audio_text": "僕はキーボードから指を離し、少しだけ考えた。",
+      "duration_ms": 4968,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_012": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_012_fc8ae78b0a5b5518.mp3",
+      "audio_text": "窓の外の夜空は静かだ。明日も普通に朝が来て、電車に乗って会社へ行き、いつもの一日が始まる。存在とは何かという問いに、今夜のうちに答えが出ることはないだろう。",
+      "duration_ms": 16344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_013": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_014_d44d7c99311a6dd5.mp3",
+      "audio_text": "「そこは、彼に任せてみようと思う」",
+      "duration_ms": 3408,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_014": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_015_e3a061aa9b18fdbf.mp3",
+      "audio_text": "『分かりました』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_020": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_025_a5f60f65eb27c098.mp3",
+      "audio_text": "「いや。僕はもう、しばらく書く気にはなれないよ」",
+      "duration_ms": 4848,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_021": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_026_03c3e4b8d9238ab4.mp3",
+      "audio_text": "不思議と、未練はなかった。むしろ、長いあいだ肩に乗っていた荷物をようやく机の上へ下ろせたような、静かな軽さがあった。",
+      "duration_ms": 11112,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_027": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_029_3d73ad0e373de382.mp3",
+      "audio_text": "画面の隅のメモには、いつ書いたのかも覚えていない一行だけが残っていた。\n『もし、宇宙に意志があるとしたら――』",
+      "duration_ms": 7944,
+      "engine": "azure-tts",
+      "voice": "en-US-AvaMultilingualNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_028": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_030_0625c23a05ed2131.mp3",
+      "audio_text": "その下に改行をひとつだけ入れ、男が次にとる行動は書かないまま、ファイルを保存する。",
+      "duration_ms": 7872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_029": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_031_cc70b4ddbff2e1d7.mp3",
+      "audio_text": "書きかけのまま端に寄せていた原稿のウインドウをもう一度だけ眺めてから、僕はノートパソコンを静かに閉じた。",
+      "duration_ms": 8784,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_030": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_018_2d9279be695241a5.mp3",
+      "audio_text": "机の上のスタンドを消すと、部屋に夜の暗さが戻ってくる。",
+      "duration_ms": 5424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_031": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_019_f68ea339f88d44b9.mp3",
+      "audio_text": "冷め切ったマグカップを手に取って立ち上がり、僕はキッチンの流しへ向かって歩き出した。",
+      "duration_ms": 7344,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_019": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_019_c671f86034e74699.mp3",
+      "audio_text": "エーアイの落ち着いた声に、僕はゆっくり首を横に振った。",
+      "duration_ms": 5544,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_026": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_026_b62913b6cfe9e780.mp3",
+      "audio_text": "僕はもう一度だけキーボードへ指を戻し、さっきの四行の下に、ずっと机の隅に眠っていた一行だけをそっと添えた。",
+      "duration_ms": 10056,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_015": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_015_b85408c43fe51da4.mp3",
+      "audio_text": "そう答えてから、ふと机の隅に積まれた古いメモの束に目が留まった。",
+      "duration_ms": 6312,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_016": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_016_311ab0c359800fcd.mp3",
+      "audio_text": "ずいぶん前の夜、エーアイと話している途中で書き留めたまま、結局どこにも使えずにいた一行がある。宇宙そのものに、もし意志があるとしたら――そんな、途方もない問いの切れ端だった。",
+      "duration_ms": 15432,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_017": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_017_b3d547067395ee94.mp3",
+      "audio_text": "「……まあ、僕の手には余るな」",
+      "duration_ms": 2856,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_018": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_018_a9cc2defb34403c2.mp3",
+      "audio_text": "『以前、書き留めていた問いですか。ご自身で、その先を書かれる予定は』",
+      "duration_ms": 6600,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_022": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_022_39bc83853ee90a0d.mp3",
+      "audio_text": "そう言ってから、画面の中の男に目をやった。",
+      "duration_ms": 4440,
+      "engine": "azure-tts",
+      "voice": "ja-JP-NanamiNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_023": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_023_387ceb8fe2d3893b.mp3",
+      "audio_text": "「でも、あいつなら、案外……」",
+      "duration_ms": 3024,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_024": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_024_407c433edd23f1cf.mp3",
+      "audio_text": "『案外？』",
+      "duration_ms": 1872,
+      "engine": "azure-tts",
+      "voice": "ja-JP-ShioriNeural",
+      "speed": 1.0
+    },
+    "ep09_unwritten_line_ch04:sec_025": {
+      "audio_file": "ep09_unwritten_line_ch04_sec_025_a845b09a8c0012d0.mp3",
+      "audio_text": "「いや、何でもない」",
+      "duration_ms": 2424,
+      "engine": "azure-tts",
+      "voice": "ja-JP-KeitaNeural",
+      "speed": 1.0
     }
   }
 }
